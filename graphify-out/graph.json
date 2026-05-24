@@ -261,7 +261,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L1",
       "id": "tests_test_views_rationale_1",
-      "community": 1,
+      "community": 7,
       "norm_label": "tests for src/preprocess/views.py."
     },
     {
@@ -1746,7 +1746,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L1",
       "id": "src_toi_triage_data_catalog_py",
-      "community": 13,
+      "community": 11,
       "norm_label": "catalog.py"
     },
     {
@@ -1755,7 +1755,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L8",
       "id": "data_catalog_fetch_koi_table",
-      "community": 13,
+      "community": 11,
       "norm_label": "fetch_koi_table()"
     },
     {
@@ -1764,7 +1764,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L27",
       "id": "data_catalog_fetch_toi_table",
-      "community": 13,
+      "community": 11,
       "norm_label": "fetch_toi_table()"
     },
     {
@@ -1773,7 +1773,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L46",
       "id": "data_catalog_fetch_stellar_parameters",
-      "community": 13,
+      "community": 11,
       "norm_label": "fetch_stellar_parameters()"
     },
     {
@@ -1782,7 +1782,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L1",
       "id": "data_catalog_rationale_1",
-      "community": 13,
+      "community": 11,
       "norm_label": "fetch and cache koi and toi catalog tables from nasa exoplanet archive."
     },
     {
@@ -1791,7 +1791,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L11",
       "id": "data_catalog_rationale_11",
-      "community": 13,
+      "community": 11,
       "norm_label": "return the kepler dr25 cumulative koi table with dispositions.      fetches from"
     },
     {
@@ -1800,7 +1800,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L30",
       "id": "data_catalog_rationale_30",
-      "community": 13,
+      "community": 11,
       "norm_label": "return the current tess objects of interest catalog.      fetches from nasa exop"
     },
     {
@@ -1809,7 +1809,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L49",
       "id": "data_catalog_rationale_49",
-      "community": 13,
+      "community": 11,
       "norm_label": "return stellar parameters for the given tic ids from the tic catalog.      args:"
     },
     {
@@ -1818,7 +1818,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L22",
       "id": "data_catalog_rationale_22",
-      "community": 13,
+      "community": 11,
       "norm_label": "# todo: use astroquery.ipac.nexsci.nasa_exoplanet_archive to fetch"
     },
     {
@@ -1827,7 +1827,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L42",
       "id": "data_catalog_rationale_42",
-      "community": 13,
+      "community": 11,
       "norm_label": "# todo: use astroquery to fetch the toi table, write to cache_path."
     },
     {
@@ -1836,7 +1836,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L58",
       "id": "data_catalog_rationale_58",
-      "community": 13,
+      "community": 11,
       "norm_label": "# todo: query tic via astroquery.mast.catalogs.query_criteria."
     },
     {
@@ -1980,7 +1980,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L1",
       "id": "src_toi_triage_data_splits_py",
-      "community": 11,
+      "community": 12,
       "norm_label": "splits.py"
     },
     {
@@ -1989,7 +1989,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L16",
       "id": "data_splits_star_disjoint_split",
-      "community": 11,
+      "community": 12,
       "norm_label": "star_disjoint_split()"
     },
     {
@@ -1998,7 +1998,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L46",
       "id": "data_splits_time_based_split",
-      "community": 11,
+      "community": 12,
       "norm_label": "time_based_split()"
     },
     {
@@ -2007,7 +2007,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L73",
       "id": "data_splits_assert_disjoint",
-      "community": 11,
+      "community": 12,
       "norm_label": "_assert_disjoint()"
     },
     {
@@ -2016,7 +2016,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L1",
       "id": "data_splits_rationale_1",
-      "community": 11,
+      "community": 12,
       "norm_label": "star-disjoint and time-based dataset splits.  important: never use random row sp"
     },
     {
@@ -2025,7 +2025,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L23",
       "id": "data_splits_rationale_23",
-      "community": 11,
+      "community": 12,
       "norm_label": "split a tce/toi dataframe into train/val/test with no shared star ids.      assi"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L52",
       "id": "data_splits_rationale_52",
-      "community": 11,
+      "community": 12,
       "norm_label": "split a dataframe chronologically: train < val_cutoff <= val < test_cutoff <= te"
     },
     {
@@ -2043,7 +2043,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L79",
       "id": "data_splits_rationale_79",
-      "community": 11,
+      "community": 12,
       "norm_label": "raise valueerror if any star id appears in more than one split.      args:"
     },
     {
@@ -2052,7 +2052,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L41",
       "id": "data_splits_rationale_41",
-      "community": 11,
+      "community": 12,
       "norm_label": "# todo: shuffle unique star ids with seed, slice into val/test/train"
     },
     {
@@ -2061,7 +2061,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L69",
       "id": "data_splits_rationale_69",
-      "community": 11,
+      "community": 12,
       "norm_label": "# todo: slice df by time thresholds, then call _assert_disjoint."
     },
     {
@@ -2070,7 +2070,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L90",
       "id": "data_splits_rationale_90",
-      "community": 11,
+      "community": 12,
       "norm_label": "# todo: compute pairwise set intersections; raise with a descriptive"
     },
     {
@@ -2095,7 +2095,7 @@
       "label": "Block 1 (Weeks 1\u20132): Immersion and plumbing",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L7",
+      "source_location": "L11",
       "id": "toi_triage_timeline_block_1_weeks_1_2_immersion_and_plumbing",
       "community": 8,
       "norm_label": "block 1 (weeks 1\u20132): immersion and plumbing"
@@ -2104,7 +2104,7 @@
       "label": "Week 1 \u2014 Read and orient",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L11",
+      "source_location": "L15",
       "id": "toi_triage_timeline_week_1_read_and_orient",
       "community": 8,
       "norm_label": "week 1 \u2014 read and orient"
@@ -2113,7 +2113,7 @@
       "label": "Week 2 \u2014 Plumbing",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L19",
+      "source_location": "L23",
       "id": "toi_triage_timeline_week_2_plumbing",
       "community": 8,
       "norm_label": "week 2 \u2014 plumbing"
@@ -2122,7 +2122,7 @@
       "label": "Block 2 (Weeks 3\u20134): Preprocessing pipeline",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L31",
+      "source_location": "L35",
       "id": "toi_triage_timeline_block_2_weeks_3_4_preprocessing_pipeline",
       "community": 8,
       "norm_label": "block 2 (weeks 3\u20134): preprocessing pipeline"
@@ -2131,7 +2131,7 @@
       "label": "Week 3 \u2014 Detrending and outlier handling",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L35",
+      "source_location": "L39",
       "id": "toi_triage_timeline_week_3_detrending_and_outlier_handling",
       "community": 8,
       "norm_label": "week 3 \u2014 detrending and outlier handling"
@@ -2140,7 +2140,7 @@
       "label": "Week 4 \u2014 Phase folding and views",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L42",
+      "source_location": "L46",
       "id": "toi_triage_timeline_week_4_phase_folding_and_views",
       "community": 8,
       "norm_label": "week 4 \u2014 phase folding and views"
@@ -2149,7 +2149,7 @@
       "label": "Block 3 (Weeks 5\u20136): Baseline replication",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L52",
+      "source_location": "L56",
       "id": "toi_triage_timeline_block_3_weeks_5_6_baseline_replication",
       "community": 8,
       "norm_label": "block 3 (weeks 5\u20136): baseline replication"
@@ -2158,7 +2158,7 @@
       "label": "Week 5 \u2014 Build and train baseline",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L56",
+      "source_location": "L60",
       "id": "toi_triage_timeline_week_5_build_and_train_baseline",
       "community": 8,
       "norm_label": "week 5 \u2014 build and train baseline"
@@ -2167,7 +2167,7 @@
       "label": "Week 6 \u2014 Evaluate and audit",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L62",
+      "source_location": "L66",
       "id": "toi_triage_timeline_week_6_evaluate_and_audit",
       "community": 8,
       "norm_label": "week 6 \u2014 evaluate and audit"
@@ -2176,7 +2176,7 @@
       "label": "Block 4 (Weeks 7\u20138): Multi-modal extension",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L73",
+      "source_location": "L77",
       "id": "toi_triage_timeline_block_4_weeks_7_8_multi_modal_extension",
       "community": 8,
       "norm_label": "block 4 (weeks 7\u20138): multi-modal extension"
@@ -2185,25 +2185,25 @@
       "label": "Week 7 \u2014 Add auxiliary inputs",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L77",
+      "source_location": "L81",
       "id": "toi_triage_timeline_week_7_add_auxiliary_inputs",
       "community": 8,
       "norm_label": "week 7 \u2014 add auxiliary inputs"
     },
     {
-      "label": "Week 8 \u2014 Train and ablate",
+      "label": "Week 8 \u2014 Hyperparameter search, train, and ablate",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L84",
-      "id": "toi_triage_timeline_week_8_train_and_ablate",
+      "source_location": "L88",
+      "id": "toi_triage_timeline_week_8_hyperparameter_search_train_and_ablate",
       "community": 8,
-      "norm_label": "week 8 \u2014 train and ablate"
+      "norm_label": "week 8 \u2014 hyperparameter search, train, and ablate"
     },
     {
       "label": "Block 5 (Weeks 9\u201310): Calibration, cross-mission, dashboard",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L94",
+      "source_location": "L100",
       "id": "toi_triage_timeline_block_5_weeks_9_10_calibration_cross_mission_dashboard",
       "community": 8,
       "norm_label": "block 5 (weeks 9\u201310): calibration, cross-mission, dashboard"
@@ -2212,7 +2212,7 @@
       "label": "Week 9 \u2014 Calibration and TESS application",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L98",
+      "source_location": "L104",
       "id": "toi_triage_timeline_week_9_calibration_and_tess_application",
       "community": 8,
       "norm_label": "week 9 \u2014 calibration and tess application"
@@ -2221,7 +2221,7 @@
       "label": "Week 10 \u2014 Dashboard",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L105",
+      "source_location": "L111",
       "id": "toi_triage_timeline_week_10_dashboard",
       "community": 8,
       "norm_label": "week 10 \u2014 dashboard"
@@ -2230,7 +2230,7 @@
       "label": "Block 6 (Weeks 11\u201312): Polish, automation, writeup",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L118",
+      "source_location": "L124",
       "id": "toi_triage_timeline_block_6_weeks_11_12_polish_automation_writeup",
       "community": 8,
       "norm_label": "block 6 (weeks 11\u201312): polish, automation, writeup"
@@ -2239,7 +2239,7 @@
       "label": "Week 11 \u2014 Automation",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L122",
+      "source_location": "L128",
       "id": "toi_triage_timeline_week_11_automation",
       "community": 8,
       "norm_label": "week 11 \u2014 automation"
@@ -2248,7 +2248,7 @@
       "label": "Week 12 \u2014 Writeup and launch",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L129",
+      "source_location": "L135",
       "id": "toi_triage_timeline_week_12_writeup_and_launch",
       "community": 8,
       "norm_label": "week 12 \u2014 writeup and launch"
@@ -2257,7 +2257,7 @@
       "label": "Post-launch: the retrospective compounds",
       "file_type": "document",
       "source_file": "timeline.md",
-      "source_location": "L141",
+      "source_location": "L147",
       "id": "toi_triage_timeline_post_launch_the_retrospective_compounds",
       "community": 8,
       "norm_label": "post-launch: the retrospective compounds"
@@ -2396,6 +2396,15 @@
       "id": "toi_triage_claude_graphify",
       "community": 20,
       "norm_label": "graphify"
+    },
+    {
+      "label": "Week 8 \u2014 Train and ablate",
+      "file_type": "document",
+      "source_file": "timeline.md",
+      "source_location": "L88",
+      "community": 8,
+      "norm_label": "week 8 \u2014 train and ablate",
+      "id": "toi_triage_timeline_week_8_train_and_ablate"
     },
     {
       "label": "Timeline",
@@ -3287,7 +3296,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 11,
       "norm_label": "fetch_koi_table",
       "id": "catalog_fetchkoitable"
     },
@@ -3300,7 +3309,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 11,
       "norm_label": "fetch_toi_table",
       "id": "catalog_fetchtoitable"
     },
@@ -3313,7 +3322,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 11,
       "norm_label": "fetch_stellar_parameters",
       "id": "catalog_fetchstellarparameters"
     },
@@ -3378,7 +3387,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 12,
       "norm_label": "star_disjoint_split",
       "id": "splits_stardisjointsplit"
     },
@@ -3391,7 +3400,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 12,
       "norm_label": "time_based_split",
       "id": "splits_timebasedsplit"
     },
@@ -3404,7 +3413,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 12,
       "norm_label": "_assert_disjoint",
       "id": "splits_assertdisjoint"
     },
@@ -3443,7 +3452,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 11,
       "norm_label": "data.yaml",
       "id": "config_data_yaml"
     },
@@ -3509,7 +3518,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Random row splits on this dataset leak because the same star can appear in both train and test sets; the near-99% accuracy numbers on Kaggle versions of the Kepler dataset are an artifact of this leakage. All splits must be done at the star level, enforced via _assert_disjoint.",
-      "community": 11,
+      "community": 12,
       "norm_label": "star-disjoint split constraint",
       "id": "rationale_stardisjointsplit"
     },
@@ -3537,7 +3546,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Training on Kepler DR25 TCEs and evaluating on TESS TOIs intentionally surfaces the cross-mission domain gap; this is an honest evaluation rather than a within-mission accuracy number.",
-      "community": 3,
+      "community": 11,
       "norm_label": "cross-mission domain gap",
       "id": "rationale_crossmissiongap"
     },
@@ -3576,7 +3585,7 @@
       "captured_at": null,
       "author": "Yu, L. et al.",
       "contributor": null,
-      "community": 3,
+      "community": 6,
       "norm_label": "yu et al. 2019 (arxiv:1904.02726)",
       "id": "paper_yu2019"
     },
@@ -3628,7 +3637,7 @@
       "captured_at": null,
       "author": "Coughlin, J. L. et al.",
       "contributor": null,
-      "community": 12,
+      "community": 13,
       "norm_label": "coughlin et al. 2016 \u2014 kepler dr24 (arxiv:1512.06149)",
       "id": "paper_coughlin2016"
     },
@@ -4628,7 +4637,7 @@
         "description": "Extended Kepler mission with 80-day campaigns across many galactic fields (~10,000-20,000 stars per campaign). Dominant systematic: spacecraft roll-angle drift every ~6 hrs. Varying galactic environments (metallicity, age, stellar radius distributions) differ between campaigns.",
         "rationale": "Roll-angle drift systematics demand stronger detrending pipelines (K2SFF, Everest) compared to the stable Kepler primary mission. Varying galactic environments make cross-campaign generalization a key modeling challenge."
       },
-      "community": 12,
+      "community": 13,
       "norm_label": "k2 mission",
       "id": "arxiv_1903_10507_k2_mission"
     },
@@ -4757,7 +4766,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Optimized periodic transit detection algorithm using a physical transit shape model (limb darkening, ingress/egress) instead of box model. Achieves ~93% recovery rate for Earth-sized planets vs ~76% for BLS. Produces SDE statistic and TCEs as output. Upstream of neural vetting classifiers.",
-      "community": 12,
+      "community": 13,
       "norm_label": "tls algorithm (transit least squares)",
       "id": "arxiv_1901_02015_tls_algorithm"
     },
@@ -4770,7 +4779,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Predecessor transit detection algorithm (Kovacs et al. 2002, arXiv:astro-ph/0206099) using box-shaped transit model and SR statistic. ~76% recovery rate for Earth-sized planets. TLS is its direct successor.",
-      "community": 12,
+      "community": 13,
       "norm_label": "bls algorithm (box least squares)",
       "id": "arxiv_1901_02015_bls_algorithm"
     },
@@ -4783,7 +4792,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "TLS detection statistic: SDE = (power - mean(power)) / std(power), where power is correlation between phase-folded light curve and transit shape template across period grid. SDE > 7 is typical threshold. Successor to BLS SR statistic; incorporates physical transit shape, improving sensitivity and reducing EB false positives.",
-      "community": 12,
+      "community": 13,
       "norm_label": "signal detection efficiency (sde)",
       "id": "arxiv_1901_02015_sde"
     },
@@ -4797,7 +4806,7 @@
       "contributor": "Michael Fryer",
       "description": "TLS's core innovation over BLS: uses realistic transit shape including limb darkening (rounded bottom) and smooth ingress/egress ramps, parameterized from stellar Teff/logg/metallicity. Template is pre-computed and fixed during period grid search for computational tractability. This is the same signal the local view CNN branch in AstroNet-Triage learns implicitly.",
       "rationale": "Replacing box model with physical shape improves sensitivity to shallow transits and reduces false positives from eclipsing binaries, at no computational cost because the template is pre-computed per star.",
-      "community": 12,
+      "community": 13,
       "norm_label": "physical transit shape model",
       "id": "arxiv_1901_02015_physical_transit_shape_model"
     },
@@ -4811,7 +4820,7 @@
       "contributor": "Michael Fryer",
       "description": "Built-in TLS output: compares depth of odd vs even transit indices. Genuine planets show equal depth; eclipsing binaries show alternating deeper/shallower transits. First-pass false positive discriminator. Semantically identical to DV pipeline even/odd test (Coughlin+ 2016) and GPC feature (Armstrong+ 2021).",
       "rationale": "Native EB discriminator requiring no additional computation, since TLS already phase-folds on odd/even subsets as part of its template-matching.",
-      "community": 12,
+      "community": 13,
       "norm_label": "odd/even transit depth diagnostic",
       "id": "arxiv_1901_02015_odd_even_diagnostic"
     },
@@ -4824,7 +4833,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Headline TLS demonstration: applied to TRAPPIST-1 K2 light curve, recovered all 7 known planets including planets d and e (two smallest) that BLS misses due to their shallow transits being below BLS's effective sensitivity for box-shaped models.",
-      "community": 12,
+      "community": 13,
       "norm_label": "trappist-1 k2 validation",
       "id": "arxiv_1901_02015_trappist1_k2_validation"
     },
@@ -4837,7 +4846,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Public Python implementation of TLS on PyPI and GitHub. Inputs: time, flux arrays (same as BLS). Outputs: SDE, best-fit period/epoch/duration, odd/even depth, phase-folded light curve. Drop-in BLS replacement.",
-      "community": 12,
+      "community": 13,
       "norm_label": "transitleastsquares python package",
       "id": "arxiv_1901_02015_transitleastsquares_package"
     },
@@ -4851,7 +4860,7 @@
       "contributor": "Michael Fryer",
       "description": "TLS achieves ~93% recovery rate for Earth-sized planets vs ~76% for BLS, tested on Kepler DR25 simulated transits. 17 percentage point improvement attributable to the physical transit shape model replacing the box model.",
       "rationale": "Quantifies the practical benefit of the physical shape model for the key use case: detecting small (Earth-sized) planets whose shallow transits are most degraded by box-model mismatch.",
-      "community": 12,
+      "community": 13,
       "norm_label": "planet recovery rate comparison",
       "id": "arxiv_1901_02015_planet_recovery_rate"
     },
@@ -4864,7 +4873,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "NASA photometry mission; TLS tested on DR25 simulated transit injection-recovery benchmark (Coughlin+ 2016 context), establishing the 93% vs 76% recovery rate comparison.",
-      "community": 12,
+      "community": 13,
       "norm_label": "kepler mission / dr25",
       "id": "arxiv_1901_02015_kepler_mission"
     },
@@ -4877,7 +4886,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "NASA photometry mission; TLS demonstrated computationally feasible for FFI pipeline at millions-of-targets scale. Primary mission context for toi-triage project.",
-      "community": 12,
+      "community": 13,
       "norm_label": "tess mission",
       "id": "arxiv_1901_02015_tess_mission"
     },
@@ -4890,7 +4899,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Neural network TCE vetting classifier (Yu et al. 2019, arXiv:1904.02726); downstream of TLS/BLS in the transit detection pipeline. TLS TCEs feed into AstroNet-Triage for classification.",
-      "community": 12,
+      "community": 13,
       "norm_label": "astronet-triage",
       "id": "arxiv_1901_02015_astronet_triage"
     },
@@ -4903,7 +4912,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "GPC (Gradient boosted Planet Classifier) paper (arXiv:2008.10516); uses even/odd depth difference as a feature, connecting TLS's built-in diagnostic to the GPC vetting pipeline.",
-      "community": 12,
+      "community": 13,
       "norm_label": "armstrong et al. 2021 (gpc)",
       "id": "arxiv_1901_02015_armstrong2021"
     },
@@ -4916,7 +4925,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Original BLS algorithm paper (arXiv:astro-ph/0206099); defines box-shaped transit model and SR statistic that TLS supersedes.",
-      "community": 12,
+      "community": 13,
       "norm_label": "kovacs et al. 2002 (bls paper)",
       "id": "arxiv_1901_02015_kovacs2002"
     },
@@ -8742,6 +8751,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "timeline.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "toi_triage_timeline_block_4_weeks_7_8_multi_modal_extension",
+      "target": "toi_triage_timeline_week_8_hyperparameter_search_train_and_ablate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "timeline.md",
       "source_location": "L84",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -11487,5 +11506,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "590f6769195d380ebd0bff33a1bd0ab1bb16b161"
+  "built_at_commit": "5e9869d124a14c936376a08e931c04116618c968"
 }

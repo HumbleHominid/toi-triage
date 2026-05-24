@@ -1,16 +1,16 @@
 # Graph Report - toi-triage  (2026-05-24)
 
 ## Corpus Check
-- 32 files · ~16,316 words
+- 32 files · ~16,503 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 461 nodes · 652 edges · 29 communities (27 shown, 2 thin omitted)
+- 462 nodes · 653 edges · 29 communities (27 shown, 2 thin omitted)
 - Extraction: 91% EXTRACTED · 9% INFERRED · 0% AMBIGUOUS · INFERRED: 58 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `590f6769`
+- Built from commit: `5e9869d1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -71,7 +71,7 @@ Nodes (52): Artificial Transit Injection, AUTOVETTER, Data Validation (DV) Pipel
 
 ### Community 1 - "Preprocessing Code & Tests"
 Cohesion: 0.06
-Nodes (38): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, synthetic_light_curve, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean. (+30 more)
+Nodes (37): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, synthetic_light_curve, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean. (+29 more)
 
 ### Community 2 - "Kepler Exoplanet Classifiers — AstroNet & ExoMiner"
 Cohesion: 0.08
@@ -79,7 +79,7 @@ Nodes (35): Human Supervision Requirement (AstroNet-K2), K2-293b, K2-294b, K2 De
 
 ### Community 3 - "Dashboard & Prediction Pipeline"
 Cohesion: 0.07
-Nodes (43): load_predictions, load_retrospective, load_toi_catalog, main, panel_ranked_queue, panel_retrospective, panel_tic_lookup, fetch_toi_table (+35 more)
+Nodes (40): load_predictions, load_retrospective, load_toi_catalog, main, panel_ranked_queue, panel_retrospective, panel_tic_lookup, load_predictions() (+32 more)
 
 ### Community 4 - "Calibration & Operational Evaluation"
 Cohesion: 0.09
@@ -91,15 +91,15 @@ Nodes (17): MultiModalModel, Multi-modal model: Astronet + stellar parameters + 
 
 ### Community 6 - "Ansdell 2018 — Stellar Parameters Extension"
 Cohesion: 0.09
-Nodes (20): Ansdell et al. 2018 (arXiv:1810.13434), Armstrong et al. 2021 — Exoplanet Validation with ML (arXiv:2008.10516), Kovacs et al. 2002 — BLS algorithm (arXiv:astro-ph/0206099), Shallue & Vanderburg 2018 (arXiv:1712.05044), Tey et al. 2023 (arXiv:2301.01371), A calibrated triage system for TESS exoplanet candidates, Approach, Deliverables (+12 more)
+Nodes (21): Ansdell et al. 2018 (arXiv:1810.13434), Armstrong et al. 2021 — Exoplanet Validation with ML (arXiv:2008.10516), Kovacs et al. 2002 — BLS algorithm (arXiv:astro-ph/0206099), Shallue & Vanderburg 2018 (arXiv:1712.05044), Tey et al. 2023 (arXiv:2301.01371), Yu et al. 2019 (arXiv:1904.02726), A calibrated triage system for TESS exoplanet candidates, Approach (+13 more)
 
 ### Community 7 - "Light Curve Data Access"
-Cohesion: 0.12
-Nodes (17): preprocess_lc, sigma_clip, spline_detrend, preprocess_lc(), PDCSAP light curve detrending: sigma clipping and spline normalisation., Remove outlier cadences beyond sigma standard deviations from the median.      A, # TODO: iteratively mask cadences where |flux - median| > sigma * std, Fit and divide out a piecewise cubic spline to remove long-term trends.      Pro (+9 more)
+Cohesion: 0.11
+Nodes (18): preprocess_lc, sigma_clip, spline_detrend, preprocess_lc(), PDCSAP light curve detrending: sigma clipping and spline normalisation., Remove outlier cadences beyond sigma standard deviations from the median.      A, # TODO: iteratively mask cadences where |flux - median| > sigma * std, Fit and divide out a piecewise cubic spline to remove long-term trends.      Pro (+10 more)
 
 ### Community 8 - "TOI/KOI Catalog Access"
-Cohesion: 0.1
-Nodes (20): 12-week timeline: `toi-triage`, Block 1 (Weeks 1–2): Immersion and plumbing, Block 2 (Weeks 3–4): Preprocessing pipeline, Block 3 (Weeks 5–6): Baseline replication, Block 4 (Weeks 7–8): Multi-modal extension, Block 5 (Weeks 9–10): Calibration, cross-mission, dashboard, Block 6 (Weeks 11–12): Polish, automation, writeup, Post-launch: the retrospective compounds (+12 more)
+Cohesion: 0.09
+Nodes (21): 12-week timeline: `toi-triage`, Block 1 (Weeks 1–2): Immersion and plumbing, Block 2 (Weeks 3–4): Preprocessing pipeline, Block 3 (Weeks 5–6): Baseline replication, Block 4 (Weeks 7–8): Multi-modal extension, Block 5 (Weeks 9–10): Calibration, cross-mission, dashboard, Block 6 (Weeks 11–12): Polish, automation, writeup, Post-launch: the retrospective compounds (+13 more)
 
 ### Community 9 - "Star-Disjoint Dataset Splits"
 Cohesion: 0.13
@@ -110,16 +110,16 @@ Cohesion: 0.16
 Nodes (18): 98.0% Accuracy, 97.5% Average Precision on DR24 KOI Test Set, AstroNet Extended with Stellar Parameters (Ansdell et al. 2018), Centroid Motion Features (third auxiliary input channel), Data Augmentation to Alleviate Model Over-fitting, Stellar Parameters Constrain Physically Plausible Transit Depths, Dual-Branch CNN (Global + Local View), Scientific Domain Knowledge Improves Exoplanet Transit Classification with Deep Learning, Stellar Parameters Input Vector (Teff, logg, metallicity, radius, mass) (+10 more)
 
 ### Community 11 - "Astronet-Triage-v2 & TESS FFI Pipeline"
+Cohesion: 0.17
+Nodes (14): fetch_koi_table, fetch_stellar_parameters, fetch_toi_table, fetch_koi_table(), fetch_stellar_parameters(), fetch_toi_table(), Fetch and cache KOI and TOI catalog tables from NASA Exoplanet Archive., Return the Kepler DR25 cumulative KOI table with dispositions.      Fetches from (+6 more)
+
+### Community 12 - "Dashboard Tests"
 Cohesion: 0.2
 Nodes (14): _assert_disjoint(), Star-disjoint and time-based dataset splits.  IMPORTANT: Never use random row sp, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, # TODO: shuffle unique star IDs with seed, slice into val/test/train, Split a DataFrame chronologically: train < val_cutoff <= val < test_cutoff <= te, # TODO: slice df by time thresholds, then call _assert_disjoint., Raise ValueError if any star ID appears in more than one split.      Args:, # TODO: compute pairwise set intersections; raise with a descriptive (+6 more)
 
-### Community 12 - "Dashboard Tests"
+### Community 13 - "Catalog Tests"
 Cohesion: 0.17
 Nodes (15): Armstrong et al. 2021 (GPC), AstroNet-Triage, BLS Algorithm (Box Least Squares), Kepler Mission / DR25, Kovacs et al. 2002 (BLS paper), Odd/Even Transit Depth Diagnostic, Physical Transit Shape Model, Planet Recovery Rate Comparison (+7 more)
-
-### Community 13 - "Catalog Tests"
-Cohesion: 0.16
-Nodes (12): fetch_koi_table, fetch_stellar_parameters, fetch_koi_table(), fetch_stellar_parameters(), fetch_toi_table(), Fetch and cache KOI and TOI catalog tables from NASA Exoplanet Archive., Return the Kepler DR25 cumulative KOI table with dispositions.      Fetches from, # TODO: use astroquery.ipac.nexsci.nasa_exoplanet_archive to fetch (+4 more)
 
 ### Community 14 - "Dataset Split Tests"
 Cohesion: 0.22
@@ -150,7 +150,7 @@ Cohesion: 0.29
 Nodes (6): CLAUDE.md, Commit Authorship, Core Principles, Documentation Style, graphify, Python Environment
 
 ## Knowledge Gaps
-- **140 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Tests for src/eval/operational.py.` (+135 more)
+- **141 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Tests for src/eval/operational.py.` (+136 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -158,11 +158,11 @@ Nodes (6): CLAUDE.md, Commit Authorship, Core Principles, Documentation Style, g
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `TemperatureScaling` connect `Calibration & Operational Evaluation` to `Kepler Exoplanet Classifiers — AstroNet & ExoMiner`?**
-  _High betweenness centrality (0.211) - this node is a cross-community bridge._
-- **Why does `Astronet` connect `Kepler Exoplanet Classifiers — AstroNet & ExoMiner` to `Model Implementation, Tests & AstroNet-K2`, `Dashboard Tests`?**
-  _High betweenness centrality (0.209) - this node is a cross-community bridge._
+  _High betweenness centrality (0.210) - this node is a cross-community bridge._
+- **Why does `Astronet` connect `Kepler Exoplanet Classifiers — AstroNet & ExoMiner` to `Model Implementation, Tests & AstroNet-K2`, `Catalog Tests`?**
+  _High betweenness centrality (0.208) - this node is a cross-community bridge._
 - **Why does `NotImplementedError scaffold pattern` connect `Kepler Exoplanet Classifiers — AstroNet & ExoMiner` to `Light Curve Data Access`?**
-  _High betweenness centrality (0.203) - this node is a cross-community bridge._
+  _High betweenness centrality (0.202) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Astronet` (e.g. with `AstronetBranch` and `NotImplementedError scaffold pattern`) actually correct?**
   _`Astronet` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 3 inferred relationships involving `ExoMiner` (e.g. with `Multi-Diagnostic Fusion Architecture` and `Centroid Time Series Sub-Network`) actually correct?**
@@ -170,4 +170,4 @@ _Questions this graph is uniquely positioned to answer:_
 - **Are the 2 inferred relationships involving `MultiModalModel` (e.g. with `Astronet` and `NotImplementedError scaffold pattern`) actually correct?**
   _`MultiModalModel` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.` to the rest of the system?**
-  _140 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _141 weakly-connected nodes found - possible documentation gaps or missing edges._
