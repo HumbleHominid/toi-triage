@@ -4882,9 +4882,9 @@
       "source_file": "tests/test_detrend.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_detrend_py",
-      "target": "tests_test_detrend_test_sigma_clip_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_detrend_test_sigma_clip_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -4892,9 +4892,9 @@
       "source_file": "tests/test_detrend.py",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_detrend_py",
-      "target": "tests_test_detrend_test_spline_detrend_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_detrend_test_spline_detrend_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -4902,9 +4902,9 @@
       "source_file": "tests/test_detrend.py",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_detrend_py",
-      "target": "tests_test_detrend_test_preprocess_lc_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_detrend_test_preprocess_lc_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -4912,9 +4912,9 @@
       "source_file": "tests/test_detrend.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_detrend_rationale_1",
-      "target": "tests_test_detrend_py",
-      "confidence_score": 1.0
+      "target": "tests_test_detrend_py"
     },
     {
       "relation": "contains",
@@ -4962,9 +4962,9 @@
       "source_file": "tests/conftest.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_conftest_py",
-      "target": "tests_conftest_synthetic_light_curve",
-      "confidence_score": 1.0
+      "target": "tests_conftest_synthetic_light_curve"
     },
     {
       "relation": "rationale_for",
@@ -4992,9 +4992,9 @@
       "source_file": "tests/conftest.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_conftest_rationale_11",
-      "target": "tests_conftest_synthetic_light_curve",
-      "confidence_score": 1.0
+      "target": "tests_conftest_synthetic_light_curve"
     },
     {
       "relation": "rationale_for",
@@ -5012,9 +5012,9 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_catalog_py",
-      "target": "tests_test_catalog_test_fetch_koi_table_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_catalog_test_fetch_koi_table_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5022,9 +5022,9 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_catalog_py",
-      "target": "tests_test_catalog_test_fetch_toi_table_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_catalog_test_fetch_toi_table_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5032,9 +5032,9 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_catalog_py",
-      "target": "tests_test_catalog_test_fetch_stellar_parameters_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_catalog_test_fetch_stellar_parameters_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5082,9 +5082,9 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_splits_py",
-      "target": "tests_test_splits_test_star_disjoint_split_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_splits_test_star_disjoint_split_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5092,9 +5092,9 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_splits_py",
-      "target": "tests_test_splits_test_time_based_split_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_splits_test_time_based_split_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5102,9 +5102,9 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_splits_py",
-      "target": "tests_test_splits_test_assert_disjoint_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_splits_test_assert_disjoint_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5152,9 +5152,9 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_operational_py",
-      "target": "tests_test_operational_test_top_n_precision_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_operational_test_top_n_precision_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5162,9 +5162,9 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_operational_py",
-      "target": "tests_test_operational_test_retrospective_table_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_operational_test_retrospective_table_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5172,9 +5172,9 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_operational_py",
-      "target": "tests_test_operational_test_rank_unvetted_tois_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_operational_test_rank_unvetted_tois_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5222,9 +5222,9 @@
       "source_file": "tests/test_views.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_views_py",
-      "target": "tests_test_views_test_phase_fold_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_views_test_phase_fold_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5232,9 +5232,9 @@
       "source_file": "tests/test_views.py",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_views_py",
-      "target": "tests_test_views_test_global_view_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_views_test_global_view_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5242,9 +5242,9 @@
       "source_file": "tests/test_views.py",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_views_py",
-      "target": "tests_test_views_test_local_view_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_views_test_local_view_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5302,9 +5302,9 @@
       "source_file": "tests/test_multimodal.py",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_multimodal_py",
-      "target": "tests_test_multimodal_test_stellar_params_head_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_multimodal_test_stellar_params_head_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5312,9 +5312,9 @@
       "source_file": "tests/test_multimodal.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_multimodal_py",
-      "target": "tests_test_multimodal_test_multimodal_model_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_multimodal_test_multimodal_model_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5384,9 +5384,9 @@
       "source_file": "tests/test_astronet.py",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_astronet_py",
-      "target": "tests_test_astronet_test_conv_block_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_astronet_test_conv_block_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5394,9 +5394,9 @@
       "source_file": "tests/test_astronet.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_astronet_py",
-      "target": "tests_test_astronet_test_astronet_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_astronet_test_astronet_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5456,9 +5456,9 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_calibration_py",
-      "target": "tests_test_calibration_test_ece_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_calibration_test_ece_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5466,9 +5466,9 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_calibration_py",
-      "target": "tests_test_calibration_test_reliability_diagram_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_calibration_test_reliability_diagram_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5476,9 +5476,9 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_calibration_py",
-      "target": "tests_test_calibration_test_temperature_scaling_forward_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_calibration_test_temperature_scaling_forward_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5526,9 +5526,9 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_lightcurves_py",
-      "target": "tests_test_lightcurves_test_download_kepler_lc_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_lightcurves_test_download_kepler_lc_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5536,9 +5536,9 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_lightcurves_py",
-      "target": "tests_test_lightcurves_test_download_tess_lc_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_lightcurves_test_download_tess_lc_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5546,9 +5546,9 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_lightcurves_py",
-      "target": "tests_test_lightcurves_test_lc_to_arrays_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_lightcurves_test_lc_to_arrays_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5606,9 +5606,9 @@
       "source_file": "tests/test_app.py",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_app_py",
-      "target": "tests_test_app_test_load_predictions_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_app_test_load_predictions_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5616,9 +5616,9 @@
       "source_file": "tests/test_app.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_app_py",
-      "target": "tests_test_app_test_load_toi_catalog_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_app_test_load_toi_catalog_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5626,9 +5626,9 @@
       "source_file": "tests/test_app.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_app_py",
-      "target": "tests_test_app_test_load_retrospective_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_app_test_load_retrospective_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5676,9 +5676,9 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_centroids_py",
-      "target": "tests_test_centroids_test_compute_centroid_offsets_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_centroids_test_compute_centroid_offsets_raises_not_implemented"
     },
     {
       "relation": "contains",
@@ -5686,9 +5686,9 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_centroids_py",
-      "target": "tests_test_centroids_test_centroid_view_raises_not_implemented",
-      "confidence_score": 1.0
+      "target": "tests_test_centroids_test_centroid_view_raises_not_implemented"
     },
     {
       "relation": "rationale_for",
@@ -5726,9 +5726,9 @@
       "source_file": "src/toi_triage/preprocess/detrend.py",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_detrend_py",
-      "target": "preprocess_detrend_sigma_clip",
-      "confidence_score": 1.0
+      "target": "preprocess_detrend_sigma_clip"
     },
     {
       "relation": "contains",
@@ -5736,9 +5736,9 @@
       "source_file": "src/toi_triage/preprocess/detrend.py",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_detrend_py",
-      "target": "preprocess_detrend_spline_detrend",
-      "confidence_score": 1.0
+      "target": "preprocess_detrend_spline_detrend"
     },
     {
       "relation": "contains",
@@ -5746,9 +5746,9 @@
       "source_file": "src/toi_triage/preprocess/detrend.py",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_detrend_py",
-      "target": "preprocess_detrend_preprocess_lc",
-      "confidence_score": 1.0
+      "target": "preprocess_detrend_preprocess_lc"
     },
     {
       "relation": "rationale_for",
@@ -5826,9 +5826,9 @@
       "source_file": "src/toi_triage/preprocess/detrend.py",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_detrend_rationale_13",
-      "target": "preprocess_detrend_sigma_clip",
-      "confidence_score": 1.0
+      "target": "preprocess_detrend_sigma_clip"
     },
     {
       "relation": "rationale_for",
@@ -5836,9 +5836,9 @@
       "source_file": "src/toi_triage/preprocess/detrend.py",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_detrend_rationale_33",
-      "target": "preprocess_detrend_spline_detrend",
-      "confidence_score": 1.0
+      "target": "preprocess_detrend_spline_detrend"
     },
     {
       "relation": "rationale_for",
@@ -5846,9 +5846,9 @@
       "source_file": "src/toi_triage/preprocess/detrend.py",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_detrend_rationale_58",
-      "target": "preprocess_detrend_preprocess_lc",
-      "confidence_score": 1.0
+      "target": "preprocess_detrend_preprocess_lc"
     },
     {
       "relation": "rationale_for",
@@ -5886,9 +5886,9 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_centroids_py",
-      "target": "preprocess_centroids_compute_centroid_offsets",
-      "confidence_score": 1.0
+      "target": "preprocess_centroids_compute_centroid_offsets"
     },
     {
       "relation": "contains",
@@ -5896,9 +5896,9 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_centroids_py",
-      "target": "preprocess_centroids_centroid_view",
-      "confidence_score": 1.0
+      "target": "preprocess_centroids_centroid_view"
     },
     {
       "relation": "rationale_for",
@@ -5956,9 +5956,9 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_centroids_rationale_20",
-      "target": "preprocess_centroids_compute_centroid_offsets",
-      "confidence_score": 1.0
+      "target": "preprocess_centroids_compute_centroid_offsets"
     },
     {
       "relation": "rationale_for",
@@ -5966,9 +5966,9 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_centroids_rationale_48",
-      "target": "preprocess_centroids_centroid_view",
-      "confidence_score": 1.0
+      "target": "preprocess_centroids_centroid_view"
     },
     {
       "relation": "rationale_for",
@@ -5996,9 +5996,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_views_py",
-      "target": "preprocess_views_phase_fold",
-      "confidence_score": 1.0
+      "target": "preprocess_views_phase_fold"
     },
     {
       "relation": "contains",
@@ -6006,9 +6006,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_views_py",
-      "target": "preprocess_views_bin_phase_curve",
-      "confidence_score": 1.0
+      "target": "preprocess_views_bin_phase_curve"
     },
     {
       "relation": "contains",
@@ -6016,9 +6016,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_views_py",
-      "target": "preprocess_views_global_view",
-      "confidence_score": 1.0
+      "target": "preprocess_views_global_view"
     },
     {
       "relation": "contains",
@@ -6026,9 +6026,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L90",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_preprocess_views_py",
-      "target": "preprocess_views_local_view",
-      "confidence_score": 1.0
+      "target": "preprocess_views_local_view"
     },
     {
       "relation": "rationale_for",
@@ -6126,9 +6126,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_views_rationale_24",
-      "target": "preprocess_views_phase_fold",
-      "confidence_score": 1.0
+      "target": "preprocess_views_phase_fold"
     },
     {
       "relation": "rationale_for",
@@ -6136,9 +6136,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_views_rationale_47",
-      "target": "preprocess_views_bin_phase_curve",
-      "confidence_score": 1.0
+      "target": "preprocess_views_bin_phase_curve"
     },
     {
       "relation": "rationale_for",
@@ -6146,9 +6146,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_views_rationale_73",
-      "target": "preprocess_views_global_view",
-      "confidence_score": 1.0
+      "target": "preprocess_views_global_view"
     },
     {
       "relation": "rationale_for",
@@ -6156,9 +6156,9 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "preprocess_views_rationale_98",
-      "target": "preprocess_views_local_view",
-      "confidence_score": 1.0
+      "target": "preprocess_views_local_view"
     },
     {
       "relation": "rationale_for",
@@ -6206,9 +6206,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_models_multimodal_py",
-      "target": "models_multimodal_stellarparamshead",
-      "confidence_score": 1.0
+      "target": "models_multimodal_stellarparamshead"
     },
     {
       "relation": "contains",
@@ -6216,9 +6216,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L39",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_models_multimodal_py",
-      "target": "models_multimodal_multimodalmodel",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel"
     },
     {
       "relation": "rationale_for",
@@ -6296,9 +6296,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_rationale_95",
-      "target": "src_toi_triage_models_multimodal_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_multimodal_py"
     },
     {
       "relation": "contains",
@@ -6336,9 +6336,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_stellarparamshead",
-      "target": "models_multimodal_stellarparamshead_init",
-      "confidence_score": 1.0
+      "target": "models_multimodal_stellarparamshead_init"
     },
     {
       "relation": "method",
@@ -6346,9 +6346,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_stellarparamshead",
-      "target": "models_multimodal_stellarparamshead_forward",
-      "confidence_score": 1.0
+      "target": "models_multimodal_stellarparamshead_forward"
     },
     {
       "relation": "rationale_for",
@@ -6356,9 +6356,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_rationale_22",
-      "target": "models_multimodal_stellarparamshead",
-      "confidence_score": 1.0
+      "target": "models_multimodal_stellarparamshead"
     },
     {
       "relation": "uses",
@@ -6366,9 +6366,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L18",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "models_multimodal_stellarparamshead",
-      "target": "models_astronet_astronetbranch",
-      "confidence_score": 0.5
+      "target": "models_astronet_astronetbranch"
     },
     {
       "relation": "calls",
@@ -6377,9 +6377,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_stellarparamshead_init",
-      "target": "models_multimodal_multimodalmodel_init",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel_init"
     },
     {
       "relation": "method",
@@ -6387,9 +6387,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_multimodalmodel",
-      "target": "models_multimodal_multimodalmodel_init",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel_init"
     },
     {
       "relation": "method",
@@ -6397,9 +6397,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_multimodalmodel",
-      "target": "models_multimodal_multimodalmodel_forward",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel_forward"
     },
     {
       "relation": "method",
@@ -6407,9 +6407,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_multimodalmodel",
-      "target": "models_multimodal_multimodalmodel_training_step",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel_training_step"
     },
     {
       "relation": "method",
@@ -6417,9 +6417,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_multimodalmodel",
-      "target": "models_multimodal_multimodalmodel_validation_step",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel_validation_step"
     },
     {
       "relation": "method",
@@ -6427,9 +6427,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_multimodalmodel",
-      "target": "models_multimodal_multimodalmodel_configure_optimizers",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel_configure_optimizers"
     },
     {
       "relation": "rationale_for",
@@ -6437,9 +6437,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_multimodal_rationale_40",
-      "target": "models_multimodal_multimodalmodel",
-      "confidence_score": 1.0
+      "target": "models_multimodal_multimodalmodel"
     },
     {
       "relation": "uses",
@@ -6447,9 +6447,9 @@
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L18",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "models_multimodal_multimodalmodel",
-      "target": "models_astronet_astronetbranch",
-      "confidence_score": 0.5
+      "target": "models_astronet_astronetbranch"
     },
     {
       "relation": "rationale_for",
@@ -6477,9 +6477,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_models_astronet_py",
-      "target": "models_astronet_convblock",
-      "confidence_score": 1.0
+      "target": "models_astronet_convblock"
     },
     {
       "relation": "contains",
@@ -6487,9 +6487,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_models_astronet_py",
-      "target": "models_astronet_astronetbranch",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronetbranch"
     },
     {
       "relation": "contains",
@@ -6497,9 +6497,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_models_astronet_py",
-      "target": "models_astronet_astronet",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet"
     },
     {
       "relation": "rationale_for",
@@ -6507,9 +6507,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_1",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6517,9 +6517,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_26",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6527,9 +6527,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_31",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6537,9 +6537,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_45",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6547,9 +6547,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_50",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6557,9 +6557,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_72",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6567,9 +6567,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L81",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_81",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6577,9 +6577,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_89",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6587,9 +6587,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L97",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_97",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "rationale_for",
@@ -6597,9 +6597,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_101",
-      "target": "src_toi_triage_models_astronet_py",
-      "confidence_score": 1.0
+      "target": "src_toi_triage_models_astronet_py"
     },
     {
       "relation": "method",
@@ -6607,9 +6607,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_convblock",
-      "target": "models_astronet_convblock_init",
-      "confidence_score": 1.0
+      "target": "models_astronet_convblock_init"
     },
     {
       "relation": "method",
@@ -6617,9 +6617,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_convblock",
-      "target": "models_astronet_convblock_forward",
-      "confidence_score": 1.0
+      "target": "models_astronet_convblock_forward"
     },
     {
       "relation": "rationale_for",
@@ -6627,9 +6627,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_17",
-      "target": "models_astronet_convblock",
-      "confidence_score": 1.0
+      "target": "models_astronet_convblock"
     },
     {
       "relation": "calls",
@@ -6638,9 +6638,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_convblock_init",
-      "target": "models_astronet_astronet_init",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_init"
     },
     {
       "relation": "method",
@@ -6648,9 +6648,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronetbranch",
-      "target": "models_astronet_astronetbranch_init",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronetbranch_init"
     },
     {
       "relation": "method",
@@ -6658,9 +6658,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronetbranch",
-      "target": "models_astronet_astronetbranch_forward",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronetbranch_forward"
     },
     {
       "relation": "rationale_for",
@@ -6668,9 +6668,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_36",
-      "target": "models_astronet_astronetbranch",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronetbranch"
     },
     {
       "relation": "calls",
@@ -6679,9 +6679,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronetbranch_init",
-      "target": "models_astronet_astronet_init",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_init"
     },
     {
       "relation": "method",
@@ -6689,9 +6689,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronet",
-      "target": "models_astronet_astronet_init",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_init"
     },
     {
       "relation": "method",
@@ -6699,9 +6699,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronet",
-      "target": "models_astronet_astronet_forward",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_forward"
     },
     {
       "relation": "method",
@@ -6709,9 +6709,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L84",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronet",
-      "target": "models_astronet_astronet_training_step",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_training_step"
     },
     {
       "relation": "method",
@@ -6719,9 +6719,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L92",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronet",
-      "target": "models_astronet_astronet_validation_step",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_validation_step"
     },
     {
       "relation": "method",
@@ -6729,9 +6729,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_astronet",
-      "target": "models_astronet_astronet_configure_optimizers",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet_configure_optimizers"
     },
     {
       "relation": "rationale_for",
@@ -6739,9 +6739,9 @@
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "models_astronet_rationale_55",
-      "target": "models_astronet_astronet",
-      "confidence_score": 1.0
+      "target": "models_astronet_astronet"
     },
     {
       "relation": "method",
@@ -7069,9 +7069,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_load_predictions",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_predictions"
     },
     {
       "relation": "contains",
@@ -7079,9 +7079,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_load_toi_catalog",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_toi_catalog"
     },
     {
       "relation": "contains",
@@ -7089,9 +7089,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_load_retrospective",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_retrospective"
     },
     {
       "relation": "contains",
@@ -7099,9 +7099,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_panel_tic_lookup",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_tic_lookup"
     },
     {
       "relation": "contains",
@@ -7109,9 +7109,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_panel_ranked_queue",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_ranked_queue"
     },
     {
       "relation": "contains",
@@ -7119,9 +7119,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_panel_retrospective",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_retrospective"
     },
     {
       "relation": "contains",
@@ -7129,9 +7129,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L109",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_dashboard_app_py",
-      "target": "dashboard_app_main",
-      "confidence_score": 1.0
+      "target": "dashboard_app_main"
     },
     {
       "relation": "rationale_for",
@@ -7280,9 +7280,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L114",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_main",
-      "target": "dashboard_app_load_predictions",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_predictions"
     },
     {
       "relation": "rationale_for",
@@ -7290,9 +7290,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_27",
-      "target": "dashboard_app_load_predictions",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_predictions"
     },
     {
       "relation": "calls",
@@ -7301,9 +7301,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L115",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_main",
-      "target": "dashboard_app_load_toi_catalog",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_toi_catalog"
     },
     {
       "relation": "rationale_for",
@@ -7311,9 +7311,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L39",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_39",
-      "target": "dashboard_app_load_toi_catalog",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_toi_catalog"
     },
     {
       "relation": "calls",
@@ -7322,9 +7322,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L116",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_main",
-      "target": "dashboard_app_load_retrospective",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_retrospective"
     },
     {
       "relation": "rationale_for",
@@ -7332,9 +7332,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_50",
-      "target": "dashboard_app_load_retrospective",
-      "confidence_score": 1.0
+      "target": "dashboard_app_load_retrospective"
     },
     {
       "relation": "calls",
@@ -7343,9 +7343,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_main",
-      "target": "dashboard_app_panel_tic_lookup",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_tic_lookup"
     },
     {
       "relation": "rationale_for",
@@ -7353,9 +7353,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_64",
-      "target": "dashboard_app_panel_tic_lookup",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_tic_lookup"
     },
     {
       "relation": "calls",
@@ -7364,9 +7364,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L123",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_main",
-      "target": "dashboard_app_panel_ranked_queue",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_ranked_queue"
     },
     {
       "relation": "rationale_for",
@@ -7374,9 +7374,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_80",
-      "target": "dashboard_app_panel_ranked_queue",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_ranked_queue"
     },
     {
       "relation": "calls",
@@ -7385,9 +7385,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L125",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_main",
-      "target": "dashboard_app_panel_retrospective",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_retrospective"
     },
     {
       "relation": "rationale_for",
@@ -7395,9 +7395,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_95",
-      "target": "dashboard_app_panel_retrospective",
-      "confidence_score": 1.0
+      "target": "dashboard_app_panel_retrospective"
     },
     {
       "relation": "rationale_for",
@@ -7405,9 +7405,9 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dashboard_app_rationale_110",
-      "target": "dashboard_app_main",
-      "confidence_score": 1.0
+      "target": "dashboard_app_main"
     },
     {
       "relation": "rationale_for",
@@ -7485,9 +7485,9 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_eval_operational_py",
-      "target": "eval_operational_top_n_precision",
-      "confidence_score": 1.0
+      "target": "eval_operational_top_n_precision"
     },
     {
       "relation": "contains",
@@ -7495,9 +7495,9 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_eval_operational_py",
-      "target": "eval_operational_retrospective_table",
-      "confidence_score": 1.0
+      "target": "eval_operational_retrospective_table"
     },
     {
       "relation": "contains",
@@ -7505,9 +7505,9 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_eval_operational_py",
-      "target": "eval_operational_rank_unvetted_tois",
-      "confidence_score": 1.0
+      "target": "eval_operational_rank_unvetted_tois"
     },
     {
       "relation": "rationale_for",
@@ -7585,9 +7585,9 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_operational_rationale_23",
-      "target": "eval_operational_top_n_precision",
-      "confidence_score": 1.0
+      "target": "eval_operational_top_n_precision"
     },
     {
       "relation": "rationale_for",
@@ -7595,9 +7595,9 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_operational_rationale_50",
-      "target": "eval_operational_retrospective_table",
-      "confidence_score": 1.0
+      "target": "eval_operational_retrospective_table"
     },
     {
       "relation": "rationale_for",
@@ -7605,9 +7605,9 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_operational_rationale_76",
-      "target": "eval_operational_rank_unvetted_tois",
-      "confidence_score": 1.0
+      "target": "eval_operational_rank_unvetted_tois"
     },
     {
       "relation": "rationale_for",
@@ -7645,9 +7645,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_eval_calibration_py",
-      "target": "eval_calibration_expected_calibration_error",
-      "confidence_score": 1.0
+      "target": "eval_calibration_expected_calibration_error"
     },
     {
       "relation": "contains",
@@ -7655,9 +7655,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_eval_calibration_py",
-      "target": "eval_calibration_reliability_diagram",
-      "confidence_score": 1.0
+      "target": "eval_calibration_reliability_diagram"
     },
     {
       "relation": "contains",
@@ -7665,9 +7665,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_eval_calibration_py",
-      "target": "eval_calibration_temperaturescaling",
-      "confidence_score": 1.0
+      "target": "eval_calibration_temperaturescaling"
     },
     {
       "relation": "rationale_for",
@@ -7755,9 +7755,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_rationale_20",
-      "target": "eval_calibration_expected_calibration_error",
-      "confidence_score": 1.0
+      "target": "eval_calibration_expected_calibration_error"
     },
     {
       "relation": "rationale_for",
@@ -7765,9 +7765,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_rationale_47",
-      "target": "eval_calibration_reliability_diagram",
-      "confidence_score": 1.0
+      "target": "eval_calibration_reliability_diagram"
     },
     {
       "relation": "method",
@@ -7775,9 +7775,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_temperaturescaling",
-      "target": "eval_calibration_temperaturescaling_init",
-      "confidence_score": 1.0
+      "target": "eval_calibration_temperaturescaling_init"
     },
     {
       "relation": "method",
@@ -7785,9 +7785,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_temperaturescaling",
-      "target": "eval_calibration_temperaturescaling_forward",
-      "confidence_score": 1.0
+      "target": "eval_calibration_temperaturescaling_forward"
     },
     {
       "relation": "method",
@@ -7795,9 +7795,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L84",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_temperaturescaling",
-      "target": "eval_calibration_temperaturescaling_fit",
-      "confidence_score": 1.0
+      "target": "eval_calibration_temperaturescaling_fit"
     },
     {
       "relation": "rationale_for",
@@ -7805,9 +7805,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_rationale_67",
-      "target": "eval_calibration_temperaturescaling",
-      "confidence_score": 1.0
+      "target": "eval_calibration_temperaturescaling"
     },
     {
       "relation": "rationale_for",
@@ -7815,9 +7815,9 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "eval_calibration_rationale_80",
-      "target": "eval_calibration_temperaturescaling_forward",
-      "confidence_score": 1.0
+      "target": "eval_calibration_temperaturescaling_forward"
     },
     {
       "relation": "rationale_for",
@@ -7875,9 +7875,9 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_catalog_py",
-      "target": "data_catalog_fetch_koi_table",
-      "confidence_score": 1.0
+      "target": "data_catalog_fetch_koi_table"
     },
     {
       "relation": "contains",
@@ -7885,9 +7885,9 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_catalog_py",
-      "target": "data_catalog_fetch_toi_table",
-      "confidence_score": 1.0
+      "target": "data_catalog_fetch_toi_table"
     },
     {
       "relation": "contains",
@@ -7895,9 +7895,9 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_catalog_py",
-      "target": "data_catalog_fetch_stellar_parameters",
-      "confidence_score": 1.0
+      "target": "data_catalog_fetch_stellar_parameters"
     },
     {
       "relation": "rationale_for",
@@ -7975,9 +7975,9 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_catalog_rationale_11",
-      "target": "data_catalog_fetch_koi_table",
-      "confidence_score": 1.0
+      "target": "data_catalog_fetch_koi_table"
     },
     {
       "relation": "rationale_for",
@@ -7985,9 +7985,9 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_catalog_rationale_30",
-      "target": "data_catalog_fetch_toi_table",
-      "confidence_score": 1.0
+      "target": "data_catalog_fetch_toi_table"
     },
     {
       "relation": "rationale_for",
@@ -7995,9 +7995,9 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_catalog_rationale_49",
-      "target": "data_catalog_fetch_stellar_parameters",
-      "confidence_score": 1.0
+      "target": "data_catalog_fetch_stellar_parameters"
     },
     {
       "relation": "rationale_for",
@@ -8035,9 +8035,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_lightcurves_py",
-      "target": "data_lightcurves_download_kepler_lc",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_download_kepler_lc"
     },
     {
       "relation": "contains",
@@ -8045,9 +8045,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_lightcurves_py",
-      "target": "data_lightcurves_download_tess_lc",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_download_tess_lc"
     },
     {
       "relation": "contains",
@@ -8055,9 +8055,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_lightcurves_py",
-      "target": "data_lightcurves_load_cached_lc",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_load_cached_lc"
     },
     {
       "relation": "contains",
@@ -8065,9 +8065,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_lightcurves_py",
-      "target": "data_lightcurves_lc_to_arrays",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_lc_to_arrays"
     },
     {
       "relation": "rationale_for",
@@ -8165,9 +8165,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_lightcurves_rationale_16",
-      "target": "data_lightcurves_download_kepler_lc",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_download_kepler_lc"
     },
     {
       "relation": "rationale_for",
@@ -8175,9 +8175,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L39",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_lightcurves_rationale_39",
-      "target": "data_lightcurves_download_tess_lc",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_download_tess_lc"
     },
     {
       "relation": "rationale_for",
@@ -8185,9 +8185,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L57",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_lightcurves_rationale_57",
-      "target": "data_lightcurves_load_cached_lc",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_load_cached_lc"
     },
     {
       "relation": "rationale_for",
@@ -8195,9 +8195,9 @@
       "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_lightcurves_rationale_72",
-      "target": "data_lightcurves_lc_to_arrays",
-      "confidence_score": 1.0
+      "target": "data_lightcurves_lc_to_arrays"
     },
     {
       "relation": "rationale_for",
@@ -8245,9 +8245,9 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_splits_py",
-      "target": "data_splits_star_disjoint_split",
-      "confidence_score": 1.0
+      "target": "data_splits_star_disjoint_split"
     },
     {
       "relation": "contains",
@@ -8255,9 +8255,9 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_splits_py",
-      "target": "data_splits_time_based_split",
-      "confidence_score": 1.0
+      "target": "data_splits_time_based_split"
     },
     {
       "relation": "contains",
@@ -8265,9 +8265,9 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_toi_triage_data_splits_py",
-      "target": "data_splits_assert_disjoint",
-      "confidence_score": 1.0
+      "target": "data_splits_assert_disjoint"
     },
     {
       "relation": "rationale_for",
@@ -8345,9 +8345,9 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_splits_rationale_23",
-      "target": "data_splits_star_disjoint_split",
-      "confidence_score": 1.0
+      "target": "data_splits_star_disjoint_split"
     },
     {
       "relation": "rationale_for",
@@ -8355,9 +8355,9 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_splits_rationale_52",
-      "target": "data_splits_time_based_split",
-      "confidence_score": 1.0
+      "target": "data_splits_time_based_split"
     },
     {
       "relation": "rationale_for",
@@ -8365,9 +8365,9 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "data_splits_rationale_79",
-      "target": "data_splits_assert_disjoint",
-      "confidence_score": 1.0
+      "target": "data_splits_assert_disjoint"
     },
     {
       "relation": "rationale_for",
@@ -8405,9 +8405,9 @@
       "source_file": "project_description.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "project_description_md",
-      "target": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates"
     },
     {
       "relation": "references",
@@ -8455,9 +8455,9 @@
       "source_file": "project_description.md",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_goal",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_goal"
     },
     {
       "relation": "contains",
@@ -8465,9 +8465,9 @@
       "source_file": "project_description.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_framing",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_framing"
     },
     {
       "relation": "contains",
@@ -8475,9 +8475,9 @@
       "source_file": "project_description.md",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_approach",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_approach"
     },
     {
       "relation": "contains",
@@ -8485,9 +8485,9 @@
       "source_file": "project_description.md",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_timeline",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_timeline"
     },
     {
       "relation": "contains",
@@ -8495,9 +8495,9 @@
       "source_file": "project_description.md",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_deliverables",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_deliverables"
     },
     {
       "relation": "contains",
@@ -8505,9 +8505,9 @@
       "source_file": "project_description.md",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_success_criteria",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_success_criteria"
     },
     {
       "relation": "contains",
@@ -8515,9 +8515,9 @@
       "source_file": "project_description.md",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_a_calibrated_triage_system_for_tess_exoplanet_candidates",
-      "target": "toi_triage_project_description_honest_scope_notes",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_honest_scope_notes"
     },
     {
       "relation": "contains",
@@ -8525,9 +8525,9 @@
       "source_file": "project_description.md",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_weeks_1_2_immersion_and_plumbing_20h",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_weeks_1_2_immersion_and_plumbing_20h"
     },
     {
       "relation": "contains",
@@ -8535,9 +8535,9 @@
       "source_file": "project_description.md",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_weeks_3_4_preprocessing_pipeline_25h",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_weeks_3_4_preprocessing_pipeline_25h"
     },
     {
       "relation": "contains",
@@ -8545,9 +8545,9 @@
       "source_file": "project_description.md",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_weeks_5_6_baseline_replication_25h",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_weeks_5_6_baseline_replication_25h"
     },
     {
       "relation": "contains",
@@ -8555,9 +8555,9 @@
       "source_file": "project_description.md",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_weeks_7_9_differentiation_35h",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_weeks_7_9_differentiation_35h"
     },
     {
       "relation": "contains",
@@ -8565,9 +8565,9 @@
       "source_file": "project_description.md",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_weeks_10_11_operational_evaluation_and_dashboard_25h",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_weeks_10_11_operational_evaluation_and_dashboard_25h"
     },
     {
       "relation": "contains",
@@ -8575,9 +8575,9 @@
       "source_file": "project_description.md",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_week_12_writeup_and_automation_15h",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_week_12_writeup_and_automation_15h"
     },
     {
       "relation": "contains",
@@ -8585,9 +8585,9 @@
       "source_file": "project_description.md",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_project_description_timeline",
-      "target": "toi_triage_project_description_weeks_13_16_buffer_and_retrospective",
-      "confidence_score": 1.0
+      "target": "toi_triage_project_description_weeks_13_16_buffer_and_retrospective"
     },
     {
       "relation": "contains",
@@ -8595,9 +8595,9 @@
       "source_file": "claude.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "claude_md",
-      "target": "toi_triage_claude_claude_md",
-      "confidence_score": 1.0
+      "target": "toi_triage_claude_claude_md"
     },
     {
       "relation": "contains",
@@ -8605,9 +8605,9 @@
       "source_file": "claude.md",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_claude_claude_md",
-      "target": "toi_triage_claude_core_principles",
-      "confidence_score": 1.0
+      "target": "toi_triage_claude_core_principles"
     },
     {
       "relation": "contains",
@@ -8615,9 +8615,9 @@
       "source_file": "claude.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_claude_claude_md",
-      "target": "toi_triage_claude_commit_authorship",
-      "confidence_score": 1.0
+      "target": "toi_triage_claude_commit_authorship"
     },
     {
       "relation": "contains",
@@ -8625,9 +8625,9 @@
       "source_file": "claude.md",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_claude_claude_md",
-      "target": "toi_triage_claude_documentation_style",
-      "confidence_score": 1.0
+      "target": "toi_triage_claude_documentation_style"
     },
     {
       "relation": "contains",
@@ -8635,9 +8635,9 @@
       "source_file": "claude.md",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_claude_claude_md",
-      "target": "toi_triage_claude_python_environment",
-      "confidence_score": 1.0
+      "target": "toi_triage_claude_python_environment"
     },
     {
       "relation": "contains",
@@ -8645,9 +8645,9 @@
       "source_file": "claude.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "toi_triage_claude_claude_md",
-      "target": "toi_triage_claude_graphify",
-      "confidence_score": 1.0
+      "target": "toi_triage_claude_graphify"
     },
     {
       "relation": "calls",
@@ -11098,5 +11098,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ab38bc787949f51d7afd921572cb2690e40f3542"
+  "built_at_commit": "9cdc25fe66e8699f5b3c73737f4f3231e493e473"
 }
