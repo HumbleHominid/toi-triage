@@ -151,9 +151,29 @@
     "mtime": 1779560802.0,
     "hash": "27d2b6c129ea0048c8c16460059a210e"
   },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_2111_10009.md": {
+    "mtime": 1779624403.8665175,
+    "hash": "2de15247491493d0625fc58eda9ff9e5"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_astro_ph_0206099.md": {
+    "mtime": 1779612184.6570303,
+    "hash": "fbbf07f380f163356a73206ac36db3dc"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1901_02015.md": {
+    "mtime": 1779614611.736894,
+    "hash": "a6c64c49a81b7a34d6d7420befaeeb1e"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1706_04599.md": {
+    "mtime": 1779612705.1825812,
+    "hash": "3ef4dbcc6135d4bd6921c90a68b12dc0"
+  },
   "/Users/mfryer/Code/toi-triage/raw/arxiv_1904_02726.md": {
     "mtime": 1779611445.261383,
     "hash": "cda5ae7ad6edced8deabc5a699997d8a"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1903_10507.md": {
+    "mtime": 1779614132.4091601,
+    "hash": "041d14097997a246dbf6afcf8aa6df3b"
   },
   "/Users/mfryer/Code/toi-triage/raw/arxiv_1712_05044.md": {
     "mtime": 1779610712.9348981,
@@ -166,5 +186,13 @@
   "/Users/mfryer/Code/toi-triage/raw/arxiv_2301_01371.md": {
     "mtime": 1779611801.8430257,
     "hash": "09f3098964968f9e9ed30b9edc632b7b"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_2008_10516.md": {
+    "mtime": 1779613691.727751,
+    "hash": "706367351d706029990ec350829ca09c"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1512_06149.md": {
+    "mtime": 1779613243.3962662,
+    "hash": "1c1a7800c99aad33d879ef3d86ac1a59"
   }
 }
