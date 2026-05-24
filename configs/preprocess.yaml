@@ -1,0 +1,15 @@
+# Phase-folded view bin counts (Shallue & Vanderburg 2018, arXiv:1712.05044)
+global_bins: 201
+local_bins: 61
+
+# Local view window width in units of transit duration (half-width each side)
+local_num_durations: 4.0
+
+# Sigma-clipping threshold for outlier removal
+sigma_clip: 3.0
+
+# Spline detrending knot spacing in days
+breakpoint_spacing_days: 1.5
+
+# Centroid view bin count (matches global view for channel concatenation)
+centroid_bins: 201

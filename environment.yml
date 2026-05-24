@@ -1,0 +1,35 @@
+name: toi-triage
+# Apple Silicon: pytorch from the pytorch channel gives MPS support.
+# Use `device: mps` in train.yaml for GPU-accelerated training on M-series Macs.
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  # Core scientific stack
+  - numpy=1.26.4
+  - conda-forge::polars=1.40.1
+  - scipy=1.17.1
+  - scikit-learn=1.3.1
+  # Astronomy
+  - astropy=7.2.0
+  - astroquery=0.4.11
+  - lightkurve=2.6.0
+  # Deep learning (arm64 MPS build)
+  - pytorch::pytorch=2.5.1
+  - conda-forge::pytorch-lightning=2.6.1
+  # Config management
+  - conda-forge::hydra-core=1.3.2
+  # Dashboard and plotting
+  - conda-forge::streamlit=1.57.0
+  - conda-forge::altair=6.1.0
+  # Notebooks
+  - conda-forge::jupyter=1.1.1
+  # Dev tools
+  - conda-forge::pytest=9.0.3
+  - conda-forge::ruff=0.15.14
+  - conda-forge::mypy=1.20.2
+  - pip
+  - pip:
+    - -e .

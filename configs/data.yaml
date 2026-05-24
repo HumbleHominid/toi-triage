@@ -1,0 +1,11 @@
+raw_dir: data/raw
+processed_dir: data/processed
+external_dir: data/external
+
+koi_cache: data/external/koi_cumulative.csv
+toi_cache: data/external/toi_catalog.csv
+
+# Catalog versions pinned for reproducibility.
+# Update when re-fetching to record which snapshot was used.
+koi_catalog_version: "q1_q17_dr25"   # Kepler DR25 cumulative KOI table
+toi_catalog_date: null                # Set to ISO date after first fetch, e.g. "2025-07-01"

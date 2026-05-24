@@ -1,0 +1,16 @@
+split_strategy: star_disjoint   # "star_disjoint" or "time_based"
+val_frac: 0.1
+test_frac: 0.1
+seed: 42
+
+# ECE and reliability diagram
+ece_bins: 10
+
+# Top-N operational precision
+top_n_values: [10, 25, 50, 100]
+
+# Retrospective: how many months back to include in the table
+retrospective_lookback_months: 12
+
+predictions_output: data/processed/predictions.csv
+retrospective_output: data/processed/retrospective.csv

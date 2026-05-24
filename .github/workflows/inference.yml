@@ -1,0 +1,48 @@
+name: Monthly inference refresh
+
+on:
+  schedule:
+    # First day of each month at 06:00 UTC
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up conda environment
+        uses: conda-incubator/setup-miniconda@v3
+        with:
+          environment-file: environment.yml
+          activate-environment: toi-triage
+          auto-activate-base: false
+
+      - name: Install package
+        shell: bash -el {0}
+        run: pip install -e .
+
+      - name: Refresh TOI catalog
+        shell: bash -el {0}
+        run: make fetch-catalog
+
+      - name: Run inference
+        shell: bash -el {0}
+        run: make evaluate
+        env:
+          MODEL_CHECKPOINT: ${{ secrets.MODEL_CHECKPOINT_PATH }}
+
+      - name: Commit updated predictions and retrospective
+        shell: bash -el {0}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/processed/predictions.csv \
+                  data/processed/retrospective.csv \
+                  data/external/toi_catalog.csv
+          git diff --cached --quiet || \
+            git commit -m "chore: monthly inference refresh $(date -u +%Y-%m-%d)"
+          git push
