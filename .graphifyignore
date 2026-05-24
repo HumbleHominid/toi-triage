@@ -22,6 +22,7 @@
 !project_description.md
 !pyproject.toml
 !references.md
+!timeline.md
 
 # Ignore generated files and directories
 **/logs/**
