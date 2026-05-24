@@ -1,16 +1,16 @@
 # Graph Report - toi-triage  (2026-05-24)
 
 ## Corpus Check
-- 31 files · ~15,402 words
+- 32 files · ~16,316 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 440 nodes · 632 edges · 30 communities (28 shown, 2 thin omitted)
+- 461 nodes · 652 edges · 29 communities (27 shown, 2 thin omitted)
 - Extraction: 91% EXTRACTED · 9% INFERRED · 0% AMBIGUOUS · INFERRED: 58 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9cdc25fe`
+- Built from commit: `a9f52c04`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,9 +36,8 @@
 - [[_COMMUNITY_Package Init|Package Init]]
 - [[_COMMUNITY_Global View Bins Constant|Global View Bins Constant]]
 - [[_COMMUNITY_Local View Bins Constant|Local View Bins Constant]]
-- [[_COMMUNITY_Community 21|Community 21]]
+- [[_COMMUNITY_Community 27|Community 27]]
 - [[_COMMUNITY_Community 28|Community 28]]
-- [[_COMMUNITY_Community 29|Community 29]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `Astronet` - 35 edges
@@ -64,43 +63,43 @@
 - `top_n_precision` --rationale_for--> `Calibrated probability framing`  [INFERRED]
   src/toi_triage/eval/operational.py → project_description.md
 
-## Communities (30 total, 2 thin omitted)
+## Communities (29 total, 2 thin omitted)
 
 ### Community 0 - "Model Implementation, Tests & AstroNet-K2"
-Cohesion: 0.08
-Nodes (35): Human Supervision Requirement (AstroNet-K2), K2-293b, K2-294b, K2 Detrending (Everest, K2SFF), Liang Yu (K2-to-TESS Author Bridge), AstroNet-K2 Paper (Dattilo et al. 2019), Star-Disjoint Training Split (K2), Astronet (+27 more)
+Cohesion: 0.06
+Nodes (52): Artificial Transit Injection, AUTOVETTER, Data Validation (DV) Pipeline, KOI Dispositions (PC/FP/NTP), NASA Exoplanet Archive, Planetary Candidates Observed by Kepler. VII. (Q1-Q17 DR24), Transiting Planet Search (TPS) Pipeline, AstroNet (Shallue & Vanderburg 2018) — base Kepler exoplanet classifier architecture (+44 more)
 
 ### Community 1 - "Preprocessing Code & Tests"
-Cohesion: 0.07
-Nodes (40): load_predictions, load_retrospective, load_toi_catalog, main, panel_ranked_queue, panel_retrospective, panel_tic_lookup, load_predictions() (+32 more)
+Cohesion: 0.06
+Nodes (38): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, synthetic_light_curve, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean. (+30 more)
 
 ### Community 2 - "Kepler Exoplanet Classifiers — AstroNet & ExoMiner"
 Cohesion: 0.08
-Nodes (38): Artificial Transit Injection, AUTOVETTER, Data Validation (DV) Pipeline, KOI Dispositions (PC/FP/NTP), NASA Exoplanet Archive, Planetary Candidates Observed by Kepler. VII. (Q1-Q17 DR24), AstroNet (Shallue & Vanderburg 2018) — base Kepler exoplanet classifier architecture, DR24 KOI Catalog (Training Data) (+30 more)
+Nodes (35): Human Supervision Requirement (AstroNet-K2), K2-293b, K2-294b, K2 Detrending (Everest, K2SFF), Liang Yu (K2-to-TESS Author Bridge), AstroNet-K2 Paper (Dattilo et al. 2019), Star-Disjoint Training Split (K2), Astronet (+27 more)
 
 ### Community 3 - "Dashboard & Prediction Pipeline"
+Cohesion: 0.07
+Nodes (43): load_predictions, load_retrospective, load_toi_catalog, main, panel_ranked_queue, panel_retrospective, panel_tic_lookup, fetch_toi_table (+35 more)
+
+### Community 4 - "Calibration & Operational Evaluation"
 Cohesion: 0.09
 Nodes (24): Factors Affecting Neural Network Calibration, Expected Calibration Error (ECE), Isotonic Regression Calibration, On Calibration of Modern Neural Networks, Platt Scaling, Calibration Relevance to Exoplanet Triage, reliability_diagram, TemperatureScaling (+16 more)
 
-### Community 4 - "Calibration & Operational Evaluation"
+### Community 5 - "Transit Detection & Kepler Catalog"
 Cohesion: 0.08
 Nodes (17): MultiModalModel, Multi-modal model: Astronet + stellar parameters + centroid head, late fusion., Small MLP that embeds the stellar parameters vector., # TODO: define Linear → ReLU → Linear layers., # TODO: pass through MLP., Late-fusion multi-modal classifier for exoplanet transit signals.      Inputs:, # TODO: instantiate global branch, local branch, centroid branch, # TODO: encode each stream, concat embeddings, pass through fusion head. (+9 more)
 
-### Community 5 - "Transit Detection & Kepler Catalog"
-Cohesion: 0.1
-Nodes (21): synthetic_light_curve, preprocess_lc, sigma_clip, spline_detrend, preprocess_lc(), PDCSAP light curve detrending: sigma clipping and spline normalisation., Remove outlier cadences beyond sigma standard deviations from the median.      A, # TODO: iteratively mask cadences where |flux - median| > sigma * std (+13 more)
-
 ### Community 6 - "Ansdell 2018 — Stellar Parameters Extension"
-Cohesion: 0.11
-Nodes (21): bin_phase_curve(), global_view(), local_view(), phase_fold(), Phase-folded light curve view generation.  Implements the dual-view representati, # TODO: compute phase_min/max from duration/period, call phase_fold,, Fold a light curve to phase coordinates in [-0.5, 0.5].      Args:         time:, # TODO: compute phase = ((time - t0) / period) mod 1, shift to [-0.5, 0.5], (+13 more)
+Cohesion: 0.09
+Nodes (20): Ansdell et al. 2018 (arXiv:1810.13434), Armstrong et al. 2021 — Exoplanet Validation with ML (arXiv:2008.10516), Kovacs et al. 2002 — BLS algorithm (arXiv:astro-ph/0206099), Shallue & Vanderburg 2018 (arXiv:1712.05044), Tey et al. 2023 (arXiv:2301.01371), A calibrated triage system for TESS exoplanet candidates, Approach, Deliverables (+12 more)
 
 ### Community 7 - "Light Curve Data Access"
-Cohesion: 0.09
-Nodes (21): Ansdell et al. 2018 (arXiv:1810.13434), Armstrong et al. 2021 — Exoplanet Validation with ML (arXiv:2008.10516), Kovacs et al. 2002 — BLS algorithm (arXiv:astro-ph/0206099), Shallue & Vanderburg 2018 (arXiv:1712.05044), Tey et al. 2023 (arXiv:2301.01371), Yu et al. 2019 (arXiv:1904.02726), A calibrated triage system for TESS exoplanet candidates, Approach (+13 more)
+Cohesion: 0.12
+Nodes (17): preprocess_lc, sigma_clip, spline_detrend, preprocess_lc(), PDCSAP light curve detrending: sigma clipping and spline normalisation., Remove outlier cadences beyond sigma standard deviations from the median.      A, # TODO: iteratively mask cadences where |flux - median| > sigma * std, Fit and divide out a piecewise cubic spline to remove long-term trends.      Pro (+9 more)
 
 ### Community 8 - "TOI/KOI Catalog Access"
-Cohesion: 0.12
-Nodes (22): Transiting Planet Search (TPS) Pipeline, Armstrong et al. 2021 (GPC), AstroNet-Triage, BLS Algorithm (Box Least Squares), Kepler Mission / DR25, Kovacs et al. 2002 (BLS paper), Odd/Even Transit Depth Diagnostic, Physical Transit Shape Model (+14 more)
+Cohesion: 0.1
+Nodes (20): 12-week timeline: `toi-triage`, Block 1 (Weeks 1–2): Immersion and plumbing, Block 2 (Weeks 3–4): Preprocessing pipeline, Block 3 (Weeks 5–6): Baseline replication, Block 4 (Weeks 7–8): Multi-modal extension, Block 5 (Weeks 9–10): Calibration, cross-mission, dashboard, Block 6 (Weeks 11–12): Polish, automation, writeup, Post-launch: the retrospective compounds (+12 more)
 
 ### Community 9 - "Star-Disjoint Dataset Splits"
 Cohesion: 0.13
@@ -111,16 +110,16 @@ Cohesion: 0.16
 Nodes (18): 98.0% Accuracy, 97.5% Average Precision on DR24 KOI Test Set, AstroNet Extended with Stellar Parameters (Ansdell et al. 2018), Centroid Motion Features (third auxiliary input channel), Data Augmentation to Alleviate Model Over-fitting, Stellar Parameters Constrain Physically Plausible Transit Depths, Dual-Branch CNN (Global + Local View), Scientific Domain Knowledge Improves Exoplanet Transit Classification with Deep Learning, Stellar Parameters Input Vector (Teff, logg, metallicity, radius, mass) (+10 more)
 
 ### Community 11 - "Astronet-Triage-v2 & TESS FFI Pipeline"
-Cohesion: 0.15
-Nodes (13): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean., # TODO: compute mean centroid position using out-of-transit cadences, (+5 more)
+Cohesion: 0.2
+Nodes (14): _assert_disjoint(), Star-disjoint and time-based dataset splits.  IMPORTANT: Never use random row sp, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, # TODO: shuffle unique star IDs with seed, slice into val/test/train, Split a DataFrame chronologically: train < val_cutoff <= val < test_cutoff <= te, # TODO: slice df by time thresholds, then call _assert_disjoint., Raise ValueError if any star ID appears in more than one split.      Args:, # TODO: compute pairwise set intersections; raise with a descriptive (+6 more)
 
 ### Community 12 - "Dashboard Tests"
 Cohesion: 0.17
-Nodes (14): fetch_koi_table, fetch_stellar_parameters, fetch_toi_table, fetch_koi_table(), fetch_stellar_parameters(), fetch_toi_table(), Fetch and cache KOI and TOI catalog tables from NASA Exoplanet Archive., Return the Kepler DR25 cumulative KOI table with dispositions.      Fetches from (+6 more)
+Nodes (15): Armstrong et al. 2021 (GPC), AstroNet-Triage, BLS Algorithm (Box Least Squares), Kepler Mission / DR25, Kovacs et al. 2002 (BLS paper), Odd/Even Transit Depth Diagnostic, Physical Transit Shape Model, Planet Recovery Rate Comparison (+7 more)
 
 ### Community 13 - "Catalog Tests"
-Cohesion: 0.2
-Nodes (14): _assert_disjoint(), Star-disjoint and time-based dataset splits.  IMPORTANT: Never use random row sp, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, # TODO: shuffle unique star IDs with seed, slice into val/test/train, Split a DataFrame chronologically: train < val_cutoff <= val < test_cutoff <= te, # TODO: slice df by time thresholds, then call _assert_disjoint., Raise ValueError if any star ID appears in more than one split.      Args:, # TODO: compute pairwise set intersections; raise with a descriptive (+6 more)
+Cohesion: 0.16
+Nodes (12): fetch_koi_table, fetch_stellar_parameters, fetch_koi_table(), fetch_stellar_parameters(), fetch_toi_table(), Fetch and cache KOI and TOI catalog tables from NASA Exoplanet Archive., Return the Kepler DR25 cumulative KOI table with dispositions.      Fetches from, # TODO: use astroquery.ipac.nexsci.nasa_exoplanet_archive to fetch (+4 more)
 
 ### Community 14 - "Dataset Split Tests"
 Cohesion: 0.22
@@ -150,24 +149,20 @@ Nodes (4): test_download_kepler_lc_raises_not_implemented, test_download_tess_lc
 Cohesion: 0.29
 Nodes (6): CLAUDE.md, Commit Authorship, Core Principles, Documentation Style, graphify, Python Environment
 
-### Community 21 - "Community 21"
-Cohesion: 0.52
-Nodes (7): Astronet-Triage-v2 (improved triage classifier: 99.6% recall, 75.7% precision), Generalization to 1st Extended Mission: AUC-PR 0.965, 4% improvement over Astronet-Triage, High-quality FFI light curve dataset with manual review curation (Primary + 1st Extended Mission), Rationale: manual review curation of training data drives model quality improvements, Identifying Exoplanets with Deep Learning V: Improved Light Curve Classification for TESS FFI Observations, Deployment of Astronet-Triage-v2 in Quick-Look Pipeline (QLP; operational use), TOI catalog recovery: 3577/4140 TOIs recovered by Astronet-Triage-v2 vs 3349 for Astronet-Triage
-
 ## Knowledge Gaps
-- **127 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Tests for src/eval/operational.py.` (+122 more)
+- **140 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Tests for src/eval/operational.py.` (+135 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `TemperatureScaling` connect `Dashboard & Prediction Pipeline` to `Model Implementation, Tests & AstroNet-K2`?**
-  _High betweenness centrality (0.232) - this node is a cross-community bridge._
-- **Why does `Astronet` connect `Model Implementation, Tests & AstroNet-K2` to `TOI/KOI Catalog Access`, `Kepler Exoplanet Classifiers — AstroNet & ExoMiner`?**
-  _High betweenness centrality (0.229) - this node is a cross-community bridge._
-- **Why does `NotImplementedError scaffold pattern` connect `Model Implementation, Tests & AstroNet-K2` to `Transit Detection & Kepler Catalog`?**
-  _High betweenness centrality (0.223) - this node is a cross-community bridge._
+- **Why does `TemperatureScaling` connect `Calibration & Operational Evaluation` to `Kepler Exoplanet Classifiers — AstroNet & ExoMiner`?**
+  _High betweenness centrality (0.211) - this node is a cross-community bridge._
+- **Why does `Astronet` connect `Kepler Exoplanet Classifiers — AstroNet & ExoMiner` to `Model Implementation, Tests & AstroNet-K2`, `Dashboard Tests`?**
+  _High betweenness centrality (0.209) - this node is a cross-community bridge._
+- **Why does `NotImplementedError scaffold pattern` connect `Kepler Exoplanet Classifiers — AstroNet & ExoMiner` to `Light Curve Data Access`?**
+  _High betweenness centrality (0.203) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Astronet` (e.g. with `AstronetBranch` and `NotImplementedError scaffold pattern`) actually correct?**
   _`Astronet` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 3 inferred relationships involving `ExoMiner` (e.g. with `Multi-Diagnostic Fusion Architecture` and `Centroid Time Series Sub-Network`) actually correct?**
@@ -175,4 +170,4 @@ _Questions this graph is uniquely positioned to answer:_
 - **Are the 2 inferred relationships involving `MultiModalModel` (e.g. with `Astronet` and `NotImplementedError scaffold pattern`) actually correct?**
   _`MultiModalModel` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.` to the rest of the system?**
-  _127 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _140 weakly-connected nodes found - possible documentation gaps or missing edges._
