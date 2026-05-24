@@ -27,6 +27,7 @@ dependencies:
   # Notebooks
   - conda-forge::jupyter=1.1.1
   # Dev tools
+  - conda-forge::optuna=4.8.0
   - conda-forge::pytest=9.0.3
   - conda-forge::ruff=0.15.14
   - conda-forge::mypy=1.20.2
