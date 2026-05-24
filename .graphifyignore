@@ -1,0 +1,31 @@
+# Blanket ignore
+*
+
+# Allow top-level directories
+!raw/
+!raw/**
+!configs/
+!configs/**
+!models/
+!models/**
+!notebooks/
+!notebooks/**
+!src/
+!src/**
+!tests/
+!tests/**
+
+# Top-level files
+!claude.md
+!environment.yml
+!Makefile
+!project_description.md
+!pyproject.toml
+!references.md
+
+# Ignore generated files and directories
+**/logs/**
+**/img/**
+
+# Python
+**/__pycache__/**

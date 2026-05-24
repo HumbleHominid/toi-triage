@@ -1,0 +1,170 @@
+{
+  "/Users/mfryer/Code/toi-triage/tests/test_detrend.py": {
+    "mtime": 1779607210.9640915,
+    "hash": "5fc6f3e817092d6150a895105af28dd7"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/conftest.py": {
+    "mtime": 1779607190.8930912,
+    "hash": "350249ca60586fc4fd0dad4f6181a9fe"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_catalog.py": {
+    "mtime": 1779607195.0901053,
+    "hash": "95b048d3a21e987708ed6ea4d08c78c0"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_splits.py": {
+    "mtime": 1779607206.5652297,
+    "hash": "812c097ce28572bc078357e4baa50758"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_operational.py": {
+    "mtime": 1779607237.2553813,
+    "hash": "0886a843e119a1e06d10f86f83018a15"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_views.py": {
+    "mtime": 1779607215.3526704,
+    "hash": "fc112a8e0d4f3f2ab7602552e404c634"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_multimodal.py": {
+    "mtime": 1779607227.6764865,
+    "hash": "4e64eeedfa0e52ffe90acca7f8520294"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_astronet.py": {
+    "mtime": 1779607223.6784642,
+    "hash": "4884633554f07e639ddba3a39486b32e"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_calibration.py": {
+    "mtime": 1779607233.1063862,
+    "hash": "7658e4cfc8bc4a8c36833c105dab6278"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_lightcurves.py": {
+    "mtime": 1779607199.472432,
+    "hash": "155dd5902cde3c5a3029e6a375e8d15b"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_app.py": {
+    "mtime": 1779607241.609085,
+    "hash": "4f1c017e946652bf124dc479f9940a22"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_centroids.py": {
+    "mtime": 1779607219.7352734,
+    "hash": "7bcafe389da748ad6fc158378099af8a"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/__init__.py": {
+    "mtime": 1779607022.5042567,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/detrend.py": {
+    "mtime": 1779607075.0542114,
+    "hash": "725f7fc460aa853ae9a94c45950e9d8f"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/centroids.py": {
+    "mtime": 1779607103.6860085,
+    "hash": "bcf951cf136b0344ce86dd9c82ffeee6"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/__init__.py": {
+    "mtime": 1779607022.5045643,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/views.py": {
+    "mtime": 1779607091.7035341,
+    "hash": "c6db5cd917fda9a95affed44edf17f77"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/models/multimodal.py": {
+    "mtime": 1779607130.4021604,
+    "hash": "f338f43d07ff678dd3d83f2c0313f33b"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/models/__init__.py": {
+    "mtime": 1779607022.504662,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/models/astronet.py": {
+    "mtime": 1779607117.4644814,
+    "hash": "513313d96889aa3942483ab511f3ae91"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/dashboard/__init__.py": {
+    "mtime": 1779607022.504836,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/dashboard/app.py": {
+    "mtime": 1779608221.7651026,
+    "hash": "5ef7e2304d3533f5b5ac683b1b43b4d7"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/eval/operational.py": {
+    "mtime": 1779608206.412468,
+    "hash": "f6d6d3bf3c745af7136ad13bbc42e588"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/eval/__init__.py": {
+    "mtime": 1779607022.5047522,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/eval/calibration.py": {
+    "mtime": 1779608215.506838,
+    "hash": "f7a448d300990d0ec598d90188e819ea"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/data/catalog.py": {
+    "mtime": 1779608202.7660487,
+    "hash": "18990d780b80713b06b24716644d168d"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/data/__init__.py": {
+    "mtime": 1779607022.5044425,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/data/lightcurves.py": {
+    "mtime": 1779607046.155427,
+    "hash": "8190c7c66dd3fa48d0145e4d2bf133c2"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/data/splits.py": {
+    "mtime": 1779608204.7063491,
+    "hash": "5b677d5d4c789788fe9b80ad298c1a20"
+  },
+  "/Users/mfryer/Code/toi-triage/environment.yml": {
+    "mtime": 1779609037.8940532,
+    "hash": "6b454321c91fff7c12d3aa5f0928b1f8"
+  },
+  "/Users/mfryer/Code/toi-triage/project_description.md": {
+    "mtime": 1779560802.0,
+    "hash": "916edaf900fe08d752fe0adcdc1dd91e"
+  },
+  "/Users/mfryer/Code/toi-triage/claude.md": {
+    "mtime": 1779610906.464334,
+    "hash": "96d38715f66de8b91ecdb17d46f92bd4"
+  },
+  "/Users/mfryer/Code/toi-triage/configs/model.yaml": {
+    "mtime": 1779607257.6728373,
+    "hash": "4d7e7d87bdc2cdb9b0e7694001eb92eb"
+  },
+  "/Users/mfryer/Code/toi-triage/configs/train.yaml": {
+    "mtime": 1779607262.132627,
+    "hash": "c6ef1c3c78661a802a5443a93e790f51"
+  },
+  "/Users/mfryer/Code/toi-triage/configs/data.yaml": {
+    "mtime": 1779607246.9649565,
+    "hash": "6246a46eeee1aca89acede923b8da647"
+  },
+  "/Users/mfryer/Code/toi-triage/configs/preprocess.yaml": {
+    "mtime": 1779607252.4362366,
+    "hash": "d66e404e909c95c2437f94aa74f05f9d"
+  },
+  "/Users/mfryer/Code/toi-triage/configs/eval.yaml": {
+    "mtime": 1779607266.6688454,
+    "hash": "0e9d7d76f3bebb4aac497ba325a014e3"
+  },
+  "/Users/mfryer/Code/toi-triage/references.md": {
+    "mtime": 1779560802.0,
+    "hash": "27d2b6c129ea0048c8c16460059a210e"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1904_02726.md": {
+    "mtime": 1779611445.261383,
+    "hash": "cda5ae7ad6edced8deabc5a699997d8a"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1712_05044.md": {
+    "mtime": 1779610712.9348981,
+    "hash": "a821010d7e0b2da96c2c02ae06f15d83"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_1810_13434.md": {
+    "mtime": 1779611146.2546968,
+    "hash": "8a6950d2966d751bce7df0fe65d0cbdb"
+  },
+  "/Users/mfryer/Code/toi-triage/raw/arxiv_2301_01371.md": {
+    "mtime": 1779611801.8430257,
+    "hash": "09f3098964968f9e9ed30b9edc632b7b"
+  }
+}
