@@ -5,12 +5,12 @@
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 588 nodes · 813 edges · 34 communities (32 shown, 2 thin omitted)
+- 588 nodes · 813 edges · 33 communities (31 shown, 2 thin omitted)
 - Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 65 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ca643dfa`
+- Built from commit: `9eee58b7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,8 +29,8 @@
 - [[_COMMUNITY_Centroid Preprocessing|Centroid Preprocessing]]
 - [[_COMMUNITY_Catalog and Stellar Params Fetch|Catalog and Stellar Params Fetch]]
 - [[_COMMUNITY_Star-Disjoint Data Splits|Star-Disjoint Data Splits]]
+- [[_COMMUNITY_Algorithm and Mission References|Algorithm and Mission References]]
 - [[_COMMUNITY_Lightcurves Tests|Lightcurves Tests]]
-- [[_COMMUNITY_Dashboard Tests|Dashboard Tests]]
 - [[_COMMUNITY_Catalog Tests|Catalog Tests]]
 - [[_COMMUNITY_Splits Tests|Splits Tests]]
 - [[_COMMUNITY_Operational Eval Tests|Operational Eval Tests]]
@@ -39,9 +39,8 @@
 - [[_COMMUNITY_Init Modules|Init Modules]]
 - [[_COMMUNITY_Init Modules|Init Modules]]
 - [[_COMMUNITY_Init Modules|Init Modules]]
-- [[_COMMUNITY_Init Modules|Init Modules]]
+- [[_COMMUNITY_Community 31|Community 31]]
 - [[_COMMUNITY_Community 32|Community 32]]
-- [[_COMMUNITY_Community 33|Community 33]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `Astronet` - 35 edges
@@ -67,7 +66,7 @@
 - `top_n_precision` --rationale_for--> `Calibrated probability framing`  [INFERRED]
   src/toi_triage/eval/operational.py → project_description.md
 
-## Communities (34 total, 2 thin omitted)
+## Communities (33 total, 2 thin omitted)
 
 ### Community 0 - "AstroNet-K2 and TESS Adaptation"
 Cohesion: 0.05
@@ -110,28 +109,28 @@ Cohesion: 0.09
 Nodes (21): 12-week timeline: `toi-triage`, Block 1 (Weeks 1–2): Immersion and plumbing, Block 2 (Weeks 3–4): Preprocessing pipeline, Block 3 (Weeks 5–6): Baseline replication, Block 4 (Weeks 7–8): Multi-modal extension, Block 5 (Weeks 9–10): Calibration, cross-mission, dashboard, Block 6 (Weeks 11–12): Polish, automation, writeup, Post-launch: the retrospective compounds (+13 more)
 
 ### Community 10 - "AstroNet Model Architecture"
+Cohesion: 0.12
+Nodes (19): bin_phase_curve(), global_view(), local_view(), phase_fold(), Phase-folded light curve view generation.  Implements the dual-view representati, Return the 61-bin local phase-folded view centred on the transit.      The local, # TODO: compute phase_min/max from duration/period, call phase_fold,, # TODO: compute phase_min/max from duration/period, call phase_fold, (+11 more)
+
+### Community 11 - "Centroid Preprocessing"
 Cohesion: 0.17
 Nodes (17): _assert_disjoint(), Star-disjoint and time-based dataset splits.  IMPORTANT: Never use random row sp, Raise ValueError if any star ID appears in more than one split.      Args:, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, # TODO: shuffle unique star IDs with seed, slice into val/test/train, Split a DataFrame chronologically: train < val_cutoff <= val < test_cutoff <= te, # TODO: slice df by time thresholds, then call _assert_disjoint. (+9 more)
 
-### Community 11 - "Centroid Preprocessing"
+### Community 12 - "Catalog and Stellar Params Fetch"
 Cohesion: 0.16
 Nodes (18): 98.0% Accuracy, 97.5% Average Precision on DR24 KOI Test Set, AstroNet Extended with Stellar Parameters (Ansdell et al. 2018), Centroid Motion Features (third auxiliary input channel), Data Augmentation to Alleviate Model Over-fitting, Stellar Parameters Constrain Physically Plausible Transit Depths, Dual-Branch CNN (Global + Local View), Scientific Domain Knowledge Improves Exoplanet Transit Classification with Deep Learning, Stellar Parameters Input Vector (Teff, logg, metallicity, radius, mass) (+10 more)
 
-### Community 12 - "Catalog and Stellar Params Fetch"
+### Community 13 - "Star-Disjoint Data Splits"
+Cohesion: 0.15
+Nodes (13): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean., # TODO: compute mean centroid position using out-of-transit cadences, (+5 more)
+
+### Community 14 - "Algorithm and Mission References"
 Cohesion: 0.17
 Nodes (10): test_assert_disjoint_raises_not_implemented, test_star_disjoint_split_raises_not_implemented, test_time_based_split_raises_not_implemented, _make_df(), Tests for src/data/splits.py., Build a small synthetic TCE DataFrame with star_id and time columns., test_star_disjoint_split_no_leakage(), test_star_disjoint_split_partitions() (+2 more)
 
-### Community 13 - "Star-Disjoint Data Splits"
+### Community 15 - "Lightcurves Tests"
 Cohesion: 0.17
 Nodes (15): Armstrong et al. 2021 (GPC), AstroNet-Triage, BLS Algorithm (Box Least Squares), Kepler Mission / DR25, Kovacs et al. 2002 (BLS paper), Odd/Even Transit Depth Diagnostic, Physical Transit Shape Model, Planet Recovery Rate Comparison (+7 more)
-
-### Community 15 - "Lightcurves Tests"
-Cohesion: 0.21
-Nodes (11): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean., # TODO: compute mean centroid position using out-of-transit cadences, (+3 more)
-
-### Community 16 - "Dashboard Tests"
-Cohesion: 0.18
-Nodes (12): bin_phase_curve(), global_view(), local_view(), phase_fold(), Return the 61-bin local phase-folded view centred on the transit.      The local, Fold a light curve to phase coordinates in [-0.5, 0.5].      Args:         time:, Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b, Return the 201-bin global phase-folded view.      Reference: Shallue & Vanderbur (+4 more)
 
 ### Community 17 - "Catalog Tests"
 Cohesion: 0.2
@@ -139,35 +138,31 @@ Nodes (4): test_download_kepler_lc_raises_not_implemented, test_download_tess_lc
 
 ### Community 18 - "Splits Tests"
 Cohesion: 0.22
-Nodes (6): synthetic_light_curve, test_centroid_view_raises_not_implemented, Shared pytest fixtures. All fixtures are network-free., Return a tiny synthetic PDCSAP light curve suitable for unit tests.      Generat, synthetic_light_curve(), Tests for src/preprocess/centroids.py.
-
-### Community 19 - "Operational Eval Tests"
-Cohesion: 0.22
 Nodes (4): test_load_predictions_raises_not_implemented, test_load_retrospective_raises_not_implemented, test_load_toi_catalog_raises_not_implemented, Tests for src/dashboard/app.py.
 
-### Community 20 - "Calibration Tests"
-Cohesion: 0.22
-Nodes (8): Phase-folded light curve view generation.  Implements the dual-view representati, # TODO: compute phase_min/max from duration/period, call phase_fold,, # TODO: compute phase_min/max from duration/period, call phase_fold,, # TODO: compute phase = ((time - t0) / period) mod 1, shift to [-0.5, 0.5],, # TODO: use np.digitize to assign cadences to bins, compute median per bin,, # TODO: use np.digitize to assign cadences to bins, compute median per bin,, # TODO: call phase_fold, then bin_phase_curve with n_bins=GLOBAL_BINS., # TODO: call phase_fold, then bin_phase_curve with n_bins=GLOBAL_BINS.
-
-### Community 21 - "CLAUDE.md Project Config"
+### Community 19 - "Operational Eval Tests"
 Cohesion: 0.25
 Nodes (4): test_fetch_koi_table_raises_not_implemented, test_fetch_stellar_parameters_raises_not_implemented, test_fetch_toi_table_raises_not_implemented, Tests for src/data/catalog.py.
 
-### Community 22 - "Init Modules"
+### Community 20 - "Calibration Tests"
 Cohesion: 0.25
 Nodes (4): test_rank_unvetted_tois_raises_not_implemented, test_retrospective_table_raises_not_implemented, test_top_n_precision_raises_not_implemented, Tests for src/eval/operational.py.
 
-### Community 23 - "Init Modules"
+### Community 21 - "CLAUDE.md Project Config"
 Cohesion: 0.25
 Nodes (4): test_ece_raises_not_implemented, test_reliability_diagram_raises_not_implemented, test_temperature_scaling_forward_raises_not_implemented, Tests for src/eval/calibration.py.
 
-### Community 24 - "Init Modules"
+### Community 22 - "Init Modules"
 Cohesion: 0.32
-Nodes (8): Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b, test_global_view_raises_not_implemented, test_local_view_raises_not_implemented, test_phase_fold_raises_not_implemented, bin_phase_curve, global_view, local_view, phase_fold
+Nodes (8): Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b, Return the 61-bin local phase-folded view centred on the transit.      The local, test_global_view_raises_not_implemented, test_phase_fold_raises_not_implemented, bin_phase_curve, global_view, local_view, phase_fold
 
-### Community 25 - "Init Modules"
+### Community 23 - "Init Modules"
 Cohesion: 0.29
 Nodes (6): CLAUDE.md, Commit Authorship, Core Principles, Documentation Style, graphify, Python Environment
+
+### Community 24 - "Init Modules"
+Cohesion: 0.4
+Nodes (5): synthetic_light_curve, test_local_view_raises_not_implemented, Shared pytest fixtures. All fixtures are network-free., Return a tiny synthetic PDCSAP light curve suitable for unit tests.      Generat, synthetic_light_curve()
 
 ## Knowledge Gaps
 - **201 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Build a small synthetic TCE DataFrame with star_id and time columns.` (+196 more)
@@ -181,7 +176,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.173) - this node is a cross-community bridge._
 - **Why does `TemperatureScaling` connect `Model Calibration` to `AstroNet-K2 and TESS Adaptation`?**
   _High betweenness centrality (0.158) - this node is a cross-community bridge._
-- **Why does `Astronet` connect `AstroNet-K2 and TESS Adaptation` to `Dashboard App (Streamlit)`, `Star-Disjoint Data Splits`?**
+- **Why does `Astronet` connect `AstroNet-K2 and TESS Adaptation` to `Dashboard App (Streamlit)`, `Lightcurves Tests`?**
   _High betweenness centrality (0.151) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Astronet` (e.g. with `AstronetBranch` and `NotImplementedError scaffold pattern`) actually correct?**
   _`Astronet` has 3 INFERRED edges - model-reasoned connections that need verification._
