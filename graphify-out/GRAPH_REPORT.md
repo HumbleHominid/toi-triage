@@ -1,13 +1,18 @@
-# Graph Report - .  (2026-05-25)
+# Graph Report - toi-triage  (2026-05-25)
 
 ## Corpus Check
-- 0 files · ~0 words
+- 32 files · ~16,832 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
 - 537 nodes · 750 edges · 30 communities (28 shown, 2 thin omitted)
 - Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 63 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `674a84e1`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - [[_COMMUNITY_AstroNet-K2 and TESS Adaptation|AstroNet-K2 and TESS Adaptation]]
