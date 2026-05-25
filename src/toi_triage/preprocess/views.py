@@ -60,9 +60,16 @@ def bin_phase_curve(
     Returns:
         1-D array of length n_bins with median flux per bin.
     """
-    # TODO: use np.digitize to assign cadences to bins, compute median per bin,
-    # fill empty bins with 0.0.
-    raise NotImplementedError
+    bin_width = (phase_max - phase_min) / n_bins
+    indices = np.clip(
+        ((phase - phase_min) / bin_width).astype(int), 0, n_bins - 1
+    )
+    result = np.zeros(n_bins)
+    for i in range(n_bins):
+        mask = indices == i
+        if mask.any():
+            result[i] = np.median(flux[mask])
+    return result
 
 
 def global_view(
@@ -84,8 +91,8 @@ def global_view(
     Returns:
         1-D array of length 201.
     """
-    # TODO: call phase_fold, then bin_phase_curve with n_bins=GLOBAL_BINS.
-    raise NotImplementedError
+    phase, f = phase_fold(time, flux, period, t0)
+    return bin_phase_curve(phase, f, GLOBAL_BINS)
 
 
 def local_view(
@@ -113,6 +120,7 @@ def local_view(
     Returns:
         1-D array of length 61.
     """
-    # TODO: compute phase_min/max from duration/period, call phase_fold,
-    # filter to window, then bin_phase_curve with n_bins=LOCAL_BINS.
-    raise NotImplementedError
+    phase, f = phase_fold(time, flux, period, t0)
+    half_window = num_durations * duration / period
+    mask = np.abs(phase) <= half_window
+    return bin_phase_curve(phase[mask], f[mask], LOCAL_BINS, -half_window, half_window)
