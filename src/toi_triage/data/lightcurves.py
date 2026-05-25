@@ -6,15 +6,16 @@ from pathlib import Path
 
 import lightkurve as lk
 import numpy as np
+from omegaconf import OmegaConf
 
-# Repo root: src/toi_triage/data/ → up three levels
 _PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
+_DATA_CFG = OmegaConf.load(_PROJECT_ROOT / "configs/data.yaml")
 
 
 def download_kepler_lc(
     kic_id: int,
     quarter: int | None = None,
-    cache_dir: str | Path = _PROJECT_ROOT / "data/raw/kepler",
+    cache_dir: str | Path = _PROJECT_ROOT / _DATA_CFG.raw_dir / "kepler",
 ) -> lk.LightCurve:
     """Return the PDCSAP light curve for a Kepler target, using disk cache.
 
@@ -52,7 +53,7 @@ def download_kepler_lc(
 def download_tess_lc(
     tic_id: int,
     sector: int | None = None,
-    cache_dir: str | Path = _PROJECT_ROOT / "data/raw/tess",
+    cache_dir: str | Path = _PROJECT_ROOT / _DATA_CFG.raw_dir / "tess",
 ) -> lk.LightCurve:
     """Return the PDCSAP light curve for a TESS target, using disk cache.
 

@@ -1,16 +1,15 @@
-# Astronet baseline architecture (Shallue & Vanderburg 2018, arXiv:1712.05044)
+# ExoNet-XS architecture (Ansdell et al. 2018, arXiv:1810.13434, §3.3)
+# Global branch: Conv(16) -> Pool -> Conv(16) -> Pool -> Conv(32) -> GlobalMaxPool
+# Local branch:  Conv(16) -> Pool -> Conv(16) -> GlobalMaxPool
 global_length: 201
 local_length: 61
 
-num_conv_blocks: 5
-initial_filters: 16
 kernel_size: 5
 pool_size: 2
-
-fc_units: [512, 512]
+fc_hidden: 512
 dropout: 0.5
 
-# Multi-modal extensions (Ansdell et al. 2018, arXiv:1810.13434)
+# Auxiliary inputs (disabled for Block 3 baseline; enabled in Block 4)
 n_stellar_params: 4          # Teff, R_star, log_g, Fe_H
-stellar_hidden_units: 32
-stellar_out_units: 16
+use_centroid: false
+use_stellar: false

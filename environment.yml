@@ -36,3 +36,4 @@ dependencies:
   - pip
   - pip:
     - -e .
+    - tensorboard>=2.14

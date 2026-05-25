@@ -16,11 +16,14 @@ preprocess:
 	python -m toi_triage.preprocess.views && \
 	python -m toi_triage.preprocess.centroids
 
+preprocess-kepler:
+	python -m toi_triage.preprocess.pipeline
+
 train-baseline:
-	python -m toi_triage.models.astronet
+	python -m toi_triage.train
 
 train-multimodal:
-	python -m toi_triage.models.multimodal
+	python -m toi_triage.train
 
 calibrate:
 	python -m toi_triage.eval.calibration

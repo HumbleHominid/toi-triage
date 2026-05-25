@@ -36,12 +36,12 @@ def load_predictions() -> pl.DataFrame:
 
 @st.cache_data
 def load_toi_catalog() -> pl.DataFrame:
-    """Load the cached TOI catalog from data/external/toi_catalog.csv.
+    """Load the cached TOI catalog (path from configs/data.yaml toi_cache).
 
     Returns:
         Full TOI table as returned by catalog.fetch_toi_table.
     """
-    # TODO: read data/external/toi_catalog.csv
+    # TODO: call catalog.fetch_toi_table()
     raise NotImplementedError
 
 

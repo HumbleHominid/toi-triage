@@ -2,8 +2,10 @@ raw_dir: data/raw
 processed_dir: data/processed
 external_dir: data/external
 
-koi_cache: data/external/koi_cumulative.csv
-toi_cache: data/external/toi_catalog.csv
+koi_cache: data/external/koi_cumulative.parquet
+toi_cache: data/external/toi_catalog.parquet
+tce_cache: data/raw/kepler_dr25_tce.parquet
+processed_parquet: data/processed/kepler_dr25_processed.parquet
 
 # Catalog versions pinned for reproducibility.
 # Update when re-fetching to record which snapshot was used.
