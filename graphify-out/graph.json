@@ -54,7 +54,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L1",
       "id": "tests_conftest_py",
-      "community": 6,
+      "community": 24,
       "norm_label": "conftest.py"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L10",
       "id": "tests_conftest_synthetic_light_curve",
-      "community": 6,
+      "community": 24,
       "norm_label": "synthetic_light_curve()"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L1",
       "id": "tests_conftest_rationale_1",
-      "community": 6,
+      "community": 24,
       "norm_label": "shared pytest fixtures. all fixtures are network-free."
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L11",
       "id": "tests_conftest_rationale_11",
-      "community": 6,
+      "community": 24,
       "norm_label": "return a tiny synthetic pdcsap light curve suitable for unit tests.      generat"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L1",
       "id": "tests_test_catalog_py",
-      "community": 21,
+      "community": 19,
       "norm_label": "test_catalog.py"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L10",
       "id": "tests_test_catalog_test_fetch_koi_table_returns_dataframe",
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_koi_table_returns_dataframe()"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L20",
       "id": "tests_test_catalog_test_fetch_toi_table_raises_not_implemented",
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_toi_table_raises_not_implemented()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L25",
       "id": "tests_test_catalog_test_fetch_stellar_parameters_raises_not_implemented",
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_stellar_parameters_raises_not_implemented()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L1",
       "id": "tests_test_catalog_rationale_1",
-      "community": 21,
+      "community": 19,
       "norm_label": "tests for src/data/catalog.py."
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L1",
       "id": "tests_test_splits_py",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_splits.py"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L11",
       "id": "tests_test_splits_make_df",
-      "community": 16,
+      "community": 13,
       "norm_label": "_make_df()"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L24",
       "id": "tests_test_splits_test_star_disjoint_split_partitions",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_star_disjoint_split_partitions()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L30",
       "id": "tests_test_splits_test_star_disjoint_split_no_leakage",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_star_disjoint_split_no_leakage()"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L41",
       "id": "tests_test_splits_test_star_disjoint_split_stratified_label_balance",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_star_disjoint_split_stratified_label_balance()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L51",
       "id": "tests_test_splits_test_assert_disjoint_raises_on_leakage",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_assert_disjoint_raises_on_leakage()"
     },
     {
@@ -189,7 +189,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L60",
       "id": "tests_test_splits_test_time_based_split_slices",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_time_based_split_slices()"
     },
     {
@@ -198,7 +198,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L1",
       "id": "tests_test_splits_rationale_1",
-      "community": 16,
+      "community": 13,
       "norm_label": "tests for src/data/splits.py."
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L12",
       "id": "tests_test_splits_rationale_12",
-      "community": 16,
+      "community": 13,
       "norm_label": "build a small synthetic tce dataframe with star_id and time columns."
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L1",
       "id": "tests_test_operational_py",
-      "community": 24,
+      "community": 22,
       "norm_label": "test_operational.py"
     },
     {
@@ -225,7 +225,7 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L10",
       "id": "tests_test_operational_test_top_n_precision_raises_not_implemented",
-      "community": 24,
+      "community": 22,
       "norm_label": "test_top_n_precision_raises_not_implemented()"
     },
     {
@@ -234,7 +234,7 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L15",
       "id": "tests_test_operational_test_retrospective_table_raises_not_implemented",
-      "community": 24,
+      "community": 22,
       "norm_label": "test_retrospective_table_raises_not_implemented()"
     },
     {
@@ -243,7 +243,7 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L20",
       "id": "tests_test_operational_test_rank_unvetted_tois_raises_not_implemented",
-      "community": 24,
+      "community": 22,
       "norm_label": "test_rank_unvetted_tois_raises_not_implemented()"
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "tests/test_operational.py",
       "source_location": "L1",
       "id": "tests_test_operational_rationale_1",
-      "community": 24,
+      "community": 22,
       "norm_label": "tests for src/eval/operational.py."
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L1",
       "id": "tests_test_views_py",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_views.py"
     },
     {
@@ -270,7 +270,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L11",
       "id": "tests_test_views_test_phase_fold_output_range",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_phase_fold_output_range()"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L18",
       "id": "tests_test_views_test_phase_fold_sorted",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_phase_fold_sorted()"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L24",
       "id": "tests_test_views_test_phase_fold_transit_at_zero",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_phase_fold_transit_at_zero()"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L32",
       "id": "tests_test_views_test_bin_phase_curve_length",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_bin_phase_curve_length()"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L40",
       "id": "tests_test_views_test_bin_phase_curve_empty_bins_zero",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_bin_phase_curve_empty_bins_zero()"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L53",
       "id": "tests_test_views_test_global_view_shape",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_global_view_shape()"
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L59",
       "id": "tests_test_views_test_global_view_transit_dip",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_global_view_transit_dip()"
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L68",
       "id": "tests_test_views_test_local_view_shape",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_local_view_shape()"
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L76",
       "id": "tests_test_views_test_local_view_transit_depth",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_local_view_transit_depth()"
     },
     {
@@ -360,7 +360,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L1",
       "id": "tests_test_dataset_py",
-      "community": 11,
+      "community": 10,
       "norm_label": "test_dataset.py"
     },
     {
@@ -369,7 +369,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L9",
       "id": "tests_test_dataset_make_df",
-      "community": 11,
+      "community": 10,
       "norm_label": "_make_df()"
     },
     {
@@ -378,7 +378,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L19",
       "id": "tests_test_dataset_test_dataset_length",
-      "community": 11,
+      "community": 10,
       "norm_label": "test_dataset_length()"
     },
     {
@@ -387,7 +387,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L25",
       "id": "tests_test_dataset_test_dataset_item_shapes",
-      "community": 11,
+      "community": 10,
       "norm_label": "test_dataset_item_shapes()"
     },
     {
@@ -396,7 +396,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L34",
       "id": "tests_test_dataset_test_dataset_item_dtypes",
-      "community": 11,
+      "community": 10,
       "norm_label": "test_dataset_item_dtypes()"
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L43",
       "id": "tests_test_dataset_test_dataset_label_values",
-      "community": 11,
+      "community": 10,
       "norm_label": "test_dataset_label_values()"
     },
     {
@@ -414,7 +414,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L50",
       "id": "tests_test_dataset_test_dataset_view_values",
-      "community": 11,
+      "community": 10,
       "norm_label": "test_dataset_view_values()"
     },
     {
@@ -423,7 +423,7 @@
       "source_file": "tests/test_dataset.py",
       "source_location": "L1",
       "id": "tests_test_dataset_rationale_1",
-      "community": 11,
+      "community": 10,
       "norm_label": "tests for src/data/dataset.py."
     },
     {
@@ -432,7 +432,7 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L1",
       "id": "tests_test_calibration_py",
-      "community": 25,
+      "community": 23,
       "norm_label": "test_calibration.py"
     },
     {
@@ -441,7 +441,7 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L11",
       "id": "tests_test_calibration_test_ece_raises_not_implemented",
-      "community": 25,
+      "community": 23,
       "norm_label": "test_ece_raises_not_implemented()"
     },
     {
@@ -450,7 +450,7 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L18",
       "id": "tests_test_calibration_test_reliability_diagram_raises_not_implemented",
-      "community": 25,
+      "community": 23,
       "norm_label": "test_reliability_diagram_raises_not_implemented()"
     },
     {
@@ -459,7 +459,7 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L25",
       "id": "tests_test_calibration_test_temperature_scaling_forward_raises_not_implemented",
-      "community": 25,
+      "community": 23,
       "norm_label": "test_temperature_scaling_forward_raises_not_implemented()"
     },
     {
@@ -468,7 +468,7 @@
       "source_file": "tests/test_calibration.py",
       "source_location": "L1",
       "id": "tests_test_calibration_rationale_1",
-      "community": 25,
+      "community": 23,
       "norm_label": "tests for src/eval/calibration.py."
     },
     {
@@ -477,7 +477,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L1",
       "id": "tests_test_lightcurves_py",
-      "community": 20,
+      "community": 18,
       "norm_label": "test_lightcurves.py"
     },
     {
@@ -486,7 +486,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L13",
       "id": "tests_test_lightcurves_test_download_kepler_lc_raises_not_implemented",
-      "community": 20,
+      "community": 18,
       "norm_label": "test_download_kepler_lc_raises_not_implemented()"
     },
     {
@@ -495,7 +495,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L19",
       "id": "tests_test_lightcurves_test_download_tess_lc_raises_not_implemented",
-      "community": 20,
+      "community": 18,
       "norm_label": "test_download_tess_lc_raises_not_implemented()"
     },
     {
@@ -504,7 +504,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L24",
       "id": "tests_test_lightcurves_test_lc_to_arrays_drops_nans",
-      "community": 20,
+      "community": 18,
       "norm_label": "test_lc_to_arrays_drops_nans()"
     },
     {
@@ -513,7 +513,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L35",
       "id": "tests_test_lightcurves_test_lc_to_arrays_normalises_to_median_one",
-      "community": 20,
+      "community": 18,
       "norm_label": "test_lc_to_arrays_normalises_to_median_one()"
     },
     {
@@ -522,7 +522,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L1",
       "id": "tests_test_lightcurves_rationale_1",
-      "community": 20,
+      "community": 18,
       "norm_label": "tests for src/data/lightcurves.py."
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L1",
       "id": "tests_test_app_py",
-      "community": 22,
+      "community": 20,
       "norm_label": "test_app.py"
     },
     {
@@ -540,7 +540,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L8",
       "id": "tests_test_app_test_dashboard_import",
-      "community": 22,
+      "community": 20,
       "norm_label": "test_dashboard_import()"
     },
     {
@@ -549,7 +549,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L12",
       "id": "tests_test_app_test_load_predictions_raises_not_implemented",
-      "community": 22,
+      "community": 20,
       "norm_label": "test_load_predictions_raises_not_implemented()"
     },
     {
@@ -558,7 +558,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L19",
       "id": "tests_test_app_test_load_toi_catalog_raises_not_implemented",
-      "community": 22,
+      "community": 20,
       "norm_label": "test_load_toi_catalog_raises_not_implemented()"
     },
     {
@@ -567,7 +567,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L26",
       "id": "tests_test_app_test_load_retrospective_raises_not_implemented",
-      "community": 22,
+      "community": 20,
       "norm_label": "test_load_retrospective_raises_not_implemented()"
     },
     {
@@ -576,7 +576,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L1",
       "id": "tests_test_app_rationale_1",
-      "community": 22,
+      "community": 20,
       "norm_label": "tests for src/dashboard/app.py."
     },
     {
@@ -585,7 +585,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L1",
       "id": "tests_test_centroids_py",
-      "community": 15,
+      "community": 26,
       "norm_label": "test_centroids.py"
     },
     {
@@ -594,7 +594,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L10",
       "id": "tests_test_centroids_test_compute_centroid_offsets_raises_not_implemented",
-      "community": 15,
+      "community": 26,
       "norm_label": "test_compute_centroid_offsets_raises_not_implemented()"
     },
     {
@@ -603,7 +603,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L20",
       "id": "tests_test_centroids_test_centroid_view_raises_not_implemented",
-      "community": 15,
+      "community": 26,
       "norm_label": "test_centroid_view_raises_not_implemented()"
     },
     {
@@ -612,7 +612,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L1",
       "id": "tests_test_centroids_rationale_1",
-      "community": 15,
+      "community": 26,
       "norm_label": "tests for src/preprocess/centroids.py."
     },
     {
@@ -621,7 +621,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L1",
       "id": "tests_test_exonet_py",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet.py"
     },
     {
@@ -630,7 +630,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L9",
       "id": "tests_test_exonet_test_exonet_import",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet_import()"
     },
     {
@@ -639,7 +639,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L13",
       "id": "tests_test_exonet_test_conv_block_raises_not_implemented",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_block_raises_not_implemented()"
     },
     {
@@ -648,7 +648,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L20",
       "id": "tests_test_exonet_test_exonet_xs_raises_not_implemented",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet_xs_raises_not_implemented()"
     },
     {
@@ -657,7 +657,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L29",
       "id": "tests_test_exonet_test_conv_block_output_shape_with_pool",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_block_output_shape_with_pool()"
     },
     {
@@ -666,7 +666,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L37",
       "id": "tests_test_exonet_test_conv_block_output_shape_no_pool",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_block_output_shape_no_pool()"
     },
     {
@@ -675,7 +675,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L47",
       "id": "tests_test_exonet_test_conv_branch_global_embed_dim",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_branch_global_embed_dim()"
     },
     {
@@ -684,7 +684,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L53",
       "id": "tests_test_exonet_test_conv_branch_local_embed_dim",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_branch_local_embed_dim()"
     },
     {
@@ -693,7 +693,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L59",
       "id": "tests_test_exonet_test_conv_branch_global_output_shape",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_branch_global_output_shape()"
     },
     {
@@ -702,7 +702,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L67",
       "id": "tests_test_exonet_test_conv_branch_local_output_shape",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_conv_branch_local_output_shape()"
     },
     {
@@ -711,7 +711,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L77",
       "id": "tests_test_exonet_test_exonet_forward_lc_only",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet_forward_lc_only()"
     },
     {
@@ -720,7 +720,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L86",
       "id": "tests_test_exonet_test_exonet_forward_with_stellar",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet_forward_with_stellar()"
     },
     {
@@ -729,7 +729,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L96",
       "id": "tests_test_exonet_test_exonet_forward_with_centroid",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet_forward_with_centroid()"
     },
     {
@@ -738,7 +738,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L107",
       "id": "tests_test_exonet_test_exonet_training_step_returns_loss",
-      "community": 2,
+      "community": 4,
       "norm_label": "test_exonet_training_step_returns_loss()"
     },
     {
@@ -747,7 +747,7 @@
       "source_file": "tests/test_exonet.py",
       "source_location": "L1",
       "id": "tests_test_exonet_rationale_1",
-      "community": 2,
+      "community": 4,
       "norm_label": "tests for src/models/exonet.py."
     },
     {
@@ -765,7 +765,7 @@
       "source_file": "src/toi_triage/train.py",
       "source_location": "L1",
       "id": "src_toi_triage_train_py",
-      "community": 11,
+      "community": 10,
       "norm_label": "train.py"
     },
     {
@@ -774,7 +774,7 @@
       "source_file": "src/toi_triage/train.py",
       "source_location": "L33",
       "id": "toi_triage_train_train",
-      "community": 11,
+      "community": 10,
       "norm_label": "train()"
     },
     {
@@ -783,7 +783,7 @@
       "source_file": "src/toi_triage/train.py",
       "source_location": "L1",
       "id": "toi_triage_train_rationale_1",
-      "community": 11,
+      "community": 10,
       "norm_label": "training entry point for the exonetxs baseline (light-curve-only mode).  usage:"
     },
     {
@@ -792,7 +792,7 @@
       "source_file": "src/toi_triage/train.py",
       "source_location": "L34",
       "id": "toi_triage_train_rationale_34",
-      "community": 11,
+      "community": 10,
       "norm_label": "load processed data, split, and train exonetxs baseline."
     },
     {
@@ -873,7 +873,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L1",
       "id": "src_toi_triage_preprocess_centroids_py",
-      "community": 15,
+      "community": 17,
       "norm_label": "centroids.py"
     },
     {
@@ -882,7 +882,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L15",
       "id": "preprocess_centroids_compute_centroid_offsets",
-      "community": 15,
+      "community": 17,
       "norm_label": "compute_centroid_offsets()"
     },
     {
@@ -891,7 +891,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L40",
       "id": "preprocess_centroids_centroid_view",
-      "community": 15,
+      "community": 17,
       "norm_label": "centroid_view()"
     },
     {
@@ -900,7 +900,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L1",
       "id": "preprocess_centroids_rationale_1",
-      "community": 15,
+      "community": 17,
       "norm_label": "centroid offset time series preprocessing.  centroid motion during transit indic"
     },
     {
@@ -909,7 +909,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L20",
       "id": "preprocess_centroids_rationale_20",
-      "community": 15,
+      "community": 17,
       "norm_label": "return the time series of centroid displacement from its out-of-transit mean."
     },
     {
@@ -918,7 +918,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L48",
       "id": "preprocess_centroids_rationale_48",
-      "community": 15,
+      "community": 17,
       "norm_label": "return a phase-folded, binned centroid offset time series.      follows the same"
     },
     {
@@ -927,7 +927,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L35",
       "id": "preprocess_centroids_rationale_35",
-      "community": 15,
+      "community": 17,
       "norm_label": "# todo: compute mean centroid position using out-of-transit cadences,"
     },
     {
@@ -936,7 +936,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L66",
       "id": "preprocess_centroids_rationale_66",
-      "community": 15,
+      "community": 17,
       "norm_label": "# todo: call preprocess.views.phase_fold and bin_phase_curve on"
     },
     {
@@ -1026,7 +1026,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L1",
       "id": "src_toi_triage_preprocess_views_py",
-      "community": 3,
+      "community": 21,
       "norm_label": "views.py"
     },
     {
@@ -1035,7 +1035,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L18",
       "id": "preprocess_views_phase_fold",
-      "community": 3,
+      "community": 15,
       "norm_label": "phase_fold()"
     },
     {
@@ -1044,7 +1044,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L41",
       "id": "preprocess_views_bin_phase_curve",
-      "community": 3,
+      "community": 15,
       "norm_label": "bin_phase_curve()"
     },
     {
@@ -1053,7 +1053,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L75",
       "id": "preprocess_views_global_view",
-      "community": 3,
+      "community": 15,
       "norm_label": "global_view()"
     },
     {
@@ -1062,7 +1062,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L98",
       "id": "preprocess_views_local_view",
-      "community": 3,
+      "community": 15,
       "norm_label": "local_view()"
     },
     {
@@ -1071,7 +1071,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L1",
       "id": "preprocess_views_rationale_1",
-      "community": 3,
+      "community": 21,
       "norm_label": "phase-folded light curve view generation.  implements the dual-view representati"
     },
     {
@@ -1080,7 +1080,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L24",
       "id": "preprocess_views_rationale_24",
-      "community": 3,
+      "community": 15,
       "norm_label": "fold a light curve to phase coordinates in [-0.5, 0.5].      args:         time:"
     },
     {
@@ -1089,7 +1089,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L48",
       "id": "preprocess_views_rationale_48",
-      "community": 3,
+      "community": 15,
       "norm_label": "median-bin a phase-sorted light curve into n_bins equal-width bins.      empty b"
     },
     {
@@ -1098,7 +1098,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L81",
       "id": "preprocess_views_rationale_81",
-      "community": 3,
+      "community": 15,
       "norm_label": "return the 201-bin global phase-folded view.      reference: shallue & vanderbur"
     },
     {
@@ -1107,7 +1107,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L106",
       "id": "preprocess_views_rationale_106",
-      "community": 3,
+      "community": 15,
       "norm_label": "return the 61-bin local phase-folded view centred on the transit.      the local"
     },
     {
@@ -1125,7 +1125,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L1",
       "id": "src_toi_triage_models_exonet_py",
-      "community": 2,
+      "community": 4,
       "norm_label": "exonet.py"
     },
     {
@@ -1134,7 +1134,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L23",
       "id": "models_exonet_convblock",
-      "community": 2,
+      "community": 4,
       "norm_label": "convblock"
     },
     {
@@ -1143,7 +1143,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L26",
       "id": "models_exonet_convblock_init",
-      "community": 2,
+      "community": 4,
       "norm_label": ".__init__()"
     },
     {
@@ -1152,7 +1152,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L44",
       "id": "models_exonet_convblock_forward",
-      "community": 2,
+      "community": 4,
       "norm_label": ".forward()"
     },
     {
@@ -1161,7 +1161,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L48",
       "id": "models_exonet_convbranch",
-      "community": 2,
+      "community": 4,
       "norm_label": "convbranch"
     },
     {
@@ -1170,7 +1170,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L56",
       "id": "models_exonet_convbranch_init",
-      "community": 2,
+      "community": 4,
       "norm_label": ".__init__()"
     },
     {
@@ -1179,7 +1179,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L77",
       "id": "models_exonet_convbranch_forward",
-      "community": 2,
+      "community": 4,
       "norm_label": ".forward()"
     },
     {
@@ -1188,7 +1188,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L82",
       "id": "models_exonet_exonetxs",
-      "community": 2,
+      "community": 4,
       "norm_label": "exonetxs"
     },
     {
@@ -1197,7 +1197,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L101",
       "id": "models_exonet_exonetxs_init",
-      "community": 2,
+      "community": 4,
       "norm_label": ".__init__()"
     },
     {
@@ -1206,7 +1206,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L142",
       "id": "models_exonet_exonetxs_forward",
-      "community": 2,
+      "community": 4,
       "norm_label": ".forward()"
     },
     {
@@ -1215,7 +1215,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L168",
       "id": "models_exonet_exonetxs_training_step",
-      "community": 2,
+      "community": 4,
       "norm_label": ".training_step()"
     },
     {
@@ -1224,7 +1224,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L179",
       "id": "models_exonet_exonetxs_validation_step",
-      "community": 2,
+      "community": 4,
       "norm_label": ".validation_step()"
     },
     {
@@ -1233,7 +1233,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L195",
       "id": "models_exonet_exonetxs_configure_optimizers",
-      "community": 2,
+      "community": 4,
       "norm_label": ".configure_optimizers()"
     },
     {
@@ -1242,7 +1242,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L1",
       "id": "models_exonet_rationale_1",
-      "community": 2,
+      "community": 4,
       "norm_label": "exonet-xs: compact dual-branch 1d cnn with optional stellar-params and centroid"
     },
     {
@@ -1251,7 +1251,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L24",
       "id": "models_exonet_rationale_24",
-      "community": 2,
+      "community": 4,
       "norm_label": "conv1d + batchnorm1d + relu, with optional maxpool1d."
     },
     {
@@ -1260,7 +1260,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L49",
       "id": "models_exonet_rationale_49",
-      "community": 2,
+      "community": 4,
       "norm_label": "stack of convblocks ending in a global max pool.      intermediate blocks use re"
     },
     {
@@ -1269,7 +1269,7 @@
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L83",
       "id": "models_exonet_rationale_83",
-      "community": 2,
+      "community": 4,
       "norm_label": "exonet-xs classifier for exoplanet transit signals.      required inputs:"
     },
     {
@@ -1287,7 +1287,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L1",
       "id": "src_toi_triage_dashboard_app_py",
-      "community": 4,
+      "community": 1,
       "norm_label": "app.py"
     },
     {
@@ -1296,7 +1296,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L26",
       "id": "dashboard_app_load_predictions",
-      "community": 4,
+      "community": 1,
       "norm_label": "load_predictions()"
     },
     {
@@ -1305,7 +1305,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L38",
       "id": "dashboard_app_load_toi_catalog",
-      "community": 4,
+      "community": 1,
       "norm_label": "load_toi_catalog()"
     },
     {
@@ -1314,7 +1314,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L49",
       "id": "dashboard_app_load_retrospective",
-      "community": 4,
+      "community": 1,
       "norm_label": "load_retrospective()"
     },
     {
@@ -1323,7 +1323,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L63",
       "id": "dashboard_app_panel_tic_lookup",
-      "community": 4,
+      "community": 1,
       "norm_label": "panel_tic_lookup()"
     },
     {
@@ -1332,7 +1332,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L79",
       "id": "dashboard_app_panel_ranked_queue",
-      "community": 4,
+      "community": 1,
       "norm_label": "panel_ranked_queue()"
     },
     {
@@ -1341,7 +1341,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L94",
       "id": "dashboard_app_panel_retrospective",
-      "community": 4,
+      "community": 1,
       "norm_label": "panel_retrospective()"
     },
     {
@@ -1350,7 +1350,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L109",
       "id": "dashboard_app_main",
-      "community": 4,
+      "community": 1,
       "norm_label": "main()"
     },
     {
@@ -1359,7 +1359,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L1",
       "id": "dashboard_app_rationale_1",
-      "community": 4,
+      "community": 1,
       "norm_label": "streamlit dashboard: tic id lookup, ranked unvetted-toi queue, retrospective.  t"
     },
     {
@@ -1368,7 +1368,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L27",
       "id": "dashboard_app_rationale_27",
-      "community": 4,
+      "community": 1,
       "norm_label": "load the latest model predictions from data/processed/predictions.csv.      retu"
     },
     {
@@ -1377,7 +1377,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L39",
       "id": "dashboard_app_rationale_39",
-      "community": 4,
+      "community": 1,
       "norm_label": "load the cached toi catalog (path from configs/data.yaml toi_cache).      return"
     },
     {
@@ -1386,7 +1386,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L50",
       "id": "dashboard_app_rationale_50",
-      "community": 4,
+      "community": 1,
       "norm_label": "load retrospective comparison table from data/processed/retrospective.csv."
     },
     {
@@ -1395,7 +1395,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L64",
       "id": "dashboard_app_rationale_64",
-      "community": 4,
+      "community": 1,
       "norm_label": "render the tic id lookup panel.      shows phase-folded global and local views,"
     },
     {
@@ -1404,7 +1404,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L80",
       "id": "dashboard_app_rationale_80",
-      "community": 4,
+      "community": 1,
       "norm_label": "render the ranked unvetted-toi queue panel.      displays unvetted tois sorted b"
     },
     {
@@ -1413,7 +1413,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L95",
       "id": "dashboard_app_rationale_95",
-      "community": 4,
+      "community": 1,
       "norm_label": "render the retrospective panel comparing past predictions to ground truth."
     },
     {
@@ -1422,7 +1422,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L110",
       "id": "dashboard_app_rationale_110",
-      "community": 4,
+      "community": 1,
       "norm_label": "run the streamlit dashboard."
     },
     {
@@ -1431,7 +1431,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L33",
       "id": "dashboard_app_rationale_33",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: read data/processed/predictions.csv"
     },
     {
@@ -1440,7 +1440,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L44",
       "id": "dashboard_app_rationale_44",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: call catalog.fetch_toi_table()"
     },
     {
@@ -1449,7 +1449,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L55",
       "id": "dashboard_app_rationale_55",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: read data/processed/retrospective.csv"
     },
     {
@@ -1458,7 +1458,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L74",
       "id": "dashboard_app_rationale_74",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: st.text_input for tic id, filter predictions + catalog, plot"
     },
     {
@@ -1467,7 +1467,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L89",
       "id": "dashboard_app_rationale_89",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: merge and filter to pc disposition, add st.sidebar filters,"
     },
     {
@@ -1476,7 +1476,7 @@
       "source_file": "src/toi_triage/dashboard/app.py",
       "source_location": "L100",
       "id": "dashboard_app_rationale_100",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: display summary metrics (overall accuracy, precision@n),"
     },
     {
@@ -1485,7 +1485,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L1",
       "id": "src_toi_triage_eval_operational_py",
-      "community": 4,
+      "community": 1,
       "norm_label": "operational.py"
     },
     {
@@ -1494,7 +1494,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L18",
       "id": "eval_operational_top_n_precision",
-      "community": 4,
+      "community": 1,
       "norm_label": "top_n_precision()"
     },
     {
@@ -1503,7 +1503,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L46",
       "id": "eval_operational_retrospective_table",
-      "community": 4,
+      "community": 1,
       "norm_label": "retrospective_table()"
     },
     {
@@ -1512,7 +1512,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L72",
       "id": "eval_operational_rank_unvetted_tois",
-      "community": 4,
+      "community": 1,
       "norm_label": "rank_unvetted_tois()"
     },
     {
@@ -1521,7 +1521,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L1",
       "id": "eval_operational_rationale_1",
-      "community": 4,
+      "community": 1,
       "norm_label": "operational evaluation: top-n precision and retrospective tracking.  measures ho"
     },
     {
@@ -1530,7 +1530,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L23",
       "id": "eval_operational_rationale_23",
-      "community": 4,
+      "community": 1,
       "norm_label": "compute precision@n for the ranked toi predictions against tfopwg dispositions."
     },
     {
@@ -1539,7 +1539,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L50",
       "id": "eval_operational_rationale_50",
-      "community": 4,
+      "community": 1,
       "norm_label": "build a retrospective table comparing past predictions to ground truth.      des"
     },
     {
@@ -1548,7 +1548,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L76",
       "id": "eval_operational_rationale_76",
-      "community": 4,
+      "community": 1,
       "norm_label": "merge toi metadata with predictions and return them sorted by planet probability"
     },
     {
@@ -1557,7 +1557,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L41",
       "id": "eval_operational_rationale_41",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: merge on toi_id, sort by prob_planet descending, iterate over"
     },
     {
@@ -1566,7 +1566,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L67",
       "id": "eval_operational_rationale_67",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: left-join on toi_id, filter to rows with a non-null disposition,"
     },
     {
@@ -1575,7 +1575,7 @@
       "source_file": "src/toi_triage/eval/operational.py",
       "source_location": "L86",
       "id": "eval_operational_rationale_86",
-      "community": 4,
+      "community": 1,
       "norm_label": "# todo: merge, filter to pc disposition, sort descending."
     },
     {
@@ -1692,7 +1692,7 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L80",
       "id": "eval_calibration_rationale_80",
-      "community": 19,
+      "community": 7,
       "norm_label": "return calibrated probabilities for the given logits."
     },
     {
@@ -1746,7 +1746,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L1",
       "id": "src_toi_triage_data_catalog_py",
-      "community": 10,
+      "community": 1,
       "norm_label": "catalog.py"
     },
     {
@@ -1755,7 +1755,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L15",
       "id": "data_catalog_fetch_koi_table",
-      "community": 10,
+      "community": 5,
       "norm_label": "fetch_koi_table()"
     },
     {
@@ -1764,7 +1764,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L56",
       "id": "data_catalog_fetch_toi_table",
-      "community": 10,
+      "community": 1,
       "norm_label": "fetch_toi_table()"
     },
     {
@@ -1773,7 +1773,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L78",
       "id": "data_catalog_fetch_stellar_parameters",
-      "community": 10,
+      "community": 1,
       "norm_label": "fetch_stellar_parameters()"
     },
     {
@@ -1782,7 +1782,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L1",
       "id": "data_catalog_rationale_1",
-      "community": 10,
+      "community": 1,
       "norm_label": "fetch and cache koi and toi catalog tables from nasa exoplanet archive."
     },
     {
@@ -1791,7 +1791,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L18",
       "id": "data_catalog_rationale_18",
-      "community": 10,
+      "community": 5,
       "norm_label": "return the kepler dr25 cumulative koi table with dispositions.      fetches from"
     },
     {
@@ -1800,7 +1800,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L59",
       "id": "data_catalog_rationale_59",
-      "community": 10,
+      "community": 1,
       "norm_label": "return the current tess objects of interest catalog.      fetches from nasa exop"
     },
     {
@@ -1809,7 +1809,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L81",
       "id": "data_catalog_rationale_81",
-      "community": 10,
+      "community": 1,
       "norm_label": "return stellar parameters for the given tic ids from the tic catalog.      args:"
     },
     {
@@ -1818,7 +1818,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L74",
       "id": "data_catalog_rationale_74",
-      "community": 10,
+      "community": 1,
       "norm_label": "# todo: use astroquery to fetch the toi table, write to cache_path."
     },
     {
@@ -1827,7 +1827,7 @@
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L90",
       "id": "data_catalog_rationale_90",
-      "community": 10,
+      "community": 1,
       "norm_label": "# todo: query tic via astroquery.mast.catalogs.query_criteria."
     },
     {
@@ -1861,7 +1861,7 @@
       "label": "download_tess_lc()",
       "file_type": "code",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L53",
+      "source_location": "L49",
       "id": "data_lightcurves_download_tess_lc",
       "community": 5,
       "norm_label": "download_tess_lc()"
@@ -1870,7 +1870,7 @@
       "label": "load_cached_lc()",
       "file_type": "code",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L73",
+      "source_location": "L69",
       "id": "data_lightcurves_load_cached_lc",
       "community": 5,
       "norm_label": "load_cached_lc()"
@@ -1879,7 +1879,7 @@
       "label": "lc_to_arrays()",
       "file_type": "code",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L88",
+      "source_location": "L84",
       "id": "data_lightcurves_lc_to_arrays",
       "community": 5,
       "norm_label": "lc_to_arrays()"
@@ -1897,8 +1897,8 @@
       "label": "Return the PDCSAP light curve for a Kepler target, using disk cache.      Downlo",
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L20",
-      "id": "data_lightcurves_rationale_20",
+      "source_location": "L19",
+      "id": "data_lightcurves_rationale_19",
       "community": 5,
       "norm_label": "return the pdcsap light curve for a kepler target, using disk cache.      downlo"
     },
@@ -1906,8 +1906,8 @@
       "label": "Return the PDCSAP light curve for a TESS target, using disk cache.      Args:",
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L58",
-      "id": "data_lightcurves_rationale_58",
+      "source_location": "L54",
+      "id": "data_lightcurves_rationale_54",
       "community": 5,
       "norm_label": "return the pdcsap light curve for a tess target, using disk cache.      args:"
     },
@@ -1915,8 +1915,8 @@
       "label": "Load a previously cached light curve from disk.      Args:         cache_path: P",
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L76",
-      "id": "data_lightcurves_rationale_76",
+      "source_location": "L72",
+      "id": "data_lightcurves_rationale_72",
       "community": 5,
       "norm_label": "load a previously cached light curve from disk.      args:         cache_path: p"
     },
@@ -1924,8 +1924,8 @@
       "label": "Extract time and flux arrays from a LightCurve, dropping NaN cadences.      Args",
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L91",
-      "id": "data_lightcurves_rationale_91",
+      "source_location": "L87",
+      "id": "data_lightcurves_rationale_87",
       "community": 5,
       "norm_label": "extract time and flux arrays from a lightcurve, dropping nan cadences.      args"
     },
@@ -1933,8 +1933,8 @@
       "label": "# TODO: use lk.search_lightcurve(mission=\"TESS\") + .download_all(),",
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L68",
-      "id": "data_lightcurves_rationale_68",
+      "source_location": "L64",
+      "id": "data_lightcurves_rationale_64",
       "community": 5,
       "norm_label": "# todo: use lk.search_lightcurve(mission=\"tess\") + .download_all(),"
     },
@@ -1942,8 +1942,8 @@
       "label": "# TODO: detect file format and deserialise accordingly.",
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L84",
-      "id": "data_lightcurves_rationale_84",
+      "source_location": "L80",
+      "id": "data_lightcurves_rationale_80",
       "community": 5,
       "norm_label": "# todo: detect file format and deserialise accordingly."
     },
@@ -1953,7 +1953,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L1",
       "id": "src_toi_triage_data_dataset_py",
-      "community": 11,
+      "community": 10,
       "norm_label": "dataset.py"
     },
     {
@@ -1962,7 +1962,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L10",
       "id": "data_dataset_keplertcedataset",
-      "community": 11,
+      "community": 10,
       "norm_label": "keplertcedataset"
     },
     {
@@ -1971,7 +1971,7 @@
       "source_file": "",
       "source_location": "",
       "id": "dataset",
-      "community": 11,
+      "community": 10,
       "norm_label": "dataset"
     },
     {
@@ -1980,7 +1980,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L22",
       "id": "data_dataset_keplertcedataset_init",
-      "community": 11,
+      "community": 10,
       "norm_label": ".__init__()"
     },
     {
@@ -1989,7 +1989,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L36",
       "id": "data_dataset_keplertcedataset_len",
-      "community": 11,
+      "community": 10,
       "norm_label": ".__len__()"
     },
     {
@@ -1998,7 +1998,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L39",
       "id": "data_dataset_keplertcedataset_getitem",
-      "community": 11,
+      "community": 10,
       "norm_label": ".__getitem__()"
     },
     {
@@ -2007,7 +2007,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L1",
       "id": "data_dataset_rationale_1",
-      "community": 11,
+      "community": 10,
       "norm_label": "pytorch dataset for preprocessed kepler tce views."
     },
     {
@@ -2016,7 +2016,7 @@
       "source_file": "src/toi_triage/data/dataset.py",
       "source_location": "L11",
       "id": "data_dataset_rationale_11",
-      "community": 11,
+      "community": 10,
       "norm_label": "dataset of phase-folded global + local views for kepler dr25 tces.      expects"
     },
     {
@@ -2025,7 +2025,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L1",
       "id": "src_toi_triage_data_splits_py",
-      "community": 13,
+      "community": 11,
       "norm_label": "splits.py"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L17",
       "id": "data_splits_star_disjoint_split",
-      "community": 13,
+      "community": 11,
       "norm_label": "star_disjoint_split()"
     },
     {
@@ -2043,7 +2043,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L86",
       "id": "data_splits_time_based_split",
-      "community": 13,
+      "community": 11,
       "norm_label": "time_based_split()"
     },
     {
@@ -2052,7 +2052,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L123",
       "id": "data_splits_assert_disjoint",
-      "community": 13,
+      "community": 11,
       "norm_label": "_assert_disjoint()"
     },
     {
@@ -2061,7 +2061,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L1",
       "id": "data_splits_rationale_1",
-      "community": 13,
+      "community": 11,
       "norm_label": "star-disjoint and time-based dataset splits.  important: never use random row sp"
     },
     {
@@ -2070,7 +2070,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L25",
       "id": "data_splits_rationale_25",
-      "community": 13,
+      "community": 11,
       "norm_label": "split a tce/toi dataframe into train/val/test with no shared star ids.      assi"
     },
     {
@@ -2079,7 +2079,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L93",
       "id": "data_splits_rationale_93",
-      "community": 13,
+      "community": 11,
       "norm_label": "split a dataframe chronologically: train < val_cutoff <= val < test_cutoff <= te"
     },
     {
@@ -2088,7 +2088,7 @@
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L129",
       "id": "data_splits_rationale_129",
-      "community": 13,
+      "community": 11,
       "norm_label": "raise valueerror if any star id appears in more than one split.      args:"
     },
     {
@@ -2358,7 +2358,7 @@
       "source_file": "claude.md",
       "source_location": "L1",
       "id": "claude_md",
-      "community": 26,
+      "community": 25,
       "norm_label": "claude.md"
     },
     {
@@ -2367,7 +2367,7 @@
       "source_file": "claude.md",
       "source_location": "L1",
       "id": "toi_triage_claude_claude_md",
-      "community": 26,
+      "community": 25,
       "norm_label": "claude.md"
     },
     {
@@ -2376,7 +2376,7 @@
       "source_file": "claude.md",
       "source_location": "L5",
       "id": "toi_triage_claude_core_principles",
-      "community": 26,
+      "community": 25,
       "norm_label": "core principles"
     },
     {
@@ -2385,7 +2385,7 @@
       "source_file": "claude.md",
       "source_location": "L9",
       "id": "toi_triage_claude_commit_authorship",
-      "community": 26,
+      "community": 25,
       "norm_label": "commit authorship"
     },
     {
@@ -2394,7 +2394,7 @@
       "source_file": "claude.md",
       "source_location": "L15",
       "id": "toi_triage_claude_documentation_style",
-      "community": 26,
+      "community": 25,
       "norm_label": "documentation style"
     },
     {
@@ -2403,7 +2403,7 @@
       "source_file": "claude.md",
       "source_location": "L28",
       "id": "toi_triage_claude_python_environment",
-      "community": 26,
+      "community": 25,
       "norm_label": "python environment"
     },
     {
@@ -2412,15 +2412,69 @@
       "source_file": "claude.md",
       "source_location": "L32",
       "id": "toi_triage_claude_graphify",
-      "community": 26,
+      "community": 25,
       "norm_label": "graphify"
+    },
+    {
+      "label": "Return the PDCSAP light curve for a Kepler target, using disk cache.      Downlo",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L20",
+      "community": 5,
+      "norm_label": "return the pdcsap light curve for a kepler target, using disk cache.      downlo",
+      "id": "data_lightcurves_rationale_20"
+    },
+    {
+      "label": "Return the PDCSAP light curve for a TESS target, using disk cache.      Args:",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L58",
+      "community": 5,
+      "norm_label": "return the pdcsap light curve for a tess target, using disk cache.      args:",
+      "id": "data_lightcurves_rationale_58"
+    },
+    {
+      "label": "Load a previously cached light curve from disk.      Args:         cache_path: P",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L76",
+      "community": 5,
+      "norm_label": "load a previously cached light curve from disk.      args:         cache_path: p",
+      "id": "data_lightcurves_rationale_76"
+    },
+    {
+      "label": "Extract time and flux arrays from a LightCurve, dropping NaN cadences.      Args",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L91",
+      "community": 5,
+      "norm_label": "extract time and flux arrays from a lightcurve, dropping nan cadences.      args",
+      "id": "data_lightcurves_rationale_91"
+    },
+    {
+      "label": "# TODO: use lk.search_lightcurve(mission=\"TESS\") + .download_all(),",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L68",
+      "community": 5,
+      "norm_label": "# todo: use lk.search_lightcurve(mission=\"tess\") + .download_all(),",
+      "id": "data_lightcurves_rationale_68"
+    },
+    {
+      "label": "# TODO: detect file format and deserialise accordingly.",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L84",
+      "community": 5,
+      "norm_label": "# todo: detect file format and deserialise accordingly.",
+      "id": "data_lightcurves_rationale_84"
     },
     {
       "label": "test_fetch_koi_table_raises_not_implemented()",
       "file_type": "code",
       "source_file": "tests/test_catalog.py",
       "source_location": "L10",
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_koi_table_raises_not_implemented()",
       "id": "tests_test_catalog_test_fetch_koi_table_raises_not_implemented"
     },
@@ -2429,7 +2483,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L22",
-      "community": 2,
+      "community": 4,
       "norm_label": "single conv1d + batch norm + relu + max pool block.",
       "id": "models_exonet_rationale_22"
     },
@@ -2438,7 +2492,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L41",
-      "community": 2,
+      "community": 4,
       "norm_label": "one cnn branch consuming a single phase-folded view (flux or centroid).",
       "id": "models_exonet_rationale_41"
     },
@@ -2447,7 +2501,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L60",
-      "community": 2,
+      "community": 4,
       "norm_label": "exonet-xs classifier for exoplanet transit signals.      inputs:       - global_",
       "id": "models_exonet_rationale_60"
     },
@@ -2456,7 +2510,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L31",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: define conv1d, batchnorm1d, relu, maxpool1d layers.",
       "id": "models_exonet_rationale_31"
     },
@@ -2465,7 +2519,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L36",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: apply conv \u2192 bn \u2192 relu \u2192 pool.",
       "id": "models_exonet_rationale_36"
     },
@@ -2474,7 +2528,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L50",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: stack convblock layers, doubling filters each block.",
       "id": "models_exonet_rationale_50"
     },
@@ -2483,7 +2537,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L55",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: pass through conv blocks, flatten to embedding vector.",
       "id": "models_exonet_rationale_55"
     },
@@ -2492,7 +2546,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L82",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: instantiate global branch, local branch, centroid branch (convbranch),",
       "id": "models_exonet_rationale_82"
     },
@@ -2501,7 +2555,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L95",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: encode global and local views; conditionally encode centroid and stellar",
       "id": "models_exonet_rationale_95"
     },
@@ -2510,7 +2564,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L105",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: unpack (global, local, centroid_or_none, stellar_or_none, label),",
       "id": "models_exonet_rationale_105"
     },
@@ -2519,7 +2573,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L114",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: unpack batch, forward, log val_loss and val_auc.",
       "id": "models_exonet_rationale_114"
     },
@@ -2528,7 +2582,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/exonet.py",
       "source_location": "L118",
-      "community": 2,
+      "community": 4,
       "norm_label": "# todo: return adam with self.lr.",
       "id": "models_exonet_rationale_118"
     },
@@ -2537,7 +2591,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L11",
-      "community": 10,
+      "community": 5,
       "norm_label": "return the kepler dr25 cumulative koi table with dispositions.      fetches from",
       "id": "data_catalog_rationale_11"
     },
@@ -2546,7 +2600,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L30",
-      "community": 10,
+      "community": 1,
       "norm_label": "return the current tess objects of interest catalog.      fetches from nasa exop",
       "id": "data_catalog_rationale_30"
     },
@@ -2555,7 +2609,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L49",
-      "community": 10,
+      "community": 1,
       "norm_label": "return stellar parameters for the given tic ids from the tic catalog.      args:",
       "id": "data_catalog_rationale_49"
     },
@@ -2564,7 +2618,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L22",
-      "community": 10,
+      "community": 1,
       "norm_label": "# todo: use astroquery.ipac.nexsci.nasa_exoplanet_archive to fetch",
       "id": "data_catalog_rationale_22"
     },
@@ -2573,7 +2627,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L42",
-      "community": 10,
+      "community": 1,
       "norm_label": "# todo: use astroquery to fetch the toi table, write to cache_path.",
       "id": "data_catalog_rationale_42"
     },
@@ -2582,18 +2636,9 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/catalog.py",
       "source_location": "L58",
-      "community": 10,
+      "community": 1,
       "norm_label": "# todo: query tic via astroquery.mast.catalogs.query_criteria.",
       "id": "data_catalog_rationale_58"
-    },
-    {
-      "label": "Return the PDCSAP light curve for a Kepler target, using disk cache.      Downlo",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L19",
-      "community": 5,
-      "norm_label": "return the pdcsap light curve for a kepler target, using disk cache.      downlo",
-      "id": "data_lightcurves_rationale_19"
     },
     {
       "label": "Return the PDCSAP light curve for a TESS target, using disk cache.      Args:",
@@ -2645,7 +2690,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L1",
-      "community": 14,
+      "community": 0,
       "norm_label": "test_multimodal.py",
       "id": "tests_test_multimodal_py"
     },
@@ -2654,7 +2699,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L8",
-      "community": 14,
+      "community": 0,
       "norm_label": "test_multimodal_import()",
       "id": "tests_test_multimodal_test_multimodal_import"
     },
@@ -2663,7 +2708,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L12",
-      "community": 14,
+      "community": 0,
       "norm_label": "test_stellar_params_head_raises_not_implemented()",
       "id": "tests_test_multimodal_test_stellar_params_head_raises_not_implemented"
     },
@@ -2672,7 +2717,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L19",
-      "community": 14,
+      "community": 0,
       "norm_label": "test_multimodal_model_raises_not_implemented()",
       "id": "tests_test_multimodal_test_multimodal_model_raises_not_implemented"
     },
@@ -2681,7 +2726,7 @@
       "file_type": "rationale",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L1",
-      "community": 14,
+      "community": 0,
       "norm_label": "tests for src/models/multimodal.py.",
       "id": "tests_test_multimodal_rationale_1"
     },
@@ -2690,7 +2735,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L1",
-      "community": 27,
+      "community": 0,
       "norm_label": "test_astronet.py",
       "id": "tests_test_astronet_py"
     },
@@ -2699,7 +2744,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L8",
-      "community": 27,
+      "community": 0,
       "norm_label": "test_astronet_import()",
       "id": "tests_test_astronet_test_astronet_import"
     },
@@ -2708,7 +2753,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L12",
-      "community": 18,
+      "community": 0,
       "norm_label": "test_conv_block_raises_not_implemented()",
       "id": "tests_test_astronet_test_conv_block_raises_not_implemented"
     },
@@ -2717,7 +2762,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L19",
-      "community": 27,
+      "community": 0,
       "norm_label": "test_astronet_raises_not_implemented()",
       "id": "tests_test_astronet_test_astronet_raises_not_implemented"
     },
@@ -2726,7 +2771,7 @@
       "file_type": "rationale",
       "source_file": "tests/test_astronet.py",
       "source_location": "L1",
-      "community": 27,
+      "community": 0,
       "norm_label": "tests for src/models/astronet.py.",
       "id": "tests_test_astronet_rationale_1"
     },
@@ -2735,7 +2780,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L1",
-      "community": 23,
+      "community": 0,
       "norm_label": "multimodal.py",
       "id": "src_toi_triage_models_multimodal_py"
     },
@@ -2744,7 +2789,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L21",
-      "community": 14,
+      "community": 0,
       "norm_label": "stellarparamshead",
       "id": "models_multimodal_stellarparamshead"
     },
@@ -2753,7 +2798,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L24",
-      "community": 14,
+      "community": 0,
       "norm_label": ".__init__()",
       "id": "models_multimodal_stellarparamshead_init"
     },
@@ -2762,7 +2807,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L34",
-      "community": 14,
+      "community": 0,
       "norm_label": ".forward()",
       "id": "models_multimodal_stellarparamshead_forward"
     },
@@ -2771,7 +2816,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L39",
-      "community": 14,
+      "community": 0,
       "norm_label": "multimodalmodel",
       "id": "models_multimodal_multimodalmodel"
     },
@@ -2780,7 +2825,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L53",
-      "community": 14,
+      "community": 0,
       "norm_label": ".__init__()",
       "id": "models_multimodal_multimodalmodel_init"
     },
@@ -2789,7 +2834,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L68",
-      "community": 14,
+      "community": 0,
       "norm_label": ".forward()",
       "id": "models_multimodal_multimodalmodel_forward"
     },
@@ -2798,7 +2843,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L78",
-      "community": 14,
+      "community": 0,
       "norm_label": ".training_step()",
       "id": "models_multimodal_multimodalmodel_training_step"
     },
@@ -2807,7 +2852,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L86",
-      "community": 14,
+      "community": 0,
       "norm_label": ".validation_step()",
       "id": "models_multimodal_multimodalmodel_validation_step"
     },
@@ -2816,7 +2861,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L94",
-      "community": 14,
+      "community": 0,
       "norm_label": ".configure_optimizers()",
       "id": "models_multimodal_multimodalmodel_configure_optimizers"
     },
@@ -2825,7 +2870,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L1",
-      "community": 23,
+      "community": 0,
       "norm_label": "multi-modal model: astronet + stellar parameters + centroid head, late fusion.",
       "id": "models_multimodal_rationale_1"
     },
@@ -2834,7 +2879,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L22",
-      "community": 14,
+      "community": 0,
       "norm_label": "small mlp that embeds the stellar parameters vector.",
       "id": "models_multimodal_rationale_22"
     },
@@ -2843,7 +2888,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L40",
-      "community": 14,
+      "community": 0,
       "norm_label": "late-fusion multi-modal classifier for exoplanet transit signals.      inputs:",
       "id": "models_multimodal_rationale_40"
     },
@@ -2852,7 +2897,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L30",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: define linear \u2192 relu \u2192 linear layers.",
       "id": "models_multimodal_rationale_30"
     },
@@ -2861,7 +2906,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L35",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: pass through mlp.",
       "id": "models_multimodal_rationale_35"
     },
@@ -2870,7 +2915,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L63",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: instantiate global branch, local branch, centroid branch",
       "id": "models_multimodal_rationale_63"
     },
@@ -2879,7 +2924,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L75",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: encode each stream, concat embeddings, pass through fusion head.",
       "id": "models_multimodal_rationale_75"
     },
@@ -2888,7 +2933,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L83",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: unpack (global, local, centroid, stellar, label), forward, bce loss.",
       "id": "models_multimodal_rationale_83"
     },
@@ -2897,7 +2942,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L91",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: unpack, forward, log val_loss and val_auc.",
       "id": "models_multimodal_rationale_91"
     },
@@ -2906,7 +2951,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L95",
-      "community": 23,
+      "community": 0,
       "norm_label": "# todo: return adam with self.lr.",
       "id": "models_multimodal_rationale_95"
     },
@@ -2915,7 +2960,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L1",
-      "community": 12,
+      "community": 0,
       "norm_label": "astronet.py",
       "id": "src_toi_triage_models_astronet_py"
     },
@@ -2924,7 +2969,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L16",
-      "community": 18,
+      "community": 0,
       "norm_label": "convblock",
       "id": "models_astronet_convblock"
     },
@@ -2933,7 +2978,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L19",
-      "community": 18,
+      "community": 0,
       "norm_label": ".__init__()",
       "id": "models_astronet_convblock_init"
     },
@@ -2942,7 +2987,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L30",
-      "community": 18,
+      "community": 0,
       "norm_label": ".forward()",
       "id": "models_astronet_convblock_forward"
     },
@@ -2951,7 +2996,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L35",
-      "community": 18,
+      "community": 0,
       "norm_label": "astronetbranch",
       "id": "models_astronet_astronetbranch"
     },
@@ -2960,7 +3005,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L38",
-      "community": 18,
+      "community": 0,
       "norm_label": ".__init__()",
       "id": "models_astronet_astronetbranch_init"
     },
@@ -2969,7 +3014,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L49",
-      "community": 18,
+      "community": 0,
       "norm_label": ".forward()",
       "id": "models_astronet_astronetbranch_forward"
     },
@@ -2978,7 +3023,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L54",
-      "community": 19,
+      "community": 0,
       "norm_label": "astronet",
       "id": "models_astronet_astronet"
     },
@@ -2987,7 +3032,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L63",
-      "community": 18,
+      "community": 0,
       "norm_label": ".__init__()",
       "id": "models_astronet_astronet_init"
     },
@@ -2996,7 +3041,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L76",
-      "community": 19,
+      "community": 0,
       "norm_label": ".forward()",
       "id": "models_astronet_astronet_forward"
     },
@@ -3005,7 +3050,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L84",
-      "community": 19,
+      "community": 0,
       "norm_label": ".training_step()",
       "id": "models_astronet_astronet_training_step"
     },
@@ -3014,7 +3059,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L92",
-      "community": 19,
+      "community": 0,
       "norm_label": ".validation_step()",
       "id": "models_astronet_astronet_validation_step"
     },
@@ -3023,7 +3068,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L100",
-      "community": 19,
+      "community": 0,
       "norm_label": ".configure_optimizers()",
       "id": "models_astronet_astronet_configure_optimizers"
     },
@@ -3032,7 +3077,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L1",
-      "community": 12,
+      "community": 0,
       "norm_label": "astronet baseline: dual-branch 1d cnn for planet/not-planet classification.  arc",
       "id": "models_astronet_rationale_1"
     },
@@ -3041,7 +3086,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L17",
-      "community": 18,
+      "community": 0,
       "norm_label": "single conv1d + batch norm + relu + max pool block.",
       "id": "models_astronet_rationale_17"
     },
@@ -3050,7 +3095,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L36",
-      "community": 18,
+      "community": 0,
       "norm_label": "one cnn branch (global or local) consuming a single phase-folded view.",
       "id": "models_astronet_rationale_36"
     },
@@ -3059,7 +3104,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L55",
-      "community": 19,
+      "community": 0,
       "norm_label": "dual-branch astronet classifier.      inputs: global view (201 bins) and local v",
       "id": "models_astronet_rationale_55"
     },
@@ -3068,7 +3113,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L26",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: define conv1d, batchnorm1d, relu, maxpool1d layers.",
       "id": "models_astronet_rationale_26"
     },
@@ -3077,7 +3122,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L31",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: apply conv \u2192 bn \u2192 relu \u2192 pool.",
       "id": "models_astronet_rationale_31"
     },
@@ -3086,7 +3131,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L45",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: stack convblock layers, doubling filters each block.",
       "id": "models_astronet_rationale_45"
     },
@@ -3095,7 +3140,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L50",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: pass through conv blocks, flatten.",
       "id": "models_astronet_rationale_50"
     },
@@ -3104,7 +3149,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L72",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: instantiate global branch, local branch, fc head.",
       "id": "models_astronet_rationale_72"
     },
@@ -3113,7 +3158,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L81",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: pass views through branches, concat, pass through fc head.",
       "id": "models_astronet_rationale_81"
     },
@@ -3122,7 +3167,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L89",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: unpack batch, forward pass, compute bce loss, log.",
       "id": "models_astronet_rationale_89"
     },
@@ -3131,7 +3176,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L97",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: unpack batch, forward pass, log val_loss and val_auc.",
       "id": "models_astronet_rationale_97"
     },
@@ -3140,7 +3185,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L101",
-      "community": 12,
+      "community": 0,
       "norm_label": "# todo: return adam with self.lr.",
       "id": "models_astronet_rationale_101"
     },
@@ -3149,7 +3194,7 @@
       "file_type": "code",
       "source_file": "tests/test_splits.py",
       "source_location": "L10",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_star_disjoint_split_raises_not_implemented()",
       "id": "tests_test_splits_test_star_disjoint_split_raises_not_implemented"
     },
@@ -3158,7 +3203,7 @@
       "file_type": "code",
       "source_file": "tests/test_splits.py",
       "source_location": "L15",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_time_based_split_raises_not_implemented()",
       "id": "tests_test_splits_test_time_based_split_raises_not_implemented"
     },
@@ -3167,7 +3212,7 @@
       "file_type": "code",
       "source_file": "tests/test_splits.py",
       "source_location": "L20",
-      "community": 16,
+      "community": 13,
       "norm_label": "test_assert_disjoint_raises_not_implemented()",
       "id": "tests_test_splits_test_assert_disjoint_raises_not_implemented"
     },
@@ -3176,7 +3221,7 @@
       "file_type": "code",
       "source_file": "tests/test_views.py",
       "source_location": "L32",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_global_view_raises_not_implemented()",
       "id": "tests_test_views_test_global_view_raises_not_implemented"
     },
@@ -3185,7 +3230,7 @@
       "file_type": "code",
       "source_file": "tests/test_views.py",
       "source_location": "L38",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_local_view_raises_not_implemented()",
       "id": "tests_test_views_test_local_view_raises_not_implemented"
     },
@@ -3212,7 +3257,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L74",
-      "community": 3,
+      "community": 15,
       "norm_label": "return the 201-bin global phase-folded view.      reference: shallue & vanderbur",
       "id": "preprocess_views_rationale_74"
     },
@@ -3221,7 +3266,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L99",
-      "community": 3,
+      "community": 15,
       "norm_label": "return the 61-bin local phase-folded view centred on the transit.      the local",
       "id": "preprocess_views_rationale_99"
     },
@@ -3230,7 +3275,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L63",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: use np.digitize to assign cadences to bins, compute median per bin,",
       "id": "preprocess_views_rationale_63"
     },
@@ -3239,7 +3284,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L87",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: call phase_fold, then bin_phase_curve with n_bins=global_bins.",
       "id": "preprocess_views_rationale_87"
     },
@@ -3248,7 +3293,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L116",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: compute phase_min/max from duration/period, call phase_fold,",
       "id": "preprocess_views_rationale_116"
     },
@@ -3257,7 +3302,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L23",
-      "community": 13,
+      "community": 11,
       "norm_label": "split a tce/toi dataframe into train/val/test with no shared star ids.      assi",
       "id": "data_splits_rationale_23"
     },
@@ -3266,7 +3311,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L52",
-      "community": 13,
+      "community": 11,
       "norm_label": "split a dataframe chronologically: train < val_cutoff <= val < test_cutoff <= te",
       "id": "data_splits_rationale_52"
     },
@@ -3275,7 +3320,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L79",
-      "community": 13,
+      "community": 11,
       "norm_label": "raise valueerror if any star id appears in more than one split.      args:",
       "id": "data_splits_rationale_79"
     },
@@ -3284,7 +3329,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L41",
-      "community": 13,
+      "community": 11,
       "norm_label": "# todo: shuffle unique star ids with seed, slice into val/test/train",
       "id": "data_splits_rationale_41"
     },
@@ -3293,7 +3338,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L69",
-      "community": 13,
+      "community": 11,
       "norm_label": "# todo: slice df by time thresholds, then call _assert_disjoint.",
       "id": "data_splits_rationale_69"
     },
@@ -3302,7 +3347,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/data/splits.py",
       "source_location": "L90",
-      "community": 13,
+      "community": 11,
       "norm_label": "# todo: compute pairwise set intersections; raise with a descriptive",
       "id": "data_splits_rationale_90"
     },
@@ -3338,7 +3383,7 @@
       "file_type": "code",
       "source_file": "tests/test_views.py",
       "source_location": "L10",
-      "community": 3,
+      "community": 16,
       "norm_label": "test_phase_fold_raises_not_implemented()",
       "id": "tests_test_views_test_phase_fold_raises_not_implemented"
     },
@@ -3347,7 +3392,7 @@
       "file_type": "code",
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L20",
-      "community": 20,
+      "community": 18,
       "norm_label": "test_lc_to_arrays_raises_not_implemented()",
       "id": "tests_test_lightcurves_test_lc_to_arrays_raises_not_implemented"
     },
@@ -3410,7 +3455,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L47",
-      "community": 3,
+      "community": 15,
       "norm_label": "median-bin a phase-sorted light curve into n_bins equal-width bins.      empty b",
       "id": "preprocess_views_rationale_47"
     },
@@ -3419,7 +3464,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L73",
-      "community": 3,
+      "community": 15,
       "norm_label": "return the 201-bin global phase-folded view.      reference: shallue & vanderbur",
       "id": "preprocess_views_rationale_73"
     },
@@ -3428,7 +3473,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L98",
-      "community": 3,
+      "community": 15,
       "norm_label": "return the 61-bin local phase-folded view centred on the transit.      the local",
       "id": "preprocess_views_rationale_98"
     },
@@ -3437,7 +3482,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L35",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: compute phase = ((time - t0) / period) mod 1, shift to [-0.5, 0.5],",
       "id": "preprocess_views_rationale_35"
     },
@@ -3446,7 +3491,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L62",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: use np.digitize to assign cadences to bins, compute median per bin,",
       "id": "preprocess_views_rationale_62"
     },
@@ -3455,7 +3500,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L86",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: call phase_fold, then bin_phase_curve with n_bins=global_bins.",
       "id": "preprocess_views_rationale_86"
     },
@@ -3464,7 +3509,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L115",
-      "community": 3,
+      "community": 21,
       "norm_label": "# todo: compute phase_min/max from duration/period, call phase_fold,",
       "id": "preprocess_views_rationale_115"
     },
@@ -3485,15 +3530,6 @@
       "community": 5,
       "norm_label": "return the pdcsap light curve for a tess target, using disk cache.      args:",
       "id": "data_lightcurves_rationale_39"
-    },
-    {
-      "label": "Extract time and flux arrays from a LightCurve, dropping NaN cadences.      Args",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L72",
-      "community": 5,
-      "norm_label": "extract time and flux arrays from a lightcurve, dropping nan cadences.      args",
-      "id": "data_lightcurves_rationale_72"
     },
     {
       "label": "# TODO: use lk.search_lightcurve + .download_all(), stitch quarters,",
@@ -3521,15 +3557,6 @@
       "community": 5,
       "norm_label": "# todo: detect file format and deserialise accordingly.",
       "id": "data_lightcurves_rationale_65"
-    },
-    {
-      "label": "# TODO: remove NaN rows, normalise flux to median=1.",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L80",
-      "community": 5,
-      "norm_label": "# todo: remove nan rows, normalise flux to median=1.",
-      "id": "data_lightcurves_rationale_80"
     },
     {
       "label": "Week 8 \u2014 Train and ablate",
@@ -3621,7 +3648,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 24,
       "norm_label": "synthetic_light_curve",
       "id": "conftest_synthetic_light_curve"
     },
@@ -3673,7 +3700,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 17,
       "norm_label": "compute_centroid_offsets",
       "id": "centroids_compute_centroid_offsets"
     },
@@ -3686,7 +3713,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 27,
       "norm_label": "centroid_view",
       "id": "centroids_centroid_view"
     },
@@ -3699,7 +3726,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 27,
       "norm_label": "phase_fold",
       "id": "views_phase_fold"
     },
@@ -3712,7 +3739,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 27,
       "norm_label": "bin_phase_curve",
       "id": "views_bin_phase_curve"
     },
@@ -3725,7 +3752,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 27,
       "norm_label": "global_view",
       "id": "views_global_view"
     },
@@ -3738,7 +3765,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 27,
       "norm_label": "local_view",
       "id": "views_local_view"
     },
@@ -3777,7 +3804,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 18,
+      "community": 0,
       "norm_label": "convblock",
       "id": "astronet_convblock"
     },
@@ -3790,7 +3817,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 18,
+      "community": 0,
       "norm_label": "astronetbranch",
       "id": "astronet_astronetbranch"
     },
@@ -3803,7 +3830,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 12,
+      "community": 0,
       "norm_label": "astronet",
       "id": "astronet_astronet"
     },
@@ -3816,7 +3843,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 19,
+      "community": 0,
       "norm_label": "stellarparamshead",
       "id": "multimodal_stellarparamshead"
     },
@@ -3829,7 +3856,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 19,
+      "community": 0,
       "norm_label": "multimodalmodel",
       "id": "multimodal_multimodalmodel"
     },
@@ -3881,7 +3908,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_koi_table_raises_not_implemented",
       "id": "test_catalog_test_fetch_koi_table"
     },
@@ -3894,7 +3921,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_toi_table_raises_not_implemented",
       "id": "test_catalog_test_fetch_toi_table"
     },
@@ -3907,7 +3934,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 21,
+      "community": 19,
       "norm_label": "test_fetch_stellar_parameters_raises_not_implemented",
       "id": "test_catalog_test_fetch_stellar_parameters"
     },
@@ -3920,7 +3947,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 16,
+      "community": 13,
       "norm_label": "test_star_disjoint_split_raises_not_implemented",
       "id": "test_splits_test_star_disjoint_split"
     },
@@ -3933,7 +3960,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 16,
+      "community": 13,
       "norm_label": "test_time_based_split_raises_not_implemented",
       "id": "test_splits_test_time_based_split"
     },
@@ -3946,7 +3973,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 16,
+      "community": 13,
       "norm_label": "test_assert_disjoint_raises_not_implemented",
       "id": "test_splits_test_assert_disjoint"
     },
@@ -3959,7 +3986,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 24,
+      "community": 22,
       "norm_label": "test_top_n_precision_raises_not_implemented",
       "id": "test_operational_test_top_n_precision"
     },
@@ -3972,7 +3999,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 24,
+      "community": 22,
       "norm_label": "test_retrospective_table_raises_not_implemented",
       "id": "test_operational_test_retrospective_table"
     },
@@ -3985,7 +4012,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 24,
+      "community": 22,
       "norm_label": "test_rank_unvetted_tois_raises_not_implemented",
       "id": "test_operational_test_rank_unvetted_tois"
     },
@@ -3998,7 +4025,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 24,
       "norm_label": "test_phase_fold_raises_not_implemented",
       "id": "test_views_test_phase_fold"
     },
@@ -4011,7 +4038,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 24,
       "norm_label": "test_global_view_raises_not_implemented",
       "id": "test_views_test_global_view"
     },
@@ -4024,7 +4051,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 3,
+      "community": 24,
       "norm_label": "test_local_view_raises_not_implemented",
       "id": "test_views_test_local_view"
     },
@@ -4037,7 +4064,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 19,
+      "community": 0,
       "norm_label": "test_stellar_params_head_raises_not_implemented",
       "id": "test_multimodal_test_stellar_params_head"
     },
@@ -4050,7 +4077,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 0,
       "norm_label": "test_multimodal_model_raises_not_implemented",
       "id": "test_multimodal_test_multimodal_model"
     },
@@ -4063,7 +4090,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 18,
+      "community": 0,
       "norm_label": "test_conv_block_raises_not_implemented",
       "id": "test_astronet_test_conv_block"
     },
@@ -4076,7 +4103,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 0,
       "norm_label": "test_astronet_raises_not_implemented",
       "id": "test_astronet_test_astronet"
     },
@@ -4089,7 +4116,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 23,
       "norm_label": "test_ece_raises_not_implemented",
       "id": "test_calibration_test_ece"
     },
@@ -4102,7 +4129,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 23,
       "norm_label": "test_reliability_diagram_raises_not_implemented",
       "id": "test_calibration_test_reliability_diagram"
     },
@@ -4115,7 +4142,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 23,
       "norm_label": "test_temperature_scaling_forward_raises_not_implemented",
       "id": "test_calibration_test_temperature_scaling"
     },
@@ -4128,7 +4155,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 20,
+      "community": 18,
       "norm_label": "test_download_kepler_lc_raises_not_implemented",
       "id": "test_lightcurves_test_download_kepler"
     },
@@ -4141,7 +4168,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 20,
+      "community": 18,
       "norm_label": "test_download_tess_lc_raises_not_implemented",
       "id": "test_lightcurves_test_download_tess"
     },
@@ -4154,7 +4181,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 20,
+      "community": 18,
       "norm_label": "test_lc_to_arrays_raises_not_implemented",
       "id": "test_lightcurves_test_lc_to_arrays"
     },
@@ -4167,7 +4194,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 22,
+      "community": 20,
       "norm_label": "test_load_predictions_raises_not_implemented",
       "id": "test_app_test_load_predictions"
     },
@@ -4180,7 +4207,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 22,
+      "community": 20,
       "norm_label": "test_load_toi_catalog_raises_not_implemented",
       "id": "test_app_test_load_toi_catalog"
     },
@@ -4193,7 +4220,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 22,
+      "community": 20,
       "norm_label": "test_load_retrospective_raises_not_implemented",
       "id": "test_app_test_load_retrospective"
     },
@@ -4206,7 +4233,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 17,
       "norm_label": "test_compute_centroid_offsets_raises_not_implemented",
       "id": "test_centroids_test_compute_centroid_offsets"
     },
@@ -4219,7 +4246,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 26,
       "norm_label": "test_centroid_view_raises_not_implemented",
       "id": "test_centroids_test_centroid_view"
     },
@@ -4233,7 +4260,7 @@
       "author": null,
       "contributor": null,
       "rationale": "All production functions and model constructors raise NotImplementedError as placeholders. Tests assert this behavior to confirm the scaffold is in place before real implementation begins.",
-      "community": 6,
+      "community": 0,
       "norm_label": "notimplementederror scaffold pattern",
       "id": "not_implemented_scaffold"
     },
@@ -4247,7 +4274,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Global view, local view, centroid offsets, and stellar parameters are each encoded by separate branches and concatenated before a shared FC classification head (late fusion). This allows each modality to be independently trained/replaced.",
-      "community": 19,
+      "community": 0,
       "norm_label": "late fusion multi-modal architecture",
       "id": "late_fusion_architecture"
     },
@@ -4261,7 +4288,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Large centroid displacement during transit suggests a background eclipsing binary, not an on-target planet. Centroid offsets are phase-folded and added as a separate input channel to help the classifier reject false positives.",
-      "community": 15,
+      "community": 17,
       "norm_label": "centroid motion as false-positive indicator",
       "id": "centroid_false_positive_detection"
     },
@@ -4274,7 +4301,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "load_predictions",
       "id": "app_loadpredictions"
     },
@@ -4287,7 +4314,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "load_toi_catalog",
       "id": "app_loadtoicatalog"
     },
@@ -4300,7 +4327,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "load_retrospective",
       "id": "app_loadretrospective"
     },
@@ -4313,7 +4340,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "panel_tic_lookup",
       "id": "app_panelticlookup"
     },
@@ -4326,7 +4353,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "panel_ranked_queue",
       "id": "app_panelrankedqueue"
     },
@@ -4339,7 +4366,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "panel_retrospective",
       "id": "app_panelretrospective"
     },
@@ -4352,7 +4379,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "main",
       "id": "app_main"
     },
@@ -4378,7 +4405,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "retrospective_table",
       "id": "operational_retrospectivetable"
     },
@@ -4391,7 +4418,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 4,
+      "community": 1,
       "norm_label": "rank_unvetted_tois",
       "id": "operational_rankunvettedtois"
     },
@@ -4430,7 +4457,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 1,
       "norm_label": "fetch_koi_table",
       "id": "catalog_fetchkoitable"
     },
@@ -4443,7 +4470,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 1,
       "norm_label": "fetch_toi_table",
       "id": "catalog_fetchtoitable"
     },
@@ -4456,7 +4483,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 1,
       "norm_label": "fetch_stellar_parameters",
       "id": "catalog_fetchstellarparameters"
     },
@@ -4521,7 +4548,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 11,
       "norm_label": "star_disjoint_split",
       "id": "splits_stardisjointsplit"
     },
@@ -4534,7 +4561,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 11,
       "norm_label": "time_based_split",
       "id": "splits_timebasedsplit"
     },
@@ -4547,7 +4574,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 11,
       "norm_label": "_assert_disjoint",
       "id": "splits_assertdisjoint"
     },
@@ -4586,7 +4613,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 1,
       "norm_label": "data.yaml",
       "id": "config_data_yaml"
     },
@@ -4652,7 +4679,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Random row splits on this dataset leak because the same star can appear in both train and test sets; the near-99% accuracy numbers on Kaggle versions of the Kepler dataset are an artifact of this leakage. All splits must be done at the star level, enforced via _assert_disjoint.",
-      "community": 13,
+      "community": 11,
       "norm_label": "star-disjoint split constraint",
       "id": "rationale_stardisjointsplit"
     },
@@ -4680,7 +4707,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Training on Kepler DR25 TCEs and evaluating on TESS TOIs intentionally surfaces the cross-mission domain gap; this is an honest evaluation rather than a within-mission accuracy number.",
-      "community": 10,
+      "community": 1,
       "norm_label": "cross-mission domain gap",
       "id": "rationale_crossmissiongap"
     },
@@ -4771,7 +4798,7 @@
       "captured_at": null,
       "author": "Coughlin, J. L. et al.",
       "contributor": null,
-      "community": 17,
+      "community": 14,
       "norm_label": "coughlin et al. 2016 \u2014 kepler dr24 (arxiv:1512.06149)",
       "id": "paper_coughlin2016"
     },
@@ -4797,7 +4824,7 @@
       "captured_at": "2019-04-04T18:04:19Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "astronet (shallue & vanderburg 2018) \u2014 base kepler exoplanet classifier architecture",
       "id": "arxiv_1712_05044_astronet"
     },
@@ -4810,7 +4837,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "global view (2001 bins)",
       "id": "arxiv_1712_05044_global_view"
     },
@@ -4823,7 +4850,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "local view (201 bins)",
       "id": "arxiv_1712_05044_local_view"
     },
@@ -4837,7 +4864,7 @@
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
       "rationale": "Two separate input branches (global and local view) allow the model to capture both the full phase-folded light curve context and the fine-grained transit shape simultaneously, merged via fully-connected layers for binary classification.",
-      "community": 0,
+      "community": 3,
       "norm_label": "dual-branch cnn architecture",
       "id": "arxiv_1712_05044_dual_branch_cnn"
     },
@@ -4851,7 +4878,7 @@
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
       "rationale": "Binary classification task (PC vs AFP) chosen to automatically assess transit signal authenticity at low signal-to-noise ratios, enabling accurate planet occurrence rate estimation from Kepler data.",
-      "community": 0,
+      "community": 3,
       "norm_label": "planet vs false positive classification",
       "id": "arxiv_1712_05044_planet_vs_false_positive"
     },
@@ -4864,7 +4891,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "dr24 koi catalog (training data)",
       "id": "arxiv_1712_05044_dr24_koi_catalog"
     },
@@ -4877,7 +4904,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "kepler-90i discovery",
       "id": "arxiv_1712_05044_kepler90i"
     },
@@ -4890,7 +4917,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "kepler-80 five-planet resonant chain",
       "id": "arxiv_1712_05044_kepler80_resonant_chain"
     },
@@ -4903,7 +4930,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "98.8% ranking accuracy",
       "id": "arxiv_1712_05044_ranking_accuracy"
     },
@@ -4916,7 +4943,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "stellar parameters (augmentation)",
       "id": "arxiv_1712_05044_stellar_parameters"
     },
@@ -4929,7 +4956,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "phase-folded light curve",
       "id": "arxiv_1712_05044_phase_folded_light_curve"
     },
@@ -4942,7 +4969,7 @@
       "captured_at": "2017-12-13T23:21:48Z",
       "author": "Christopher J. Shallue, Andrew Vanderburg",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "nasa kepler space telescope",
       "id": "arxiv_1712_05044_kepler_telescope"
     },
@@ -4955,7 +4982,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "scientific domain knowledge improves exoplanet transit classification with deep learning",
       "id": "arxiv_1810_13434_paper"
     },
@@ -4968,7 +4995,7 @@
       "captured_at": "2019-04-04T18:04:19Z",
       "author": "Ansdell et al.",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "astronet extended with stellar parameters (ansdell et al. 2018)",
       "id": "arxiv_1810_13434_astronet_extended"
     },
@@ -4981,7 +5008,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "stellar parameters input vector (teff, logg, metallicity, radius, mass)",
       "id": "arxiv_1810_13434_stellar_params_input"
     },
@@ -4994,7 +5021,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "centroid motion features (third auxiliary input channel)",
       "id": "arxiv_1810_13434_centroid_motion_features"
     },
@@ -5007,7 +5034,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "98.0% accuracy, 97.5% average precision on dr24 koi test set",
       "id": "arxiv_1810_13434_accuracy_result"
     },
@@ -5020,7 +5047,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "cross-mission tess generalizability",
       "id": "arxiv_1810_13434_tess_generalizability"
     },
@@ -5034,7 +5061,7 @@
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
       "rationale": "Stellar parameters are added as auxiliary input because they constrain physically plausible transit depths, providing scientific domain knowledge that improves classification of weak signals in noisy data, especially for rocky planets in the habitable zone.",
-      "community": 0,
+      "community": 12,
       "norm_label": "stellar parameters constrain physically plausible transit depths",
       "id": "arxiv_1810_13434_domain_knowledge_rationale"
     },
@@ -5047,7 +5074,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "dual-branch cnn (global + local view)",
       "id": "arxiv_1810_13434_dual_branch_cnn"
     },
@@ -5060,7 +5087,7 @@
       "captured_at": "2018-10-31T17:50:38Z",
       "author": "Megan Ansdell, Yani Ioannou, Hugh P. Osborn, Michele Sasdelli, Jeffrey C. Smith, Jon M. Jenkins, Chedy Raissi, Daniel Angerhausen",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "data augmentation to alleviate model over-fitting",
       "id": "arxiv_1810_13434_data_augmentation"
     },
@@ -5073,7 +5100,7 @@
       "captured_at": "2019-04-04T18:04:19Z",
       "author": "Liang Yu, Andrew Vanderburg, Chelsea Huang, Christopher J. Shallue, Ian J. M. Crossfield, B. Scott Gaudi, Tansu Daylan, Anne Dattilo, David J. Armstrong, George R. Ricker, Roland K. Vanderspek, David W. Latham, Sara Seager, Jason Dittmann, John P. Doty, Ana Glidden, Samuel N. Quinn",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "identifying exoplanets with deep learning iii: automated triage and vetting of tess candidates",
       "id": "arxiv_1904_02726_paper"
     },
@@ -5089,7 +5116,7 @@
       "average_precision": 0.97,
       "accuracy": 0.974,
       "task": "distinguish transit-like signals (planet candidates + eclipsing binaries) from stellar variability and instrumental noise",
-      "community": 0,
+      "community": 12,
       "norm_label": "triage mode \u2014 transit-like vs variability/noise classifier (97.0% ap, 97.4% acc)",
       "id": "arxiv_1904_02726_triage_mode"
     },
@@ -5105,7 +5132,7 @@
       "average_precision": 0.693,
       "accuracy": 0.978,
       "task": "identify only planet candidates using added scientific domain knowledge",
-      "community": 0,
+      "community": 12,
       "norm_label": "vetting mode \u2014 planet candidate identifier with domain knowledge (69.3% ap, 97.8% acc)",
       "id": "arxiv_1904_02726_vetting_mode"
     },
@@ -5119,7 +5146,7 @@
       "author": "Liang Yu, Andrew Vanderburg, Chelsea Huang, Christopher J. Shallue, Ian J. M. Crossfield, B. Scott Gaudi, Tansu Daylan, Anne Dattilo, David J. Armstrong, George R. Ricker, Roland K. Vanderspek, David W. Latham, Sara Seager, Jason Dittmann, John P. Doty, Ana Glidden, Samuel N. Quinn",
       "contributor": "unknown",
       "rationale": "Triage pre-filters all transit-like signals before human review; vetting post-filters to planet candidates with domain knowledge. Together they form a two-stage pipeline replacing full human review at the scale demanded by TESS (~1M new light curves/month from FFIs), where manual review of every signal is infeasible.",
-      "community": 0,
+      "community": 12,
       "norm_label": "two-stage pipeline rationale: triage + vetting replace full human review at tess scale",
       "id": "arxiv_1904_02726_two_stage_pipeline_rationale"
     },
@@ -5133,7 +5160,7 @@
       "author": "Liang Yu, Andrew Vanderburg, Chelsea Huang, Christopher J. Shallue, Ian J. M. Crossfield, B. Scott Gaudi, Tansu Daylan, Anne Dattilo, David J. Armstrong, George R. Ricker, Roland K. Vanderspek, David W. Latham, Sara Seager, Jason Dittmann, John P. Doty, Ana Glidden, Samuel N. Quinn",
       "contributor": "unknown",
       "details": "Same dual-branch CNN (global + local view) as Shallue & Vanderburg 2018; input adapted from Kepler 30-min cadence to TESS 2-minute cadence; stellar parameters added as auxiliary inputs; first neural network trained and tested on real TESS data",
-      "community": 0,
+      "community": 12,
       "norm_label": "tess adaptation of kepler astronet to tess 2-minute cadence",
       "id": "arxiv_1904_02726_tess_adaptation"
     },
@@ -5148,7 +5175,7 @@
       "contributor": "unknown",
       "signals_identified": 288,
       "sector": 6,
-      "community": 0,
+      "community": 12,
       "norm_label": "tess sector 6 application \u2014 288 new high-confidence signals identified",
       "id": "arxiv_1904_02726_tess_sector6_application"
     },
@@ -5162,7 +5189,7 @@
       "author": "Liang Yu, Andrew Vanderburg, Chelsea Huang, Christopher J. Shallue, Ian J. M. Crossfield, B. Scott Gaudi, Tansu Daylan, Anne Dattilo, David J. Armstrong, George R. Ricker, Roland K. Vanderspek, David W. Latham, Sara Seager, Jason Dittmann, John P. Doty, Ana Glidden, Samuel N. Quinn",
       "contributor": "unknown",
       "rationale": "TESS generates at least ~1,000,000 new light curves every month from full frame images alone. This volume makes manual human vetting of every signal infeasible, directly motivating the automated triage + vetting pipeline as an efficient and unbiased alternative.",
-      "community": 0,
+      "community": 12,
       "norm_label": "1m light curves/month scale constraint \u2014 motivates automated triage",
       "id": "arxiv_1904_02726_1m_light_curves_rationale"
     },
@@ -5175,7 +5202,7 @@
       "captured_at": "2019-04-04T18:04:19Z",
       "author": "Liang Yu, Andrew Vanderburg, Chelsea Huang, Christopher J. Shallue, Ian J. M. Crossfield, B. Scott Gaudi, Tansu Daylan, Anne Dattilo, David J. Armstrong, George R. Ricker, Roland K. Vanderspek, David W. Latham, Sara Seager, Jason Dittmann, John P. Doty, Ana Glidden, Samuel N. Quinn",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "panel_tic_lookup \u2014 dashboard component referencing this paper for ranked queue design",
       "id": "arxiv_1904_02726_panel_tic_lookup"
     },
@@ -5188,7 +5215,7 @@
       "captured_at": "2019-04-04T18:04:19Z",
       "author": "Liang Yu, Andrew Vanderburg, Chelsea Huang, Christopher J. Shallue, Ian J. M. Crossfield, B. Scott Gaudi, Tansu Daylan, Anne Dattilo, David J. Armstrong, George R. Ricker, Roland K. Vanderspek, David W. Latham, Sara Seager, Jason Dittmann, John P. Doty, Ana Glidden, Samuel N. Quinn",
       "contributor": "unknown",
-      "community": 0,
+      "community": 12,
       "norm_label": "rank_unvetted_tois \u2014 implements ranked queue concept from this paper",
       "id": "arxiv_1904_02726_rank_unvetted_tois"
     },
@@ -5201,7 +5228,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "identifying exoplanets with deep learning v: improved light curve classification for tess ffi observations",
       "id": "arxiv_2301_01371_paper"
     },
@@ -5214,7 +5241,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "astronet-triage-v2 (improved triage classifier: 99.6% recall, 75.7% precision)",
       "id": "arxiv_2301_01371_astronet_triage_v2"
     },
@@ -5227,7 +5254,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "high-quality ffi light curve dataset with manual review curation (primary + 1st extended mission)",
       "id": "arxiv_2301_01371_ffi_dataset"
     },
@@ -5240,7 +5267,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "box least squares (bls) periodic signal detection (kovacs et al. 2002)",
       "id": "arxiv_2301_01371_bls_detection"
     },
@@ -5253,7 +5280,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "deployment of astronet-triage-v2 in quick-look pipeline (qlp; operational use)",
       "id": "arxiv_2301_01371_qlp_deployment"
     },
@@ -5266,7 +5293,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "toi catalog recovery: 3577/4140 tois recovered by astronet-triage-v2 vs 3349 for astronet-triage",
       "id": "arxiv_2301_01371_toi_catalog_recovery"
     },
@@ -5279,7 +5306,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "generalization to 1st extended mission: auc-pr 0.965, 4% improvement over astronet-triage",
       "id": "arxiv_2301_01371_extended_mission_generalization"
     },
@@ -5293,7 +5320,7 @@
       "captured_at": "2023-01-03T21:58:13Z",
       "author": "Evan Tey, Dan Moldovan, Michelle Kunimoto, Chelsea X. Huang, Avi Shporer, Tansu Daylan, Daniel Muthukrishna, Andrew Vanderburg, Anne Dattilo, George R. Ricker, S. Seager",
       "contributor": "unknown",
-      "community": 0,
+      "community": 3,
       "norm_label": "rationale: manual review curation of training data drives model quality improvements",
       "id": "arxiv_2301_01371_manual_curation_rationale"
     },
@@ -5308,7 +5335,7 @@
         "author": "G. Kov\u00e1cs, S. Zucker, T. Mazeh",
         "contributor": "Michael Fryer"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "kovacs et al. 2002 \u2014 box-fitting algorithm for periodic transit search",
       "id": "arxiv_astro_ph_0206099_bls_paper"
     },
@@ -5324,7 +5351,7 @@
         "author": "G. Kov\u00e1cs, S. Zucker, T. Mazeh",
         "contributor": "Michael Fryer"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "box least squares (bls) algorithm",
       "id": "arxiv_astro_ph_0206099_bls_algorithm"
     },
@@ -5339,7 +5366,7 @@
         "author": "G. Kov\u00e1cs, S. Zucker, T. Mazeh",
         "contributor": "Michael Fryer"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "signal residue (sr) statistic",
       "id": "arxiv_astro_ph_0206099_sr_statistic"
     },
@@ -5355,7 +5382,7 @@
         "author": "G. Kov\u00e1cs, S. Zucker, T. Mazeh",
         "contributor": "Michael Fryer"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "effective signal-to-noise ratio (snr_eff)",
       "id": "arxiv_astro_ph_0206099_snr_eff"
     },
@@ -5370,7 +5397,7 @@
         "author": "G. Kov\u00e1cs, S. Zucker, T. Mazeh",
         "contributor": "Michael Fryer"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "threshold crossing event (tce)",
       "id": "arxiv_astro_ph_0206099_tce_concept"
     },
@@ -5495,7 +5522,7 @@
         "published": "2015-12-18",
         "journal": "ApJS 232, 2 (2016)"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "planetary candidates observed by kepler. vii. (q1-q17 dr24)",
       "id": "arxiv_1512_06149_paper"
     },
@@ -5512,7 +5539,7 @@
         "description": "Fully automated random forest classifier used for vetting TCEs in DR24. Uses Data Validation (DV) pipeline metrics as features to produce a probability score for each TCE being a planet candidate. Direct predecessor to neural network approaches like AstroNet.",
         "rationale": "DR24 prioritized uniform vetting over absolute correctness of individual objects. Robotic vetting was found to be comparable to or superior to prior human vetting procedures, while enabling unbiased occurrence rate calculations via artificial transit injection."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "autovetter",
       "id": "arxiv_1512_06149_autovetter"
     },
@@ -5528,7 +5555,7 @@
       "attributes": {
         "description": "Post-TPS pipeline that produces diagnostic metrics for each TCE: even/odd depth test, secondary eclipse depth, centroid motion test, difference image analysis, and fit quality metrics. These metrics are features used by AUTOVETTER and early neural network classifiers."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "data validation (dv) pipeline",
       "id": "arxiv_1512_06149_dv_pipeline"
     },
@@ -5545,7 +5572,7 @@
         "description": "Technique introduced in DR24 to quantify vetting completeness and false positive rates. Synthetic transit signals are injected into light curves to evaluate pipeline performance and enable unbiased computation of planetary occurrence rates.",
         "rationale": "Essential for accurate occurrence rate calculations; allows quantification of biases in automated vetting procedures."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "artificial transit injection",
       "id": "arxiv_1512_06149_artificial_transit_injection"
     },
@@ -5565,7 +5592,7 @@
         "new_kois_in_dr24": 1478,
         "new_pcs_in_dr24": 402
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "koi dispositions (pc/fp/ntp)",
       "id": "arxiv_1512_06149_koi_dispositions"
     },
@@ -5581,7 +5608,7 @@
       "attributes": {
         "description": "Public archive at exoplanetarchive.ipac.caltech.edu hosting the DR24 KOI catalog. The fetch_koi_table() function in catalog.py fetches from this archive."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "nasa exoplanet archive",
       "id": "arxiv_1512_06149_nasa_exoplanet_archive"
     },
@@ -5597,7 +5624,7 @@
       "attributes": {
         "description": "BLS-based pipeline component of the Kepler Data Processing Pipeline that identifies Threshold Crossing Events (TCEs) in ~150,000 star light curves. Runs before DV and produces TCEs that are then vetted by AUTOVETTER."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "transiting planet search (tps) pipeline",
       "id": "arxiv_1512_06149_tps_pipeline"
     },
@@ -5616,7 +5643,7 @@
         "journal": "MNRAS 504, 5 (2021)",
         "published": "2020-08-24"
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "exoplanet validation with machine learning: 50 new validated kepler planets",
       "id": "arxiv_2008_10516_paper"
     },
@@ -5633,7 +5660,7 @@
         "description": "Primary model in Armstrong et al. 2021. Places a GP prior over a latent function squashed through a sigmoid to produce calibrated class probabilities. Natively calibrated, provides uncertainty quantification. Input: ~20 DV metrics from Kepler pipeline. Achieves log-loss 0.54 on Kepler TCE binary classification.",
         "rationale": "GPC chosen over simpler classifiers because it natively produces calibrated probabilities \u2014 essential for planet validation where FPP < 1% threshold must be trustworthy. GP uncertainty also enables ranking candidates by reliability without post-hoc calibration."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "gaussian process classifier (gpc)",
       "id": "arxiv_2008_10516_gpc"
     },
@@ -5650,7 +5677,7 @@
         "description": "Statistical method to establish planetary nature by showing FPP < threshold (typically 1%). Contrasted with confirmation (independent dynamical/spectroscopic evidence). Over 30% of known exoplanets are validated rather than confirmed.",
         "rationale": "Validation enables large-scale discovery without per-candidate follow-up \u2014 essential for Kepler and TESS scale missions."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "planet validation (statistical)",
       "id": "arxiv_2008_10516_planet_validation"
     },
@@ -5667,7 +5694,7 @@
         "description": "Validation of Exoplanet Signals using Probabilistic Algorithms. Hierarchical Bayesian model comparing likelihoods of planet vs. EB/BEB/HEB scenarios using phase-folded light curve shape, stellar parameters, and Galactic background density. Dominant prior art for planet validation before GPC approach.",
         "rationale": "Used as sanity check against GPC results. Discrepancies between GPC and VESPA on same candidates suggest systematic failures in one or both methods."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "vespa (morton et al. 2016)",
       "id": "arxiv_2008_10516_vespa"
     },
@@ -5684,7 +5711,7 @@
         "description": "~20 engineered DV (Data Validation) metrics from the Kepler pipeline used as GPC input features: bootstrap false alarm probability, ghost diagnostic, centroid offset significance, even/odd depth difference, secondary eclipse metrics, chi-squared fit quality, model-SNR metrics. Same features as AUTOVETTER.",
         "rationale": "Key architectural difference from AstroNet/Astronet-Triage CNN approaches which use raw phase-folded light curves. DV metrics are interpretable and computationally cheap to compute once DV pipeline has run."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "dv metrics as classifier features",
       "id": "arxiv_2008_10516_dv_metrics_features"
     },
@@ -5701,7 +5728,7 @@
         "description": "Standard validation threshold: FPP < 1% (p(planet) > 0.99). GPC calibrated probabilities used directly for validation decisions and candidate ranking for follow-up prioritization.",
         "rationale": "Calibration is critical \u2014 overconfident uncalibrated models would produce p > 0.99 for false positives, leading to catalog contamination."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "false positive probability (fpp) threshold",
       "id": "arxiv_2008_10516_fpp_threshold"
     },
@@ -5718,7 +5745,7 @@
         "description": "GPC is reinforced by random forest and gradient boosting classifiers for robustness. Ensemble approach used to cross-validate GPC predictions.",
         "rationale": "Ensemble reduces risk of single-model systematic errors; cross-validation between models identifies uncertain candidates."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "gpc ensemble (rf + gradient boosting)",
       "id": "arxiv_2008_10516_gpc_ensemble"
     },
@@ -5735,7 +5762,7 @@
         "description": "Paper explicitly discusses adapting GPC pipeline to TESS. TESS QLP DV metrics are analogous to Kepler DV metrics. TESS observes millions of targets vs Kepler's ~150,000, making automated validation essential.",
         "rationale": "Same motivation as Astronet-Triage and Astronet-Triage-v2: TESS scale demands automation that bypasses per-candidate human review."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "tess adaptation of gpc approach",
       "id": "arxiv_2008_10516_tess_adaptation"
     },
@@ -5754,7 +5781,7 @@
         "journal": "AJ 158, 5 (2019)",
         "published": "2019-03-25"
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "astronet-k2 paper (dattilo et al. 2019)",
       "id": "arxiv_1903_10507_paper"
     },
@@ -5771,7 +5798,7 @@
         "description": "Extended Kepler mission with 80-day campaigns across many galactic fields (~10,000-20,000 stars per campaign). Dominant systematic: spacecraft roll-angle drift every ~6 hrs. Varying galactic environments (metallicity, age, stellar radius distributions) differ between campaigns.",
         "rationale": "Roll-angle drift systematics demand stronger detrending pipelines (K2SFF, Everest) compared to the stable Kepler primary mission. Varying galactic environments make cross-campaign generalization a key modeling challenge."
       },
-      "community": 17,
+      "community": 14,
       "norm_label": "k2 mission",
       "id": "arxiv_1903_10507_k2_mission"
     },
@@ -5788,7 +5815,7 @@
         "description": "K2 detrending pipeline using Everest (Luger et al. 2016, pixel-level systematics removal) and K2SFF (Vanderburg & Johnson 2014, spacecraft motion correction). More aggressive than Kepler detrending due to roll-angle drift systematic.",
         "rationale": "K2's roll-angle drift is its dominant systematic and must be removed before phase-folding to avoid contaminating transit signals."
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "k2 detrending (everest, k2sff)",
       "id": "arxiv_1903_10507_k2_detrending"
     },
@@ -5805,7 +5832,7 @@
         "description": "Three-hop adaptation chain: AstroNet (Kepler, arXiv:1712.05044) \u2192 AstroNet-K2 (K2, arXiv:1903.10507) \u2192 Astronet-Triage (TESS, arXiv:1904.02726) \u2192 Astronet-Triage-v2 (TESS FFIs, arXiv:2301.01371). Each hop addresses new systematic noise, different baseline lengths, and new stellar/planet populations.",
         "rationale": "TESS required a new model rather than directly using AstroNet because K2 introduced multi-campaign generalization challenges and TESS introduced 27-day baselines and FFI data \u2014 each mission introduces distinct instrument systematics requiring targeted adaptation."
       },
-      "community": 0,
+      "community": 3,
       "norm_label": "astronet cross-mission adaptation lineage",
       "id": "arxiv_1903_10507_cross_mission_lineage"
     },
@@ -5822,7 +5849,7 @@
         "description": "AstroNet-K2 applies star-disjoint splits (no shared stars between train and test) per campaign. Multiple TCEs from the same star are correlated, so sharing stars across splits would inflate test performance. In K2, same star cannot appear in two campaigns, so constraint is applied per campaign.",
         "rationale": "Multiple TCEs from the same star are correlated \u2014 allowing the same star in both train and test would leak information and inflate test performance metrics."
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "star-disjoint training split (k2)",
       "id": "arxiv_1903_10507_star_disjoint_splits"
     },
@@ -5838,7 +5865,7 @@
       "attributes": {
         "description": "Super-Earth exoplanet in K2 Campaign 8, discovered and validated by AstroNet-K2 plus radial velocity follow-up."
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "k2-293b",
       "id": "arxiv_1903_10507_k2_293b"
     },
@@ -5854,7 +5881,7 @@
       "attributes": {
         "description": "Super-Earth exoplanet in K2 Campaign 8, discovered and validated by AstroNet-K2 plus radial velocity follow-up."
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "k2-294b",
       "id": "arxiv_1903_10507_k2_294b"
     },
@@ -5871,7 +5898,7 @@
         "description": "AstroNet-K2 still requires human supervision to produce a complete and reliable planet candidate sample. High recall for culling false positives but human vetting needed for a clean, publication-ready catalog.",
         "rationale": "This limitation directly motivates the triage framing in Yu et al. 2019 (Astronet-Triage) \u2014 automate preliminary filtering so human review focuses on the most promising candidates."
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "human supervision requirement (astronet-k2)",
       "id": "arxiv_1903_10507_human_supervision_limitation"
     },
@@ -5887,7 +5914,7 @@
       "attributes": {
         "description": "Liang Yu appears as author on both AstroNet-K2 (arXiv:1903.10507) and Astronet-Triage (arXiv:1904.02726), making him the direct research bridge between the K2 and TESS adaptations of the AstroNet architecture."
       },
-      "community": 12,
+      "community": 0,
       "norm_label": "liang yu (k2-to-tess author bridge)",
       "id": "arxiv_1903_10507_liang_yu_bridge"
     },
@@ -5900,7 +5927,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Optimized periodic transit detection algorithm using a physical transit shape model (limb darkening, ingress/egress) instead of box model. Achieves ~93% recovery rate for Earth-sized planets vs ~76% for BLS. Produces SDE statistic and TCEs as output. Upstream of neural vetting classifiers.",
-      "community": 17,
+      "community": 14,
       "norm_label": "tls algorithm (transit least squares)",
       "id": "arxiv_1901_02015_tls_algorithm"
     },
@@ -5913,7 +5940,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Predecessor transit detection algorithm (Kovacs et al. 2002, arXiv:astro-ph/0206099) using box-shaped transit model and SR statistic. ~76% recovery rate for Earth-sized planets. TLS is its direct successor.",
-      "community": 17,
+      "community": 14,
       "norm_label": "bls algorithm (box least squares)",
       "id": "arxiv_1901_02015_bls_algorithm"
     },
@@ -5926,7 +5953,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "TLS detection statistic: SDE = (power - mean(power)) / std(power), where power is correlation between phase-folded light curve and transit shape template across period grid. SDE > 7 is typical threshold. Successor to BLS SR statistic; incorporates physical transit shape, improving sensitivity and reducing EB false positives.",
-      "community": 17,
+      "community": 14,
       "norm_label": "signal detection efficiency (sde)",
       "id": "arxiv_1901_02015_sde"
     },
@@ -5940,7 +5967,7 @@
       "contributor": "Michael Fryer",
       "description": "TLS's core innovation over BLS: uses realistic transit shape including limb darkening (rounded bottom) and smooth ingress/egress ramps, parameterized from stellar Teff/logg/metallicity. Template is pre-computed and fixed during period grid search for computational tractability. This is the same signal the local view CNN branch in AstroNet-Triage learns implicitly.",
       "rationale": "Replacing box model with physical shape improves sensitivity to shallow transits and reduces false positives from eclipsing binaries, at no computational cost because the template is pre-computed per star.",
-      "community": 17,
+      "community": 14,
       "norm_label": "physical transit shape model",
       "id": "arxiv_1901_02015_physical_transit_shape_model"
     },
@@ -5954,7 +5981,7 @@
       "contributor": "Michael Fryer",
       "description": "Built-in TLS output: compares depth of odd vs even transit indices. Genuine planets show equal depth; eclipsing binaries show alternating deeper/shallower transits. First-pass false positive discriminator. Semantically identical to DV pipeline even/odd test (Coughlin+ 2016) and GPC feature (Armstrong+ 2021).",
       "rationale": "Native EB discriminator requiring no additional computation, since TLS already phase-folds on odd/even subsets as part of its template-matching.",
-      "community": 17,
+      "community": 14,
       "norm_label": "odd/even transit depth diagnostic",
       "id": "arxiv_1901_02015_odd_even_diagnostic"
     },
@@ -5967,7 +5994,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Headline TLS demonstration: applied to TRAPPIST-1 K2 light curve, recovered all 7 known planets including planets d and e (two smallest) that BLS misses due to their shallow transits being below BLS's effective sensitivity for box-shaped models.",
-      "community": 17,
+      "community": 14,
       "norm_label": "trappist-1 k2 validation",
       "id": "arxiv_1901_02015_trappist1_k2_validation"
     },
@@ -5980,7 +6007,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Public Python implementation of TLS on PyPI and GitHub. Inputs: time, flux arrays (same as BLS). Outputs: SDE, best-fit period/epoch/duration, odd/even depth, phase-folded light curve. Drop-in BLS replacement.",
-      "community": 17,
+      "community": 14,
       "norm_label": "transitleastsquares python package",
       "id": "arxiv_1901_02015_transitleastsquares_package"
     },
@@ -5994,7 +6021,7 @@
       "contributor": "Michael Fryer",
       "description": "TLS achieves ~93% recovery rate for Earth-sized planets vs ~76% for BLS, tested on Kepler DR25 simulated transits. 17 percentage point improvement attributable to the physical transit shape model replacing the box model.",
       "rationale": "Quantifies the practical benefit of the physical shape model for the key use case: detecting small (Earth-sized) planets whose shallow transits are most degraded by box-model mismatch.",
-      "community": 17,
+      "community": 14,
       "norm_label": "planet recovery rate comparison",
       "id": "arxiv_1901_02015_planet_recovery_rate"
     },
@@ -6007,7 +6034,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "NASA photometry mission; TLS tested on DR25 simulated transit injection-recovery benchmark (Coughlin+ 2016 context), establishing the 93% vs 76% recovery rate comparison.",
-      "community": 17,
+      "community": 14,
       "norm_label": "kepler mission / dr25",
       "id": "arxiv_1901_02015_kepler_mission"
     },
@@ -6020,7 +6047,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "NASA photometry mission; TLS demonstrated computationally feasible for FFI pipeline at millions-of-targets scale. Primary mission context for toi-triage project.",
-      "community": 17,
+      "community": 14,
       "norm_label": "tess mission",
       "id": "arxiv_1901_02015_tess_mission"
     },
@@ -6033,7 +6060,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Neural network TCE vetting classifier (Yu et al. 2019, arXiv:1904.02726); downstream of TLS/BLS in the transit detection pipeline. TLS TCEs feed into AstroNet-Triage for classification.",
-      "community": 17,
+      "community": 14,
       "norm_label": "astronet-triage",
       "id": "arxiv_1901_02015_astronet_triage"
     },
@@ -6046,7 +6073,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "GPC (Gradient boosted Planet Classifier) paper (arXiv:2008.10516); uses even/odd depth difference as a feature, connecting TLS's built-in diagnostic to the GPC vetting pipeline.",
-      "community": 17,
+      "community": 14,
       "norm_label": "armstrong et al. 2021 (gpc)",
       "id": "arxiv_1901_02015_armstrong2021"
     },
@@ -6059,7 +6086,7 @@
       "author": "Michael Hippke, Ren\u00e9 Heller",
       "contributor": "Michael Fryer",
       "description": "Original BLS algorithm paper (arXiv:astro-ph/0206099); defines box-shaped transit model and SR statistic that TLS supersedes.",
-      "community": 17,
+      "community": 14,
       "norm_label": "kovacs et al. 2002 (bls paper)",
       "id": "arxiv_1901_02015_kovacs2002"
     },
@@ -6072,7 +6099,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Deep learning classifier for exoplanet transit vetting that mimics domain-expert diagnostic workflow. Processes multiple diagnostic inputs via dedicated sub-networks fused before a classification head. Published ApJ 926, 120 (2022), arXiv:2111.10009.",
-      "community": 0,
+      "community": 3,
       "norm_label": "exominer",
       "id": "arxiv_2111_10009_exominer"
     },
@@ -6085,7 +6112,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Structured multi-modal fusion architecture where each diagnostic input (local view, global view, secondary eclipse, centroid, DV scalars) is processed by a dedicated sub-network and fused before the final classification head. Modalities are chosen based on expert knowledge rather than learned from data.",
-      "community": 0,
+      "community": 3,
       "norm_label": "multi-diagnostic fusion architecture",
       "id": "arxiv_2111_10009_multi_diagnostic_fusion"
     },
@@ -6098,7 +6125,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Dedicated ExoMiner branch processing the phase-folded light curve at the secondary eclipse phase. Explicitly targets the dominant false positive scenario of eclipsing binaries, which produce a secondary eclipse at half-phase.",
-      "community": 0,
+      "community": 3,
       "norm_label": "secondary eclipse sub-network",
       "id": "arxiv_2111_10009_secondary_eclipse_view"
     },
@@ -6111,7 +6138,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Dedicated ExoMiner branch processing the centroid offset time series to detect background star contamination. Validates that centroid information warrants a dedicated processing branch rather than just a scalar metric.",
-      "community": 0,
+      "community": 3,
       "norm_label": "centroid time series sub-network",
       "id": "arxiv_2111_10009_centroid_sub_network"
     },
@@ -6124,7 +6151,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "MLP branch in ExoMiner processing engineered DV scalar diagnostic metrics from the Kepler DV pipeline (even/odd depth, centroid significance, fit quality). Combines with raw light curve CNN branches in a hybrid architecture.",
-      "community": 0,
+      "community": 3,
       "norm_label": "dv scalar statistics sub-network",
       "id": "arxiv_2111_10009_dv_scalar_sub_network"
     },
@@ -6137,7 +6164,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Feature-level explanations identifying which diagnostic input contributed most to a given classification decision, achieved via learned attention or ablation. Key differentiator from black-box CNNs \u2014 astronomers can audit why a specific TOI was classified as planet or FP.",
-      "community": 0,
+      "community": 3,
       "norm_label": "explainability via diagnostic attribution",
       "id": "arxiv_2111_10009_explainability"
     },
@@ -6150,7 +6177,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Headline operational result: ExoMiner validates 301 new planet candidates from the Kepler MAST archive \u2014 the largest single batch of ML-validated exoplanets at time of publication. Validated by cross-checking against known FP scenarios and vespa FPP estimates.",
-      "community": 0,
+      "community": 3,
       "norm_label": "301 new validated kepler exoplanets",
       "id": "arxiv_2111_10009_301_validated_planets"
     },
@@ -6163,7 +6190,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Operational evaluation metric: at fixed precision of 99%, ExoMiner retrieves 93.6% of all true planets. Best precision-at-fixed-recall among ML classifiers tested at time of publication.",
-      "community": 0,
+      "community": 3,
       "norm_label": "93.6% recall at 99% precision metric",
       "id": "arxiv_2111_10009_precision_at_recall"
     },
@@ -6176,7 +6203,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "ExoMiner's diagnostic-structure architecture enables portability across missions: trained on Kepler DV outputs, applied to TESS QLP which provides analogous diagnostic outputs (local/global views, centroid, secondary eclipse). Architecture is mission-agnostic when DV-equivalent diagnostics are available.",
-      "community": 0,
+      "community": 3,
       "norm_label": "cross-mission generalization",
       "id": "arxiv_2111_10009_cross_mission"
     },
@@ -6189,7 +6216,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Core design principle: map ExoMiner's architecture to the diagnostic workflow of a human vetter. Each sub-network corresponds to a diagnostic test a human expert would run (transit shape, periodicity, secondary eclipse, centroid stability, DV statistics). The model learns to weight these diagnostics rather than applying hard thresholds.",
-      "community": 0,
+      "community": 3,
       "norm_label": "domain-expert diagnostic workflow mimicry",
       "id": "arxiv_2111_10009_domain_expert_mimicry"
     },
@@ -6202,7 +6229,7 @@
       "author": "Hamed Valizadegan, Miguel Martinho, Laurent S. Wilkens, Jon M. Jenkins, Jeffrey Smith, Douglas A. Caldwell, Joseph D. Twicken, Pedro C. Gerum, Nikash Walia, Kaylie Hausknecht, Noa Y. Lubin, Stephen T. Bryson, Nikunj C. Oza",
       "contributor": "Michael Fryer",
       "description": "Yu et al. 2019 TESS-focused triage classifier using raw light curves. High recall, lower precision. arXiv:1904.02726.",
-      "community": 0,
+      "community": 3,
       "norm_label": "astronet-triage (yu et al. 2019)",
       "id": "arxiv_1904_02726_astronet_triage"
     },
@@ -6215,7 +6242,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "toi-triage conda environment",
       "id": "environment_toi_triage"
     },
@@ -6228,7 +6255,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "python 3.11",
       "id": "environment_python"
     },
@@ -6241,7 +6268,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "numpy 1.26.4",
       "id": "environment_numpy"
     },
@@ -6254,7 +6281,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "polars 1.40.1",
       "id": "environment_polars"
     },
@@ -6267,7 +6294,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "scipy 1.17.1",
       "id": "environment_scipy"
     },
@@ -6280,7 +6307,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "scikit-learn 1.3.1",
       "id": "environment_scikit_learn"
     },
@@ -6293,7 +6320,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "astropy 7.2.0",
       "id": "environment_astropy"
     },
@@ -6306,7 +6333,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "astroquery 0.4.11",
       "id": "environment_astroquery"
     },
@@ -6319,7 +6346,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "lightkurve 2.6.0",
       "id": "environment_lightkurve"
     },
@@ -6332,7 +6359,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "pytorch 2.5.1 (arm64 mps)",
       "id": "environment_pytorch"
     },
@@ -6345,7 +6372,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "pytorch-lightning 2.6.1",
       "id": "environment_pytorch_lightning"
     },
@@ -6358,7 +6385,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "hydra-core 1.3.2",
       "id": "environment_hydra_core"
     },
@@ -6371,7 +6398,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "streamlit 1.57.0",
       "id": "environment_streamlit"
     },
@@ -6384,7 +6411,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "altair 6.1.0",
       "id": "environment_altair"
     },
@@ -6397,7 +6424,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "vegafusion 2.0.3",
       "id": "environment_vegafusion"
     },
@@ -6410,7 +6437,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "vl-convert-python >=1.9.0",
       "id": "environment_vl_convert_python"
     },
@@ -6423,7 +6450,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "jupyter 1.1.1",
       "id": "environment_jupyter"
     },
@@ -6436,7 +6463,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "optuna 4.8.0",
       "id": "environment_optuna"
     },
@@ -6449,7 +6476,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "pytest 9.0.3",
       "id": "environment_pytest"
     },
@@ -6462,7 +6489,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "ruff 0.15.14",
       "id": "environment_ruff"
     },
@@ -6475,7 +6502,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "mypy 1.20.2",
       "id": "environment_mypy"
     },
@@ -6488,7 +6515,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "apple silicon mps support rationale",
       "id": "environment_mps_rationale"
     },
@@ -6501,7 +6528,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "toi-triage 12-week project plan",
       "id": "timeline_toi_triage_project"
     },
@@ -6514,7 +6541,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "block 1 (weeks 1-2): immersion and plumbing",
       "id": "timeline_block1"
     },
@@ -6527,7 +6554,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "block 2 (weeks 3-4): preprocessing pipeline",
       "id": "timeline_block2"
     },
@@ -6540,7 +6567,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "block 3 (weeks 5-6): baseline replication",
       "id": "timeline_block3"
     },
@@ -6553,7 +6580,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "block 4 (weeks 7-8): multi-modal extension",
       "id": "timeline_block4"
     },
@@ -6566,7 +6593,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "block 5 (weeks 9-10): calibration, cross-mission, dashboard",
       "id": "timeline_block5"
     },
@@ -6579,7 +6606,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "block 6 (weeks 11-12): polish, automation, writeup",
       "id": "timeline_block6"
     },
@@ -6592,7 +6619,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "shallue & vanderburg 2018 (arxiv:1712.05044) - astronet",
       "id": "timeline_shallue_vanderburg_2018"
     },
@@ -6605,7 +6632,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "ansdell et al. 2018 (arxiv:1810.13434) - exonet auxiliary features",
       "id": "timeline_ansdell_2018"
     },
@@ -6618,7 +6645,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "yu et al. 2019 (arxiv:1904.02726) - astronet-triage",
       "id": "timeline_yu_2019"
     },
@@ -6631,7 +6658,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "guo et al. 2017 (arxiv:1706.04599) - temperature scaling calibration",
       "id": "timeline_guo_2017"
     },
@@ -6644,7 +6671,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "kepler dr25 tce table (~34k tces)",
       "id": "timeline_kepler_dr25_tce"
     },
@@ -6657,7 +6684,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "cumulative toi table",
       "id": "timeline_cumulative_toi_table"
     },
@@ -6670,7 +6697,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "nasa exoplanet archive",
       "id": "timeline_nasa_exoplanet_archive"
     },
@@ -6683,7 +6710,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "astronet reference implementation (cshallue/exoplanet-ml)",
       "id": "timeline_astronet_repo"
     },
@@ -6696,7 +6723,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "astronet-triage tess adaptation (yuliang419/astronet-triage)",
       "id": "timeline_astronet_triage_repo"
     },
@@ -6709,7 +6736,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/preprocess/detrend.py",
       "id": "timeline_detrend_py"
     },
@@ -6722,7 +6749,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/preprocess/views.py",
       "id": "timeline_views_py"
     },
@@ -6735,7 +6762,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/data/splits.py",
       "id": "timeline_splits_py"
     },
@@ -6748,7 +6775,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/models/astronet.py",
       "id": "timeline_astronet_py"
     },
@@ -6761,7 +6788,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/models/multimodal.py",
       "id": "timeline_multimodal_py"
     },
@@ -6774,7 +6801,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/preprocess/centroids.py",
       "id": "timeline_centroids_py"
     },
@@ -6787,7 +6814,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/eval/calibration.py",
       "id": "timeline_calibration_py"
     },
@@ -6800,7 +6827,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "src/dashboard/app.py",
       "id": "timeline_dashboard_app_py"
     },
@@ -6813,7 +6840,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": ".github/workflows/inference.yml",
       "id": "timeline_inference_workflow"
     },
@@ -6826,7 +6853,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "dual-view representation (global + local views)",
       "id": "timeline_dual_view_representation"
     },
@@ -6839,7 +6866,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "star-disjoint train/val/test splits",
       "id": "timeline_star_disjoint_splits"
     },
@@ -6852,7 +6879,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "triage-vs-vetting distinction",
       "id": "timeline_triage_vs_vetting"
     },
@@ -6865,7 +6892,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "temperature scaling for calibration",
       "id": "timeline_temperature_scaling"
     },
@@ -6878,7 +6905,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "tfopwg dispositions",
       "id": "timeline_tfopwg"
     },
@@ -6891,7 +6918,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1,
+      "community": 2,
       "norm_label": "optuna tpe hyperparameter search",
       "id": "timeline_optuna_tpe"
     }
@@ -10504,6 +10531,26 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "data_lightcurves_rationale_64",
+      "target": "src_toi_triage_data_lightcurves_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_toi_triage_data_lightcurves_py",
+      "target": "data_lightcurves_rationale_80"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L68",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -10571,16 +10618,6 @@
       "target": "data_lightcurves_rationale_65"
     },
     {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L80",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_toi_triage_data_lightcurves_py",
-      "target": "data_lightcurves_rationale_80"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/toi_triage/data/lightcurves.py",
@@ -10624,16 +10661,6 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L20",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_lightcurves_rationale_20",
-      "target": "data_lightcurves_download_kepler_lc"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L19",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -10644,11 +10671,31 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_lightcurves_rationale_20",
+      "target": "data_lightcurves_download_kepler_lc"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "data_lightcurves_download_kepler_lc",
       "target": "data_lightcurves_rationale_16"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "data_lightcurves_rationale_54",
+      "target": "data_lightcurves_download_tess_lc",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
@@ -10684,6 +10731,16 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "data_lightcurves_rationale_72",
+      "target": "data_lightcurves_load_cached_lc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L76",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -10714,6 +10771,16 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "data_lightcurves_rationale_87",
+      "target": "data_lightcurves_lc_to_arrays",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
       "source_location": "L91",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -10739,6 +10806,16 @@
       "confidence_score": 1.0,
       "source": "data_lightcurves_lc_to_arrays",
       "target": "data_lightcurves_rationale_72"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/lightcurves.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_lightcurves_rationale_72",
+      "target": "lightcurves_lctoarrays"
     },
     {
       "relation": "contains",
@@ -12548,16 +12625,6 @@
       "confidence_score": 1.0,
       "source": "data_lightcurves_rationale_39",
       "target": "lightcurves_downloadtesslc"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/lightcurves.py",
-      "source_location": "L72",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_lightcurves_rationale_72",
-      "target": "lightcurves_lctoarrays"
     },
     {
       "relation": "contains",
@@ -15798,5 +15865,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c38085f259df5f04b9733681931f347777ab5aa2"
+  "built_at_commit": "b92a9f0568b84fe65995a003f32e14a2d682403d"
 }

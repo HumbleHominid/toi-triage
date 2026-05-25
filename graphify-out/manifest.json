@@ -68,7 +68,7 @@
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/pipeline.py": {
-    "mtime": 1779711884.3870974,
+    "mtime": 1779724348.8036888,
     "hash": "6e9eceb47b3c2666621b4312cc3c4516"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/views.py": {
@@ -112,8 +112,8 @@
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/lightcurves.py": {
-    "mtime": 1779709137.150187,
-    "hash": "9bc5a1a816ee859bed6d0b8cbaeb40a0"
+    "mtime": 1779724745.729532,
+    "hash": "e74d69d4c09d0d30c61ad8cf4d9f87a9"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/dataset.py": {
     "mtime": 1779707347.7603877,
