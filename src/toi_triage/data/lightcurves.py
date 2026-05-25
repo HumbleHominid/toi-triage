@@ -14,7 +14,6 @@ _DATA_CFG = OmegaConf.load(_PROJECT_ROOT / "configs/data.yaml")
 
 def download_kepler_lc(
     kic_id: int,
-    quarter: int | None = None,
     cache_dir: str | Path = _PROJECT_ROOT / _DATA_CFG.raw_dir / "kepler",
 ) -> lk.LightCurve:
     """Return the PDCSAP light curve for a Kepler target, using disk cache.
@@ -35,10 +34,7 @@ def download_kepler_lc(
     target_cache.mkdir(parents=True, exist_ok=True)
 
     search = lk.search_lightcurve(
-        f"KIC {kic_id}",
-        mission="Kepler",
-        cadence="long",
-        quarter=quarter,
+        f"KIC {kic_id}", mission="Kepler", author="Kepler", exptime=1800
     )
     if len(search) == 0:
         raise ValueError(f"No Kepler light curves found for KIC {kic_id}")
