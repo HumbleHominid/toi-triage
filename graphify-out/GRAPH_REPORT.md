@@ -5,12 +5,12 @@
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 641 nodes · 895 edges · 36 communities (33 shown, 3 thin omitted)
+- 641 nodes · 895 edges · 36 communities (34 shown, 2 thin omitted)
 - Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 89 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4ea2d39c`
+- Built from commit: `c38085f2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -70,7 +70,7 @@
 - `top_n_precision` --rationale_for--> `Calibrated probability framing`  [INFERRED]
   src/toi_triage/eval/operational.py → project_description.md
 
-## Communities (36 total, 3 thin omitted)
+## Communities (36 total, 2 thin omitted)
 
 ### Community 0 - "AstroNet-K2 and TESS Adaptation"
 Cohesion: 0.05
@@ -129,8 +129,8 @@ Cohesion: 0.17
 Nodes (17): _assert_disjoint(), Star-disjoint and time-based dataset splits.  IMPORTANT: Never use random row sp, Raise ValueError if any star ID appears in more than one split.      Args:, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, Split a TCE/TOI DataFrame into train/val/test with no shared star IDs.      Assi, # TODO: shuffle unique star IDs with seed, slice into val/test/train, Split a DataFrame chronologically: train < val_cutoff <= val < test_cutoff <= te, # TODO: slice df by time thresholds, then call _assert_disjoint. (+9 more)
 
 ### Community 14 - "Algorithm and Mission References"
-Cohesion: 0.14
-Nodes (11): AstronetBranch, ConvBlock, AstronetBranch, ConvBlock, Single conv1d + batch norm + ReLU + max pool block., One CNN branch (global or local) consuming a single phase-folded view., test_astronet_raises_not_implemented, test_conv_block_raises_not_implemented (+3 more)
+Cohesion: 0.12
+Nodes (8): MultiModalModel, Small MLP that embeds the stellar parameters vector., Late-fusion multi-modal classifier for exoplanet transit signals.      Inputs:, StellarParamsHead, test_multimodal_model_raises_not_implemented, Tests for src/models/multimodal.py., test_multimodal_model_raises_not_implemented(), test_stellar_params_head_raises_not_implemented()
 
 ### Community 15 - "Lightcurves Tests"
 Cohesion: 0.15
@@ -145,24 +145,24 @@ Cohesion: 0.17
 Nodes (15): Armstrong et al. 2021 (GPC), AstroNet-Triage, BLS Algorithm (Box Least Squares), Kepler Mission / DR25, Kovacs et al. 2002 (BLS paper), Odd/Even Transit Depth Diagnostic, Physical Transit Shape Model, Planet Recovery Rate Comparison (+7 more)
 
 ### Community 18 - "Splits Tests"
-Cohesion: 0.2
-Nodes (8): Small MLP that embeds the stellar parameters vector., StellarParamsHead, StellarParamsHead, test_multimodal_model_raises_not_implemented, test_stellar_params_head_raises_not_implemented, Tests for src/models/multimodal.py., test_multimodal_model_raises_not_implemented(), test_stellar_params_head_raises_not_implemented()
+Cohesion: 0.19
+Nodes (8): AstronetBranch, ConvBlock, AstronetBranch, ConvBlock, Single conv1d + batch norm + ReLU + max pool block., One CNN branch (global or local) consuming a single phase-folded view., test_conv_block_raises_not_implemented, test_conv_block_raises_not_implemented()
 
 ### Community 19 - "Operational Eval Tests"
+Cohesion: 0.25
+Nodes (7): Return calibrated probabilities for the given logits., Late fusion multi-modal architecture, Astronet, Dual-branch Astronet classifier.      Inputs: global view (201 bins) and local v, MultiModalModel, StellarParamsHead, test_stellar_params_head_raises_not_implemented
+
+### Community 20 - "Calibration Tests"
 Cohesion: 0.2
 Nodes (4): test_download_kepler_lc_raises_not_implemented, test_download_tess_lc_raises_not_implemented, test_lc_to_arrays_raises_not_implemented, Tests for src/data/lightcurves.py.
 
-### Community 20 - "Calibration Tests"
+### Community 21 - "CLAUDE.md Project Config"
 Cohesion: 0.22
 Nodes (4): test_fetch_koi_table_raises_not_implemented, test_fetch_stellar_parameters_raises_not_implemented, test_fetch_toi_table_raises_not_implemented, Tests for src/data/catalog.py.
 
-### Community 21 - "CLAUDE.md Project Config"
+### Community 22 - "Init Modules"
 Cohesion: 0.22
 Nodes (4): test_load_predictions_raises_not_implemented, test_load_retrospective_raises_not_implemented, test_load_toi_catalog_raises_not_implemented, Tests for src/dashboard/app.py.
-
-### Community 22 - "Init Modules"
-Cohesion: 0.31
-Nodes (5): Return calibrated probabilities for the given logits., Late fusion multi-modal architecture, Astronet, Dual-branch Astronet classifier.      Inputs: global view (201 bins) and local v, MultiModalModel
 
 ### Community 23 - "Init Modules"
 Cohesion: 0.22
@@ -176,23 +176,27 @@ Nodes (4): test_rank_unvetted_tois_raises_not_implemented, test_retrospective_ta
 Cohesion: 0.25
 Nodes (4): test_ece_raises_not_implemented, test_reliability_diagram_raises_not_implemented, test_temperature_scaling_forward_raises_not_implemented, Tests for src/eval/calibration.py.
 
-### Community 27 - "Init Modules"
+### Community 26 - "Init Modules"
 Cohesion: 0.29
 Nodes (6): CLAUDE.md, Commit Authorship, Core Principles, Documentation Style, graphify, Python Environment
+
+### Community 27 - "Init Modules"
+Cohesion: 0.4
+Nodes (3): test_astronet_raises_not_implemented, Tests for src/models/astronet.py., test_astronet_raises_not_implemented()
 
 ## Knowledge Gaps
 - **223 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Build a small synthetic TCE DataFrame with star_id and time columns.` (+218 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `star_disjoint_split` connect `Star-Disjoint Data Splits` to `Light Curve Download and Cache`, `Config and Key Papers`?**
   _High betweenness centrality (0.163) - this node is a cross-community bridge._
-- **Why does `NotImplementedError scaffold pattern` connect `Model Calibration` to `Splits Tests`, `Catalog and Stellar Params Fetch`, `Algorithm and Mission References`, `Init Modules`?**
+- **Why does `NotImplementedError scaffold pattern` connect `Model Calibration` to `Splits Tests`, `Operational Eval Tests`, `Catalog and Stellar Params Fetch`?**
   _High betweenness centrality (0.160) - this node is a cross-community bridge._
-- **Why does `Astronet` connect `Catalog and Stellar Params Fetch` to `AstroNet-K2 and TESS Adaptation`, `Model Calibration`, `Algorithm and Mission References`, `Catalog Tests`, `Init Modules`?**
+- **Why does `Astronet` connect `Catalog and Stellar Params Fetch` to `AstroNet-K2 and TESS Adaptation`, `Model Calibration`, `Catalog Tests`, `Splits Tests`, `Operational Eval Tests`, `Init Modules`?**
   _High betweenness centrality (0.148) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Astronet` (e.g. with `AstronetBranch` and `NotImplementedError scaffold pattern`) actually correct?**
   _`Astronet` has 3 INFERRED edges - model-reasoned connections that need verification._

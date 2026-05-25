@@ -90,7 +90,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L1",
       "id": "tests_test_catalog_py",
-      "community": 20,
+      "community": 21,
       "norm_label": "test_catalog.py"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L10",
       "id": "tests_test_catalog_test_fetch_koi_table_returns_dataframe",
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_koi_table_returns_dataframe()"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L20",
       "id": "tests_test_catalog_test_fetch_toi_table_raises_not_implemented",
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_toi_table_raises_not_implemented()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L25",
       "id": "tests_test_catalog_test_fetch_stellar_parameters_raises_not_implemented",
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_stellar_parameters_raises_not_implemented()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "tests/test_catalog.py",
       "source_location": "L1",
       "id": "tests_test_catalog_rationale_1",
-      "community": 20,
+      "community": 21,
       "norm_label": "tests for src/data/catalog.py."
     },
     {
@@ -477,7 +477,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L1",
       "id": "tests_test_lightcurves_py",
-      "community": 19,
+      "community": 20,
       "norm_label": "test_lightcurves.py"
     },
     {
@@ -486,7 +486,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L13",
       "id": "tests_test_lightcurves_test_download_kepler_lc_raises_not_implemented",
-      "community": 19,
+      "community": 20,
       "norm_label": "test_download_kepler_lc_raises_not_implemented()"
     },
     {
@@ -495,7 +495,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L19",
       "id": "tests_test_lightcurves_test_download_tess_lc_raises_not_implemented",
-      "community": 19,
+      "community": 20,
       "norm_label": "test_download_tess_lc_raises_not_implemented()"
     },
     {
@@ -504,7 +504,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L24",
       "id": "tests_test_lightcurves_test_lc_to_arrays_drops_nans",
-      "community": 19,
+      "community": 20,
       "norm_label": "test_lc_to_arrays_drops_nans()"
     },
     {
@@ -513,7 +513,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L35",
       "id": "tests_test_lightcurves_test_lc_to_arrays_normalises_to_median_one",
-      "community": 19,
+      "community": 20,
       "norm_label": "test_lc_to_arrays_normalises_to_median_one()"
     },
     {
@@ -522,7 +522,7 @@
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L1",
       "id": "tests_test_lightcurves_rationale_1",
-      "community": 19,
+      "community": 20,
       "norm_label": "tests for src/data/lightcurves.py."
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L1",
       "id": "tests_test_app_py",
-      "community": 21,
+      "community": 22,
       "norm_label": "test_app.py"
     },
     {
@@ -540,7 +540,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L8",
       "id": "tests_test_app_test_dashboard_import",
-      "community": 21,
+      "community": 22,
       "norm_label": "test_dashboard_import()"
     },
     {
@@ -549,7 +549,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L12",
       "id": "tests_test_app_test_load_predictions_raises_not_implemented",
-      "community": 21,
+      "community": 22,
       "norm_label": "test_load_predictions_raises_not_implemented()"
     },
     {
@@ -558,7 +558,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L19",
       "id": "tests_test_app_test_load_toi_catalog_raises_not_implemented",
-      "community": 21,
+      "community": 22,
       "norm_label": "test_load_toi_catalog_raises_not_implemented()"
     },
     {
@@ -567,7 +567,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L26",
       "id": "tests_test_app_test_load_retrospective_raises_not_implemented",
-      "community": 21,
+      "community": 22,
       "norm_label": "test_load_retrospective_raises_not_implemented()"
     },
     {
@@ -576,7 +576,7 @@
       "source_file": "tests/test_app.py",
       "source_location": "L1",
       "id": "tests_test_app_rationale_1",
-      "community": 21,
+      "community": 22,
       "norm_label": "tests for src/dashboard/app.py."
     },
     {
@@ -1692,7 +1692,7 @@
       "source_file": "src/toi_triage/eval/calibration.py",
       "source_location": "L80",
       "id": "eval_calibration_rationale_80",
-      "community": 22,
+      "community": 19,
       "norm_label": "return calibrated probabilities for the given logits."
     },
     {
@@ -2358,7 +2358,7 @@
       "source_file": "claude.md",
       "source_location": "L1",
       "id": "claude_md",
-      "community": 27,
+      "community": 26,
       "norm_label": "claude.md"
     },
     {
@@ -2367,7 +2367,7 @@
       "source_file": "claude.md",
       "source_location": "L1",
       "id": "toi_triage_claude_claude_md",
-      "community": 27,
+      "community": 26,
       "norm_label": "claude.md"
     },
     {
@@ -2376,7 +2376,7 @@
       "source_file": "claude.md",
       "source_location": "L5",
       "id": "toi_triage_claude_core_principles",
-      "community": 27,
+      "community": 26,
       "norm_label": "core principles"
     },
     {
@@ -2385,7 +2385,7 @@
       "source_file": "claude.md",
       "source_location": "L9",
       "id": "toi_triage_claude_commit_authorship",
-      "community": 27,
+      "community": 26,
       "norm_label": "commit authorship"
     },
     {
@@ -2394,7 +2394,7 @@
       "source_file": "claude.md",
       "source_location": "L15",
       "id": "toi_triage_claude_documentation_style",
-      "community": 27,
+      "community": 26,
       "norm_label": "documentation style"
     },
     {
@@ -2403,7 +2403,7 @@
       "source_file": "claude.md",
       "source_location": "L28",
       "id": "toi_triage_claude_python_environment",
-      "community": 27,
+      "community": 26,
       "norm_label": "python environment"
     },
     {
@@ -2412,7 +2412,7 @@
       "source_file": "claude.md",
       "source_location": "L32",
       "id": "toi_triage_claude_graphify",
-      "community": 27,
+      "community": 26,
       "norm_label": "graphify"
     },
     {
@@ -2420,7 +2420,7 @@
       "file_type": "code",
       "source_file": "tests/test_catalog.py",
       "source_location": "L10",
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_koi_table_raises_not_implemented()",
       "id": "tests_test_catalog_test_fetch_koi_table_raises_not_implemented"
     },
@@ -2645,7 +2645,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L1",
-      "community": 18,
+      "community": 14,
       "norm_label": "test_multimodal.py",
       "id": "tests_test_multimodal_py"
     },
@@ -2654,7 +2654,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L8",
-      "community": 18,
+      "community": 14,
       "norm_label": "test_multimodal_import()",
       "id": "tests_test_multimodal_test_multimodal_import"
     },
@@ -2663,7 +2663,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L12",
-      "community": 18,
+      "community": 14,
       "norm_label": "test_stellar_params_head_raises_not_implemented()",
       "id": "tests_test_multimodal_test_stellar_params_head_raises_not_implemented"
     },
@@ -2672,7 +2672,7 @@
       "file_type": "code",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L19",
-      "community": 18,
+      "community": 14,
       "norm_label": "test_multimodal_model_raises_not_implemented()",
       "id": "tests_test_multimodal_test_multimodal_model_raises_not_implemented"
     },
@@ -2681,7 +2681,7 @@
       "file_type": "rationale",
       "source_file": "tests/test_multimodal.py",
       "source_location": "L1",
-      "community": 18,
+      "community": 14,
       "norm_label": "tests for src/models/multimodal.py.",
       "id": "tests_test_multimodal_rationale_1"
     },
@@ -2690,7 +2690,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L1",
-      "community": 14,
+      "community": 27,
       "norm_label": "test_astronet.py",
       "id": "tests_test_astronet_py"
     },
@@ -2699,7 +2699,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L8",
-      "community": 14,
+      "community": 27,
       "norm_label": "test_astronet_import()",
       "id": "tests_test_astronet_test_astronet_import"
     },
@@ -2708,7 +2708,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L12",
-      "community": 14,
+      "community": 18,
       "norm_label": "test_conv_block_raises_not_implemented()",
       "id": "tests_test_astronet_test_conv_block_raises_not_implemented"
     },
@@ -2717,7 +2717,7 @@
       "file_type": "code",
       "source_file": "tests/test_astronet.py",
       "source_location": "L19",
-      "community": 14,
+      "community": 27,
       "norm_label": "test_astronet_raises_not_implemented()",
       "id": "tests_test_astronet_test_astronet_raises_not_implemented"
     },
@@ -2726,7 +2726,7 @@
       "file_type": "rationale",
       "source_file": "tests/test_astronet.py",
       "source_location": "L1",
-      "community": 14,
+      "community": 27,
       "norm_label": "tests for src/models/astronet.py.",
       "id": "tests_test_astronet_rationale_1"
     },
@@ -2744,7 +2744,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L21",
-      "community": 18,
+      "community": 14,
       "norm_label": "stellarparamshead",
       "id": "models_multimodal_stellarparamshead"
     },
@@ -2753,7 +2753,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L24",
-      "community": 26,
+      "community": 14,
       "norm_label": ".__init__()",
       "id": "models_multimodal_stellarparamshead_init"
     },
@@ -2762,7 +2762,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L34",
-      "community": 18,
+      "community": 14,
       "norm_label": ".forward()",
       "id": "models_multimodal_stellarparamshead_forward"
     },
@@ -2771,7 +2771,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L39",
-      "community": 26,
+      "community": 14,
       "norm_label": "multimodalmodel",
       "id": "models_multimodal_multimodalmodel"
     },
@@ -2780,7 +2780,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L53",
-      "community": 26,
+      "community": 14,
       "norm_label": ".__init__()",
       "id": "models_multimodal_multimodalmodel_init"
     },
@@ -2789,7 +2789,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L68",
-      "community": 26,
+      "community": 14,
       "norm_label": ".forward()",
       "id": "models_multimodal_multimodalmodel_forward"
     },
@@ -2798,7 +2798,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L78",
-      "community": 26,
+      "community": 14,
       "norm_label": ".training_step()",
       "id": "models_multimodal_multimodalmodel_training_step"
     },
@@ -2807,7 +2807,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L86",
-      "community": 26,
+      "community": 14,
       "norm_label": ".validation_step()",
       "id": "models_multimodal_multimodalmodel_validation_step"
     },
@@ -2816,7 +2816,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L94",
-      "community": 26,
+      "community": 14,
       "norm_label": ".configure_optimizers()",
       "id": "models_multimodal_multimodalmodel_configure_optimizers"
     },
@@ -2834,7 +2834,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L22",
-      "community": 18,
+      "community": 14,
       "norm_label": "small mlp that embeds the stellar parameters vector.",
       "id": "models_multimodal_rationale_22"
     },
@@ -2843,7 +2843,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/multimodal.py",
       "source_location": "L40",
-      "community": 26,
+      "community": 14,
       "norm_label": "late-fusion multi-modal classifier for exoplanet transit signals.      inputs:",
       "id": "models_multimodal_rationale_40"
     },
@@ -2924,7 +2924,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L16",
-      "community": 14,
+      "community": 18,
       "norm_label": "convblock",
       "id": "models_astronet_convblock"
     },
@@ -2933,7 +2933,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L19",
-      "community": 14,
+      "community": 18,
       "norm_label": ".__init__()",
       "id": "models_astronet_convblock_init"
     },
@@ -2942,7 +2942,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L30",
-      "community": 14,
+      "community": 18,
       "norm_label": ".forward()",
       "id": "models_astronet_convblock_forward"
     },
@@ -2951,7 +2951,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L35",
-      "community": 14,
+      "community": 18,
       "norm_label": "astronetbranch",
       "id": "models_astronet_astronetbranch"
     },
@@ -2960,7 +2960,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L38",
-      "community": 14,
+      "community": 18,
       "norm_label": ".__init__()",
       "id": "models_astronet_astronetbranch_init"
     },
@@ -2969,7 +2969,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L49",
-      "community": 14,
+      "community": 18,
       "norm_label": ".forward()",
       "id": "models_astronet_astronetbranch_forward"
     },
@@ -2978,7 +2978,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L54",
-      "community": 22,
+      "community": 19,
       "norm_label": "astronet",
       "id": "models_astronet_astronet"
     },
@@ -2987,7 +2987,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L63",
-      "community": 14,
+      "community": 18,
       "norm_label": ".__init__()",
       "id": "models_astronet_astronet_init"
     },
@@ -2996,7 +2996,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L76",
-      "community": 22,
+      "community": 19,
       "norm_label": ".forward()",
       "id": "models_astronet_astronet_forward"
     },
@@ -3005,7 +3005,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L84",
-      "community": 22,
+      "community": 19,
       "norm_label": ".training_step()",
       "id": "models_astronet_astronet_training_step"
     },
@@ -3014,7 +3014,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L92",
-      "community": 22,
+      "community": 19,
       "norm_label": ".validation_step()",
       "id": "models_astronet_astronet_validation_step"
     },
@@ -3023,7 +3023,7 @@
       "file_type": "code",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L100",
-      "community": 22,
+      "community": 19,
       "norm_label": ".configure_optimizers()",
       "id": "models_astronet_astronet_configure_optimizers"
     },
@@ -3041,7 +3041,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L17",
-      "community": 14,
+      "community": 18,
       "norm_label": "single conv1d + batch norm + relu + max pool block.",
       "id": "models_astronet_rationale_17"
     },
@@ -3050,7 +3050,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L36",
-      "community": 14,
+      "community": 18,
       "norm_label": "one cnn branch (global or local) consuming a single phase-folded view.",
       "id": "models_astronet_rationale_36"
     },
@@ -3059,7 +3059,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/models/astronet.py",
       "source_location": "L55",
-      "community": 22,
+      "community": 19,
       "norm_label": "dual-branch astronet classifier.      inputs: global view (201 bins) and local v",
       "id": "models_astronet_rationale_55"
     },
@@ -3347,7 +3347,7 @@
       "file_type": "code",
       "source_file": "tests/test_lightcurves.py",
       "source_location": "L20",
-      "community": 19,
+      "community": 20,
       "norm_label": "test_lc_to_arrays_raises_not_implemented()",
       "id": "tests_test_lightcurves_test_lc_to_arrays_raises_not_implemented"
     },
@@ -3777,7 +3777,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 18,
       "norm_label": "convblock",
       "id": "astronet_convblock"
     },
@@ -3790,7 +3790,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 18,
       "norm_label": "astronetbranch",
       "id": "astronet_astronetbranch"
     },
@@ -3816,7 +3816,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 18,
+      "community": 19,
       "norm_label": "stellarparamshead",
       "id": "multimodal_stellarparamshead"
     },
@@ -3829,7 +3829,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 22,
+      "community": 19,
       "norm_label": "multimodalmodel",
       "id": "multimodal_multimodalmodel"
     },
@@ -3881,7 +3881,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_koi_table_raises_not_implemented",
       "id": "test_catalog_test_fetch_koi_table"
     },
@@ -3894,7 +3894,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_toi_table_raises_not_implemented",
       "id": "test_catalog_test_fetch_toi_table"
     },
@@ -3907,7 +3907,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 20,
+      "community": 21,
       "norm_label": "test_fetch_stellar_parameters_raises_not_implemented",
       "id": "test_catalog_test_fetch_stellar_parameters"
     },
@@ -4037,7 +4037,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 18,
+      "community": 19,
       "norm_label": "test_stellar_params_head_raises_not_implemented",
       "id": "test_multimodal_test_stellar_params_head"
     },
@@ -4050,7 +4050,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 18,
+      "community": 14,
       "norm_label": "test_multimodal_model_raises_not_implemented",
       "id": "test_multimodal_test_multimodal_model"
     },
@@ -4063,7 +4063,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 18,
       "norm_label": "test_conv_block_raises_not_implemented",
       "id": "test_astronet_test_conv_block"
     },
@@ -4076,7 +4076,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 27,
       "norm_label": "test_astronet_raises_not_implemented",
       "id": "test_astronet_test_astronet"
     },
@@ -4128,7 +4128,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 19,
+      "community": 20,
       "norm_label": "test_download_kepler_lc_raises_not_implemented",
       "id": "test_lightcurves_test_download_kepler"
     },
@@ -4141,7 +4141,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 19,
+      "community": 20,
       "norm_label": "test_download_tess_lc_raises_not_implemented",
       "id": "test_lightcurves_test_download_tess"
     },
@@ -4154,7 +4154,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 19,
+      "community": 20,
       "norm_label": "test_lc_to_arrays_raises_not_implemented",
       "id": "test_lightcurves_test_lc_to_arrays"
     },
@@ -4167,7 +4167,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 21,
+      "community": 22,
       "norm_label": "test_load_predictions_raises_not_implemented",
       "id": "test_app_test_load_predictions"
     },
@@ -4180,7 +4180,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 21,
+      "community": 22,
       "norm_label": "test_load_toi_catalog_raises_not_implemented",
       "id": "test_app_test_load_toi_catalog"
     },
@@ -4193,7 +4193,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 21,
+      "community": 22,
       "norm_label": "test_load_retrospective_raises_not_implemented",
       "id": "test_app_test_load_retrospective"
     },
@@ -4247,7 +4247,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Global view, local view, centroid offsets, and stellar parameters are each encoded by separate branches and concatenated before a shared FC classification head (late fusion). This allows each modality to be independently trained/replaced.",
-      "community": 22,
+      "community": 19,
       "norm_label": "late fusion multi-modal architecture",
       "id": "late_fusion_architecture"
     },
@@ -15798,5 +15798,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "4ea2d39c7b08aececed1411c599c91862a5ca17c"
+  "built_at_commit": "c38085f259df5f04b9733681931f347777ab5aa2"
 }
