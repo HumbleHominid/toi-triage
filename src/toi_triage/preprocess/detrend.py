@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import numpy as np
+from scipy.interpolate import LSQUnivariateSpline
 
 
 def sigma_clip(
@@ -10,7 +11,9 @@ def sigma_clip(
     flux: np.ndarray,
     sigma: float = 3.0,
 ) -> tuple[np.ndarray, np.ndarray]:
-    """Remove outlier cadences beyond sigma standard deviations from the median.
+    """Remove upward outlier cadences beyond sigma standard deviations from the median.
+
+    Only clips positive outliers so transit dips are preserved.
 
     Args:
         time: 1-D array of BJD timestamps.
@@ -18,11 +21,17 @@ def sigma_clip(
         sigma: Clipping threshold in units of standard deviation.
 
     Returns:
-        Tuple of (time, flux) with outliers removed.
+        Tuple of (time, flux) with upward outliers removed.
     """
-    # TODO: iteratively mask cadences where |flux - median| > sigma * std
-    # until convergence.
-    raise NotImplementedError
+    mask = np.ones(len(flux), dtype=bool)
+    while True:
+        med = np.median(flux[mask])
+        std = np.std(flux[mask])
+        new_mask = mask & (flux <= med + sigma * std)
+        if np.array_equal(new_mask, mask):
+            break
+        mask = new_mask
+    return time[mask], flux[mask]
 
 
 def spline_detrend(
@@ -36,6 +45,9 @@ def spline_detrend(
     placement follows the approach in Shallue & Vanderburg 2018,
     arXiv:1712.05044, Section 2.1.
 
+    Knots in time gaps (e.g. Kepler quarterly gaps) are dropped to prevent
+    LSQUnivariateSpline from misbehaving where no data exists.
+
     Args:
         time: 1-D array of BJD timestamps (outliers already removed).
         flux: 1-D normalised flux.
@@ -44,9 +56,11 @@ def spline_detrend(
     Returns:
         Detrended flux array (flux / spline_fit).
     """
-    # TODO: place knots at regular intervals via scipy.interpolate.LSQUnivariateSpline,
-    # divide raw flux by the fit.
-    raise NotImplementedError
+    spacing = breakpoint_spacing_days
+    candidates = np.arange(time[0] + spacing, time[-1], spacing)
+    knots = [k for k in candidates if np.min(np.abs(time - k)) < 0.5 * spacing]
+    spline = LSQUnivariateSpline(time, flux, t=knots, k=3)
+    return flux / spline(time)
 
 
 def preprocess_lc(
@@ -66,5 +80,5 @@ def preprocess_lc(
     Returns:
         Tuple of (time, detrended_flux) ready for phase folding.
     """
-    # TODO: call sigma_clip then spline_detrend.
-    raise NotImplementedError
+    t, f = sigma_clip(time, flux, sigma=sigma)
+    return t, spline_detrend(t, f, breakpoint_spacing_days=breakpoint_spacing_days)
