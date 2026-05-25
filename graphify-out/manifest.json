@@ -8,8 +8,8 @@
     "hash": "350249ca60586fc4fd0dad4f6181a9fe"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_catalog.py": {
-    "mtime": 1779607195.0901053,
-    "hash": "95b048d3a21e987708ed6ea4d08c78c0"
+    "mtime": 1779707520.3949168,
+    "hash": "f1ff352a1bf87cddc13d75c38ee6dff9"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_splits.py": {
     "mtime": 1779700073.7945495,
@@ -22,6 +22,10 @@
   "/Users/mfryer/Code/toi-triage/tests/test_views.py": {
     "mtime": 1779700104.6135879,
     "hash": "596af8aa4a29b36fbf101b999990c649"
+  },
+  "/Users/mfryer/Code/toi-triage/tests/test_dataset.py": {
+    "mtime": 1779707425.3210318,
+    "hash": "d97349c1919f05cff3be79b38e7fed05"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_calibration.py": {
     "mtime": 1779607233.1063862,
@@ -40,12 +44,16 @@
     "hash": "7bcafe389da748ad6fc158378099af8a"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_exonet.py": {
-    "mtime": 1779703699.482707,
-    "hash": "0c08ce98413d5fa7f2cc21dda1670b7f"
+    "mtime": 1779707418.9892933,
+    "hash": "dd222efe0d5c4bf4d4aaa700fd33eeb1"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/__init__.py": {
     "mtime": 1779607022.5042567,
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/train.py": {
+    "mtime": 1779709153.8681374,
+    "hash": "abaaa4ddc80744632abf9d41c26fabc6"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/detrend.py": {
     "mtime": 1779701220.02732,
@@ -59,6 +67,10 @@
     "mtime": 1779607022.5045643,
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/pipeline.py": {
+    "mtime": 1779711884.3870974,
+    "hash": "6e9eceb47b3c2666621b4312cc3c4516"
+  },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/views.py": {
     "mtime": 1779700011.6929688,
     "hash": "b54ba2a584ce0c6d41b4e83e33029516"
@@ -68,16 +80,16 @@
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/models/exonet.py": {
-    "mtime": 1779703692.0278606,
-    "hash": "217b43f2d61d3d12018cd6ae0a294a72"
+    "mtime": 1779707190.5936248,
+    "hash": "5da301ea8cca0df719d4ae52d11bad3d"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/dashboard/__init__.py": {
     "mtime": 1779607022.504836,
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/dashboard/app.py": {
-    "mtime": 1779608221.7651026,
-    "hash": "5ef7e2304d3533f5b5ac683b1b43b4d7"
+    "mtime": 1779709267.0166657,
+    "hash": "1e17c7ea816ebcd016c028eace43f3ec"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/eval/operational.py": {
     "mtime": 1779608206.412468,
@@ -92,28 +104,32 @@
     "hash": "f7a448d300990d0ec598d90188e819ea"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/catalog.py": {
-    "mtime": 1779608202.7660487,
-    "hash": "18990d780b80713b06b24716644d168d"
+    "mtime": 1779709126.2025247,
+    "hash": "1d245204b4bd8cdac3d4d59fd1e1de05"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/__init__.py": {
     "mtime": 1779607022.5044425,
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/lightcurves.py": {
-    "mtime": 1779690939.664603,
-    "hash": "31c9845ceb490ae4beadf598870f5cac"
+    "mtime": 1779709137.150187,
+    "hash": "9bc5a1a816ee859bed6d0b8cbaeb40a0"
+  },
+  "/Users/mfryer/Code/toi-triage/src/toi_triage/data/dataset.py": {
+    "mtime": 1779707347.7603877,
+    "hash": "5f0f779a47877a38cb6c6d55a3e861ac"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/splits.py": {
     "mtime": 1779700040.02091,
     "hash": "808032e955d876a7cc8b364a694e55a6"
   },
   "/Users/mfryer/Code/toi-triage/environment.yml": {
-    "mtime": 1779691922.2288756,
-    "hash": "2dceb32b9f6501085314deefbc1e8e2b"
+    "mtime": 1779707822.113858,
+    "hash": "1d765ffc384808386d12f24d3eef4a4c"
   },
   "/Users/mfryer/Code/toi-triage/timeline.md": {
-    "mtime": 1779703727.8968563,
-    "hash": "625db6bc83d80388e4bc9b92ee3de879"
+    "mtime": 1779705113.6157482,
+    "hash": "436eb02b676b51e02d34f40c98281c4a"
   },
   "/Users/mfryer/Code/toi-triage/project_description.md": {
     "mtime": 1779627011.0474813,
@@ -124,16 +140,16 @@
     "hash": "96d38715f66de8b91ecdb17d46f92bd4"
   },
   "/Users/mfryer/Code/toi-triage/configs/model.yaml": {
-    "mtime": 1779607257.6728373,
-    "hash": "4d7e7d87bdc2cdb9b0e7694001eb92eb"
+    "mtime": 1779707216.7235649,
+    "hash": "5a89b9a3b9c3e838c5601d9c7108b852"
   },
   "/Users/mfryer/Code/toi-triage/configs/train.yaml": {
     "mtime": 1779607262.132627,
     "hash": "c6ef1c3c78661a802a5443a93e790f51"
   },
   "/Users/mfryer/Code/toi-triage/configs/data.yaml": {
-    "mtime": 1779607246.9649565,
-    "hash": "6246a46eeee1aca89acede923b8da647"
+    "mtime": 1779709101.565856,
+    "hash": "8132f1c45e49e3e1940c63a8086d49f6"
   },
   "/Users/mfryer/Code/toi-triage/configs/preprocess.yaml": {
     "mtime": 1779607252.4362366,
