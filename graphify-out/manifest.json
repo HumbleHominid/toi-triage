@@ -1,7 +1,7 @@
 {
   "/Users/mfryer/Code/toi-triage/tests/test_detrend.py": {
-    "mtime": 1779607210.9640915,
-    "hash": "5fc6f3e817092d6150a895105af28dd7"
+    "mtime": 1779695695.8599021,
+    "hash": "63b296e5bcc5187554d09aca95d4075a"
   },
   "/Users/mfryer/Code/toi-triage/tests/conftest.py": {
     "mtime": 1779607190.8930912,
@@ -20,8 +20,8 @@
     "hash": "0886a843e119a1e06d10f86f83018a15"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_views.py": {
-    "mtime": 1779607215.3526704,
-    "hash": "fc112a8e0d4f3f2ab7602552e404c634"
+    "mtime": 1779688813.8970478,
+    "hash": "79313cca00d52d202a822c93c2c3aa86"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_multimodal.py": {
     "mtime": 1779607227.6764865,
@@ -36,8 +36,8 @@
     "hash": "7658e4cfc8bc4a8c36833c105dab6278"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_lightcurves.py": {
-    "mtime": 1779607199.472432,
-    "hash": "155dd5902cde3c5a3029e6a375e8d15b"
+    "mtime": 1779688828.3727334,
+    "hash": "0a913a40238456c716248cb769319da3"
   },
   "/Users/mfryer/Code/toi-triage/tests/test_app.py": {
     "mtime": 1779607241.609085,
@@ -52,8 +52,8 @@
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/detrend.py": {
-    "mtime": 1779607075.0542114,
-    "hash": "725f7fc460aa853ae9a94c45950e9d8f"
+    "mtime": 1779695686.8544207,
+    "hash": "f7a12897f07765d940c1301df68c3c8a"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/centroids.py": {
     "mtime": 1779607103.6860085,
@@ -64,8 +64,8 @@
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/preprocess/views.py": {
-    "mtime": 1779607091.7035341,
-    "hash": "c6db5cd917fda9a95affed44edf17f77"
+    "mtime": 1779688711.9657264,
+    "hash": "7a4a3ac1e6f560e1bbc89d3ffd89578c"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/models/multimodal.py": {
     "mtime": 1779607130.4021604,
@@ -108,20 +108,20 @@
     "hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/lightcurves.py": {
-    "mtime": 1779607046.155427,
-    "hash": "8190c7c66dd3fa48d0145e4d2bf133c2"
+    "mtime": 1779690939.664603,
+    "hash": "31c9845ceb490ae4beadf598870f5cac"
   },
   "/Users/mfryer/Code/toi-triage/src/toi_triage/data/splits.py": {
     "mtime": 1779608204.7063491,
     "hash": "5b677d5d4c789788fe9b80ad298c1a20"
   },
   "/Users/mfryer/Code/toi-triage/environment.yml": {
-    "mtime": 1779652052.4492834,
-    "hash": "d7d90c8588333a1e3cba9f8f8f768f90"
+    "mtime": 1779691922.2288756,
+    "hash": "2dceb32b9f6501085314deefbc1e8e2b"
   },
   "/Users/mfryer/Code/toi-triage/timeline.md": {
-    "mtime": 1779652142.456396,
-    "hash": "860418d07ce7b17b07761f4eb62d28ba"
+    "mtime": 1779697542.430459,
+    "hash": "b3721f132fea4d33feb50bdd89715f37"
   },
   "/Users/mfryer/Code/toi-triage/project_description.md": {
     "mtime": 1779627011.0474813,
