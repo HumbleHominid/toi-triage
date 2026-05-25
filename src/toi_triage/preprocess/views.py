@@ -32,9 +32,10 @@ def phase_fold(
     Returns:
         Tuple of (phase, flux) sorted by phase.
     """
-    # TODO: compute phase = ((time - t0) / period) mod 1, shift to [-0.5, 0.5],
-    # sort by phase.
-    raise NotImplementedError
+    phase = ((time - t0) / period) % 1.0
+    phase[phase > 0.5] -= 1.0
+    sort_idx = np.argsort(phase)
+    return phase[sort_idx], flux[sort_idx]
 
 
 def bin_phase_curve(

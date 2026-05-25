@@ -24,6 +24,8 @@ dependencies:
   # Dashboard and plotting
   - conda-forge::streamlit=1.57.0
   - conda-forge::altair=6.1.0
+  - conda-forge::vegafusion=2.0.3
+  - conda-forge::vl-convert-python>=1.9.0
   # Notebooks
   - conda-forge::jupyter=1.1.1
   # Dev tools

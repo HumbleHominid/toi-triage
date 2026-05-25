@@ -7,11 +7,14 @@ from pathlib import Path
 import lightkurve as lk
 import numpy as np
 
+# Repo root: src/toi_triage/data/ → up three levels
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
+
 
 def download_kepler_lc(
     kic_id: int,
     quarter: int | None = None,
-    cache_dir: str | Path = "data/raw/kepler",
+    cache_dir: str | Path = _PROJECT_ROOT / "data/raw/kepler",
 ) -> lk.LightCurve:
     """Return the PDCSAP light curve for a Kepler target, using disk cache.
 
@@ -26,15 +29,30 @@ def download_kepler_lc(
     Returns:
         Stitched PDCSAP LightCurve for the target.
     """
-    # TODO: use lk.search_lightcurve + .download_all(), stitch quarters,
-    # return PDCSAP flux. Cache at cache_dir/{kic_id}/.
-    raise NotImplementedError
+    cache_dir = Path(cache_dir)
+    target_cache = cache_dir / str(kic_id)
+    target_cache.mkdir(parents=True, exist_ok=True)
+
+    search = lk.search_lightcurve(
+        f"KIC {kic_id}",
+        mission="Kepler",
+        cadence="long",
+        quarter=quarter,
+    )
+    if len(search) == 0:
+        raise ValueError(f"No Kepler light curves found for KIC {kic_id}")
+
+    collection = search.download_all(
+        flux_column="pdcsap_flux",
+        download_dir=str(target_cache),
+    )
+    return collection.stitch()
 
 
 def download_tess_lc(
     tic_id: int,
     sector: int | None = None,
-    cache_dir: str | Path = "data/raw/tess",
+    cache_dir: str | Path = _PROJECT_ROOT / "data/raw/tess",
 ) -> lk.LightCurve:
     """Return the PDCSAP light curve for a TESS target, using disk cache.
 
@@ -77,5 +95,7 @@ def lc_to_arrays(
     Returns:
         Tuple of (time_bjd, flux_normalized), both 1-D float arrays.
     """
-    # TODO: remove NaN rows, normalise flux to median=1.
-    raise NotImplementedError
+    mask = np.isfinite(lc.flux.value) & np.isfinite(lc.time.value)
+    time = lc.time.value[mask]
+    flux = lc.flux.value[mask]
+    return time, flux / np.median(flux)
