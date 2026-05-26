@@ -12,5 +12,5 @@ top_n_values: [10, 25, 50, 100]
 # Retrospective: how many months back to include in the table
 retrospective_lookback_months: 12
 
-predictions_output: data/processed/predictions.csv
-retrospective_output: data/processed/retrospective.csv
+predictions_output: data/processed/predictions.parquet
+retrospective_output: data/processed/retrospective.parquet
