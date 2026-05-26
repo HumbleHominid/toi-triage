@@ -25,9 +25,10 @@ When creating or updating markdown documentation files:
 
 Default to 1-2 sentence explanations. Only expand when complexity absolutely requires it.
 
-## Python Environment
+## Environments
 
-Use the conda environment `toi-triage` when running all python code.
+- Use the conda environment `toi-triage` when running all python code.
+- Use yaml config files in configs/ for hard-coded settings. This ensures they are visible and version-controlled, rather than buried in code.
 
 ## graphify
 
