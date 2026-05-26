@@ -54,7 +54,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L1",
       "id": "tests_conftest_py",
-      "community": 25,
+      "community": 17,
       "norm_label": "conftest.py"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L10",
       "id": "tests_conftest_synthetic_light_curve",
-      "community": 25,
+      "community": 17,
       "norm_label": "synthetic_light_curve()"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L1",
       "id": "tests_conftest_rationale_1",
-      "community": 25,
+      "community": 17,
       "norm_label": "shared pytest fixtures. all fixtures are network-free."
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "tests/conftest.py",
       "source_location": "L11",
       "id": "tests_conftest_rationale_11",
-      "community": 25,
+      "community": 17,
       "norm_label": "return a tiny synthetic pdcsap light curve suitable for unit tests.      generat"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L1",
       "id": "tests_test_splits_py",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_splits.py"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L11",
       "id": "tests_test_splits_make_df",
-      "community": 14,
+      "community": 15,
       "norm_label": "_make_df()"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L24",
       "id": "tests_test_splits_test_star_disjoint_split_partitions",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_star_disjoint_split_partitions()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L30",
       "id": "tests_test_splits_test_star_disjoint_split_no_leakage",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_star_disjoint_split_no_leakage()"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L41",
       "id": "tests_test_splits_test_star_disjoint_split_stratified_label_balance",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_star_disjoint_split_stratified_label_balance()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L51",
       "id": "tests_test_splits_test_assert_disjoint_raises_on_leakage",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_assert_disjoint_raises_on_leakage()"
     },
     {
@@ -189,7 +189,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L60",
       "id": "tests_test_splits_test_time_based_split_slices",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_time_based_split_slices()"
     },
     {
@@ -198,7 +198,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L1",
       "id": "tests_test_splits_rationale_1",
-      "community": 14,
+      "community": 15,
       "norm_label": "tests for src/data/splits.py."
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "tests/test_splits.py",
       "source_location": "L12",
       "id": "tests_test_splits_rationale_12",
-      "community": 14,
+      "community": 15,
       "norm_label": "build a small synthetic tce dataframe with star_id and time columns."
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L1",
       "id": "tests_test_views_py",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_views.py"
     },
     {
@@ -270,7 +270,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L11",
       "id": "tests_test_views_test_phase_fold_output_range",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_phase_fold_output_range()"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L18",
       "id": "tests_test_views_test_phase_fold_sorted",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_phase_fold_sorted()"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L24",
       "id": "tests_test_views_test_phase_fold_transit_at_zero",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_phase_fold_transit_at_zero()"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L32",
       "id": "tests_test_views_test_bin_phase_curve_length",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_bin_phase_curve_length()"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L40",
       "id": "tests_test_views_test_bin_phase_curve_empty_bins_zero",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_bin_phase_curve_empty_bins_zero()"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L53",
       "id": "tests_test_views_test_global_view_shape",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_global_view_shape()"
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L59",
       "id": "tests_test_views_test_global_view_transit_dip",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_global_view_transit_dip()"
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L68",
       "id": "tests_test_views_test_local_view_shape",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_local_view_shape()"
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "tests/test_views.py",
       "source_location": "L76",
       "id": "tests_test_views_test_local_view_transit_depth",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_local_view_transit_depth()"
     },
     {
@@ -585,7 +585,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L1",
       "id": "tests_test_centroids_py",
-      "community": 28,
+      "community": 14,
       "norm_label": "test_centroids.py"
     },
     {
@@ -594,7 +594,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L10",
       "id": "tests_test_centroids_test_compute_centroid_offsets_raises_not_implemented",
-      "community": 28,
+      "community": 14,
       "norm_label": "test_compute_centroid_offsets_raises_not_implemented()"
     },
     {
@@ -603,7 +603,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L20",
       "id": "tests_test_centroids_test_centroid_view_raises_not_implemented",
-      "community": 28,
+      "community": 14,
       "norm_label": "test_centroid_view_raises_not_implemented()"
     },
     {
@@ -612,7 +612,7 @@
       "source_file": "tests/test_centroids.py",
       "source_location": "L1",
       "id": "tests_test_centroids_rationale_1",
-      "community": 28,
+      "community": 14,
       "norm_label": "tests for src/preprocess/centroids.py."
     },
     {
@@ -756,7 +756,7 @@
       "source_file": "src/toi_triage/__init__.py",
       "source_location": "L1",
       "id": "src_toi_triage_init_py",
-      "community": 29,
+      "community": 28,
       "norm_label": "__init__.py"
     },
     {
@@ -873,7 +873,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L1",
       "id": "src_toi_triage_preprocess_centroids_py",
-      "community": 17,
+      "community": 14,
       "norm_label": "centroids.py"
     },
     {
@@ -882,7 +882,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L15",
       "id": "preprocess_centroids_compute_centroid_offsets",
-      "community": 17,
+      "community": 14,
       "norm_label": "compute_centroid_offsets()"
     },
     {
@@ -891,7 +891,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L40",
       "id": "preprocess_centroids_centroid_view",
-      "community": 17,
+      "community": 14,
       "norm_label": "centroid_view()"
     },
     {
@@ -900,7 +900,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L1",
       "id": "preprocess_centroids_rationale_1",
-      "community": 17,
+      "community": 14,
       "norm_label": "centroid offset time series preprocessing.  centroid motion during transit indic"
     },
     {
@@ -909,7 +909,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L20",
       "id": "preprocess_centroids_rationale_20",
-      "community": 17,
+      "community": 14,
       "norm_label": "return the time series of centroid displacement from its out-of-transit mean."
     },
     {
@@ -918,7 +918,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L48",
       "id": "preprocess_centroids_rationale_48",
-      "community": 17,
+      "community": 14,
       "norm_label": "return a phase-folded, binned centroid offset time series.      follows the same"
     },
     {
@@ -927,7 +927,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L35",
       "id": "preprocess_centroids_rationale_35",
-      "community": 17,
+      "community": 14,
       "norm_label": "# todo: compute mean centroid position using out-of-transit cadences,"
     },
     {
@@ -936,7 +936,7 @@
       "source_file": "src/toi_triage/preprocess/centroids.py",
       "source_location": "L66",
       "id": "preprocess_centroids_rationale_66",
-      "community": 17,
+      "community": 14,
       "norm_label": "# todo: call preprocess.views.phase_fold and bin_phase_curve on"
     },
     {
@@ -945,7 +945,7 @@
       "source_file": "src/toi_triage/preprocess/__init__.py",
       "source_location": "L1",
       "id": "src_toi_triage_preprocess_init_py",
-      "community": 30,
+      "community": 29,
       "norm_label": "__init__.py"
     },
     {
@@ -1035,7 +1035,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L18",
       "id": "preprocess_views_phase_fold",
-      "community": 16,
+      "community": 27,
       "norm_label": "phase_fold()"
     },
     {
@@ -1044,7 +1044,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L41",
       "id": "preprocess_views_bin_phase_curve",
-      "community": 16,
+      "community": 25,
       "norm_label": "bin_phase_curve()"
     },
     {
@@ -1053,7 +1053,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L75",
       "id": "preprocess_views_global_view",
-      "community": 16,
+      "community": 25,
       "norm_label": "global_view()"
     },
     {
@@ -1062,7 +1062,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L98",
       "id": "preprocess_views_local_view",
-      "community": 16,
+      "community": 27,
       "norm_label": "local_view()"
     },
     {
@@ -1080,7 +1080,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L24",
       "id": "preprocess_views_rationale_24",
-      "community": 16,
+      "community": 27,
       "norm_label": "fold a light curve to phase coordinates in [-0.5, 0.5].      args:         time:"
     },
     {
@@ -1089,7 +1089,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L48",
       "id": "preprocess_views_rationale_48",
-      "community": 16,
+      "community": 25,
       "norm_label": "median-bin a phase-sorted light curve into n_bins equal-width bins.      empty b"
     },
     {
@@ -1098,7 +1098,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L81",
       "id": "preprocess_views_rationale_81",
-      "community": 16,
+      "community": 25,
       "norm_label": "return the 201-bin global phase-folded view.      reference: shallue & vanderbur"
     },
     {
@@ -1107,7 +1107,7 @@
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L106",
       "id": "preprocess_views_rationale_106",
-      "community": 16,
+      "community": 27,
       "norm_label": "return the 61-bin local phase-folded view centred on the transit.      the local"
     },
     {
@@ -1116,7 +1116,7 @@
       "source_file": "src/toi_triage/models/__init__.py",
       "source_location": "L1",
       "id": "src_toi_triage_models_init_py",
-      "community": 31,
+      "community": 30,
       "norm_label": "__init__.py"
     },
     {
@@ -1278,7 +1278,7 @@
       "source_file": "src/toi_triage/dashboard/__init__.py",
       "source_location": "L1",
       "id": "src_toi_triage_dashboard_init_py",
-      "community": 32,
+      "community": 31,
       "norm_label": "__init__.py"
     },
     {
@@ -1584,7 +1584,7 @@
       "source_file": "src/toi_triage/eval/__init__.py",
       "source_location": "L1",
       "id": "src_toi_triage_eval_init_py",
-      "community": 33,
+      "community": 32,
       "norm_label": "__init__.py"
     },
     {
@@ -1836,7 +1836,7 @@
       "source_file": "src/toi_triage/data/__init__.py",
       "source_location": "L1",
       "id": "src_toi_triage_data_init_py",
-      "community": 34,
+      "community": 33,
       "norm_label": "__init__.py"
     },
     {
@@ -2090,105 +2090,6 @@
       "id": "data_splits_rationale_129",
       "community": 12,
       "norm_label": "raise valueerror if any star id appears in more than one split.      args:"
-    },
-    {
-      "label": "mast_manifest.py",
-      "file_type": "code",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L1",
-      "id": "src_toi_triage_data_mast_manifest_py",
-      "community": 18,
-      "norm_label": "mast_manifest.py"
-    },
-    {
-      "label": "fetch_kic_observations()",
-      "file_type": "code",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L23",
-      "id": "data_mast_manifest_fetch_kic_observations",
-      "community": 18,
-      "norm_label": "fetch_kic_observations()"
-    },
-    {
-      "label": "fetch_llc_products()",
-      "file_type": "code",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L44",
-      "id": "data_mast_manifest_fetch_llc_products",
-      "community": 18,
-      "norm_label": "fetch_llc_products()"
-    },
-    {
-      "label": "generate_curl_scripts()",
-      "file_type": "code",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L76",
-      "id": "data_mast_manifest_generate_curl_scripts",
-      "community": 18,
-      "norm_label": "generate_curl_scripts()"
-    },
-    {
-      "label": "reorganize_downloads()",
-      "file_type": "code",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L117",
-      "id": "data_mast_manifest_reorganize_downloads",
-      "community": 18,
-      "norm_label": "reorganize_downloads()"
-    },
-    {
-      "label": "main()",
-      "file_type": "code",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L141",
-      "id": "data_mast_manifest_main",
-      "community": 18,
-      "norm_label": "main()"
-    },
-    {
-      "label": "Build a MAST product manifest and generate restartable curl scripts for 17k Kepl",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L1",
-      "id": "data_mast_manifest_rationale_1",
-      "community": 18,
-      "norm_label": "build a mast product manifest and generate restartable curl scripts for 17k kepl"
-    },
-    {
-      "label": "Query MAST for Kepler timeseries observations in chunks of KIC IDs.",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L24",
-      "id": "data_mast_manifest_rationale_24",
-      "community": 18,
-      "norm_label": "query mast for kepler timeseries observations in chunks of kic ids."
-    },
-    {
-      "label": "Retrieve product lists in small chunks, filter to _llc.fits, deduplicate.",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L45",
-      "id": "data_mast_manifest_rationale_45",
-      "community": 18,
-      "norm_label": "retrieve product lists in small chunks, filter to _llc.fits, deduplicate."
-    },
-    {
-      "label": "Split products into batches and generate a curl script per batch.",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L81",
-      "id": "data_mast_manifest_rationale_81",
-      "community": 18,
-      "norm_label": "split products into batches and generate a curl script per batch."
-    },
-    {
-      "label": "Move downloaded _llc.fits files from staging into per-KIC lightkurve cache dirs.",
-      "file_type": "rationale",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L121",
-      "id": "data_mast_manifest_rationale_121",
-      "community": 18,
-      "norm_label": "move downloaded _llc.fits files from staging into per-kic lightkurve cache dirs."
     },
     {
       "label": "timeline.md",
@@ -2513,6 +2414,105 @@
       "id": "toi_triage_claude_graphify",
       "community": 26,
       "norm_label": "graphify"
+    },
+    {
+      "label": "mast_manifest.py",
+      "file_type": "code",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L1",
+      "community": 18,
+      "norm_label": "mast_manifest.py",
+      "id": "src_toi_triage_data_mast_manifest_py"
+    },
+    {
+      "label": "fetch_kic_observations()",
+      "file_type": "code",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L23",
+      "community": 18,
+      "norm_label": "fetch_kic_observations()",
+      "id": "data_mast_manifest_fetch_kic_observations"
+    },
+    {
+      "label": "fetch_llc_products()",
+      "file_type": "code",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L44",
+      "community": 18,
+      "norm_label": "fetch_llc_products()",
+      "id": "data_mast_manifest_fetch_llc_products"
+    },
+    {
+      "label": "generate_curl_scripts()",
+      "file_type": "code",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L76",
+      "community": 18,
+      "norm_label": "generate_curl_scripts()",
+      "id": "data_mast_manifest_generate_curl_scripts"
+    },
+    {
+      "label": "reorganize_downloads()",
+      "file_type": "code",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L117",
+      "community": 18,
+      "norm_label": "reorganize_downloads()",
+      "id": "data_mast_manifest_reorganize_downloads"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L141",
+      "community": 18,
+      "norm_label": "main()",
+      "id": "data_mast_manifest_main"
+    },
+    {
+      "label": "Build a MAST product manifest and generate restartable curl scripts for 17k Kepl",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L1",
+      "community": 18,
+      "norm_label": "build a mast product manifest and generate restartable curl scripts for 17k kepl",
+      "id": "data_mast_manifest_rationale_1"
+    },
+    {
+      "label": "Query MAST for Kepler timeseries observations in chunks of KIC IDs.",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L24",
+      "community": 18,
+      "norm_label": "query mast for kepler timeseries observations in chunks of kic ids.",
+      "id": "data_mast_manifest_rationale_24"
+    },
+    {
+      "label": "Retrieve product lists in small chunks, filter to _llc.fits, deduplicate.",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L45",
+      "community": 18,
+      "norm_label": "retrieve product lists in small chunks, filter to _llc.fits, deduplicate.",
+      "id": "data_mast_manifest_rationale_45"
+    },
+    {
+      "label": "Split products into batches and generate a curl script per batch.",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L81",
+      "community": 18,
+      "norm_label": "split products into batches and generate a curl script per batch.",
+      "id": "data_mast_manifest_rationale_81"
+    },
+    {
+      "label": "Move downloaded _llc.fits files from staging into per-KIC lightkurve cache dirs.",
+      "file_type": "rationale",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L121",
+      "community": 18,
+      "norm_label": "move downloaded _llc.fits files from staging into per-kic lightkurve cache dirs.",
+      "id": "data_mast_manifest_rationale_121"
     },
     {
       "label": "Python Environment",
@@ -3302,7 +3302,7 @@
       "file_type": "code",
       "source_file": "tests/test_splits.py",
       "source_location": "L10",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_star_disjoint_split_raises_not_implemented()",
       "id": "tests_test_splits_test_star_disjoint_split_raises_not_implemented"
     },
@@ -3311,7 +3311,7 @@
       "file_type": "code",
       "source_file": "tests/test_splits.py",
       "source_location": "L15",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_time_based_split_raises_not_implemented()",
       "id": "tests_test_splits_test_time_based_split_raises_not_implemented"
     },
@@ -3320,7 +3320,7 @@
       "file_type": "code",
       "source_file": "tests/test_splits.py",
       "source_location": "L20",
-      "community": 14,
+      "community": 15,
       "norm_label": "test_assert_disjoint_raises_not_implemented()",
       "id": "tests_test_splits_test_assert_disjoint_raises_not_implemented"
     },
@@ -3329,7 +3329,7 @@
       "file_type": "code",
       "source_file": "tests/test_views.py",
       "source_location": "L32",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_global_view_raises_not_implemented()",
       "id": "tests_test_views_test_global_view_raises_not_implemented"
     },
@@ -3338,7 +3338,7 @@
       "file_type": "code",
       "source_file": "tests/test_views.py",
       "source_location": "L38",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_local_view_raises_not_implemented()",
       "id": "tests_test_views_test_local_view_raises_not_implemented"
     },
@@ -3365,7 +3365,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L74",
-      "community": 16,
+      "community": 25,
       "norm_label": "return the 201-bin global phase-folded view.      reference: shallue & vanderbur",
       "id": "preprocess_views_rationale_74"
     },
@@ -3374,7 +3374,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L99",
-      "community": 16,
+      "community": 27,
       "norm_label": "return the 61-bin local phase-folded view centred on the transit.      the local",
       "id": "preprocess_views_rationale_99"
     },
@@ -3491,7 +3491,7 @@
       "file_type": "code",
       "source_file": "tests/test_views.py",
       "source_location": "L10",
-      "community": 15,
+      "community": 16,
       "norm_label": "test_phase_fold_raises_not_implemented()",
       "id": "tests_test_views_test_phase_fold_raises_not_implemented"
     },
@@ -3563,7 +3563,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L47",
-      "community": 16,
+      "community": 25,
       "norm_label": "median-bin a phase-sorted light curve into n_bins equal-width bins.      empty b",
       "id": "preprocess_views_rationale_47"
     },
@@ -3572,7 +3572,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L73",
-      "community": 16,
+      "community": 25,
       "norm_label": "return the 201-bin global phase-folded view.      reference: shallue & vanderbur",
       "id": "preprocess_views_rationale_73"
     },
@@ -3581,7 +3581,7 @@
       "file_type": "rationale",
       "source_file": "src/toi_triage/preprocess/views.py",
       "source_location": "L98",
-      "community": 16,
+      "community": 27,
       "norm_label": "return the 61-bin local phase-folded view centred on the transit.      the local",
       "id": "preprocess_views_rationale_98"
     },
@@ -3756,7 +3756,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 17,
       "norm_label": "synthetic_light_curve",
       "id": "conftest_synthetic_light_curve"
     },
@@ -3808,7 +3808,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 17,
+      "community": 14,
       "norm_label": "compute_centroid_offsets",
       "id": "centroids_compute_centroid_offsets"
     },
@@ -3821,7 +3821,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 14,
       "norm_label": "centroid_view",
       "id": "centroids_centroid_view"
     },
@@ -3834,7 +3834,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 17,
       "norm_label": "phase_fold",
       "id": "views_phase_fold"
     },
@@ -3847,7 +3847,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 25,
       "norm_label": "bin_phase_curve",
       "id": "views_bin_phase_curve"
     },
@@ -3860,7 +3860,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 17,
       "norm_label": "global_view",
       "id": "views_global_view"
     },
@@ -3873,7 +3873,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 17,
       "norm_label": "local_view",
       "id": "views_local_view"
     },
@@ -3886,7 +3886,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 35,
+      "community": 34,
       "norm_label": "global_bins",
       "id": "views_global_bins"
     },
@@ -3899,7 +3899,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 35,
       "norm_label": "local_bins",
       "id": "views_local_bins"
     },
@@ -4055,7 +4055,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 15,
       "norm_label": "test_star_disjoint_split_raises_not_implemented",
       "id": "test_splits_test_star_disjoint_split"
     },
@@ -4068,7 +4068,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 15,
       "norm_label": "test_time_based_split_raises_not_implemented",
       "id": "test_splits_test_time_based_split"
     },
@@ -4081,7 +4081,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 14,
+      "community": 15,
       "norm_label": "test_assert_disjoint_raises_not_implemented",
       "id": "test_splits_test_assert_disjoint"
     },
@@ -4133,7 +4133,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 17,
       "norm_label": "test_phase_fold_raises_not_implemented",
       "id": "test_views_test_phase_fold"
     },
@@ -4146,7 +4146,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 17,
       "norm_label": "test_global_view_raises_not_implemented",
       "id": "test_views_test_global_view"
     },
@@ -4159,7 +4159,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 17,
       "norm_label": "test_local_view_raises_not_implemented",
       "id": "test_views_test_local_view"
     },
@@ -4341,7 +4341,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 17,
+      "community": 14,
       "norm_label": "test_compute_centroid_offsets_raises_not_implemented",
       "id": "test_centroids_test_compute_centroid_offsets"
     },
@@ -4354,7 +4354,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 28,
+      "community": 14,
       "norm_label": "test_centroid_view_raises_not_implemented",
       "id": "test_centroids_test_centroid_view"
     },
@@ -4396,7 +4396,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Large centroid displacement during transit suggests a background eclipsing binary, not an on-target planet. Centroid offsets are phase-folded and added as a separate input channel to help the classifier reject false positives.",
-      "community": 17,
+      "community": 14,
       "norm_label": "centroid motion as false-positive indicator",
       "id": "centroid_false_positive_detection"
     },
@@ -11180,150 +11180,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L23",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_toi_triage_data_mast_manifest_py",
-      "target": "data_mast_manifest_fetch_kic_observations"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L44",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_toi_triage_data_mast_manifest_py",
-      "target": "data_mast_manifest_fetch_llc_products"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L76",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_toi_triage_data_mast_manifest_py",
-      "target": "data_mast_manifest_generate_curl_scripts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L117",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_toi_triage_data_mast_manifest_py",
-      "target": "data_mast_manifest_reorganize_downloads"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L141",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_toi_triage_data_mast_manifest_py",
-      "target": "data_mast_manifest_main"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_rationale_1",
-      "target": "src_toi_triage_data_mast_manifest_py"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L162",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_main",
-      "target": "data_mast_manifest_fetch_kic_observations"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_rationale_24",
-      "target": "data_mast_manifest_fetch_kic_observations"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L166",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_main",
-      "target": "data_mast_manifest_fetch_llc_products"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L45",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_rationale_45",
-      "target": "data_mast_manifest_fetch_llc_products"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L182",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_main",
-      "target": "data_mast_manifest_generate_curl_scripts"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L81",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_rationale_81",
-      "target": "data_mast_manifest_generate_curl_scripts"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L149",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_main",
-      "target": "data_mast_manifest_reorganize_downloads"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/toi_triage/data/mast_manifest.py",
-      "source_location": "L121",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_mast_manifest_rationale_121",
-      "target": "data_mast_manifest_reorganize_downloads"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "timeline.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -11720,6 +11576,150 @@
       "confidence_score": 1.0,
       "source": "toi_triage_claude_claude_md",
       "target": "toi_triage_claude_python_environment"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_toi_triage_data_mast_manifest_py",
+      "target": "data_mast_manifest_fetch_kic_observations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_toi_triage_data_mast_manifest_py",
+      "target": "data_mast_manifest_fetch_llc_products"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_toi_triage_data_mast_manifest_py",
+      "target": "data_mast_manifest_generate_curl_scripts"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_toi_triage_data_mast_manifest_py",
+      "target": "data_mast_manifest_reorganize_downloads"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_toi_triage_data_mast_manifest_py",
+      "target": "data_mast_manifest_main"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_rationale_1",
+      "target": "src_toi_triage_data_mast_manifest_py"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L162",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_main",
+      "target": "data_mast_manifest_fetch_kic_observations"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_rationale_24",
+      "target": "data_mast_manifest_fetch_kic_observations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L166",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_main",
+      "target": "data_mast_manifest_fetch_llc_products"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_rationale_45",
+      "target": "data_mast_manifest_fetch_llc_products"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_main",
+      "target": "data_mast_manifest_generate_curl_scripts"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_rationale_81",
+      "target": "data_mast_manifest_generate_curl_scripts"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_main",
+      "target": "data_mast_manifest_reorganize_downloads"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/toi_triage/data/mast_manifest.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_mast_manifest_rationale_121",
+      "target": "data_mast_manifest_reorganize_downloads"
     },
     {
       "relation": "rationale_for",
@@ -16127,5 +16127,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d7bae3c658c13d4c38561eac3494d34f1a682943"
+  "built_at_commit": "13a09b01393f02e7505d491156c9cfb1cb8c4f3b"
 }

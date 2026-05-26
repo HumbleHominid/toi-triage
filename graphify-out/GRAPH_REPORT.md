@@ -1,16 +1,16 @@
 # Graph Report - toi-triage  (2026-05-26)
 
 ## Corpus Check
-- 35 files · ~20,169 words
+- 34 files · ~19,542 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 656 nodes · 914 edges · 37 communities (34 shown, 3 thin omitted)
+- 656 nodes · 914 edges · 36 communities (34 shown, 2 thin omitted)
 - Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 89 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d7bae3c6`
+- Built from commit: `13a09b01`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,7 +30,7 @@
 - [[_COMMUNITY_Catalog and Stellar Params Fetch|Catalog and Stellar Params Fetch]]
 - [[_COMMUNITY_Star-Disjoint Data Splits|Star-Disjoint Data Splits]]
 - [[_COMMUNITY_Algorithm and Mission References|Algorithm and Mission References]]
-- [[_COMMUNITY_Dashboard Tests|Dashboard Tests]]
+- [[_COMMUNITY_Lightcurves Tests|Lightcurves Tests]]
 - [[_COMMUNITY_Catalog Tests|Catalog Tests]]
 - [[_COMMUNITY_Splits Tests|Splits Tests]]
 - [[_COMMUNITY_Operational Eval Tests|Operational Eval Tests]]
@@ -42,9 +42,8 @@
 - [[_COMMUNITY_Init Modules|Init Modules]]
 - [[_COMMUNITY_Init Modules|Init Modules]]
 - [[_COMMUNITY_Init Modules|Init Modules]]
-- [[_COMMUNITY_Global Bins Constant|Global Bins Constant]]
+- [[_COMMUNITY_Community 34|Community 34]]
 - [[_COMMUNITY_Community 35|Community 35]]
-- [[_COMMUNITY_Community 36|Community 36]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `Astronet` - 35 edges
@@ -70,7 +69,7 @@
 - `top_n_precision` --rationale_for--> `Calibrated probability framing`  [INFERRED]
   src/toi_triage/eval/operational.py → project_description.md
 
-## Communities (37 total, 3 thin omitted)
+## Communities (36 total, 2 thin omitted)
 
 ### Community 0 - "AstroNet-K2 and TESS Adaptation"
 Cohesion: 0.05
@@ -129,16 +128,16 @@ Cohesion: 0.16
 Nodes (18): 98.0% Accuracy, 97.5% Average Precision on DR24 KOI Test Set, AstroNet Extended with Stellar Parameters (Ansdell et al. 2018), Centroid Motion Features (third auxiliary input channel), Data Augmentation to Alleviate Model Over-fitting, Stellar Parameters Constrain Physically Plausible Transit Depths, Dual-Branch CNN (Global + Local View), Scientific Domain Knowledge Improves Exoplanet Transit Classification with Deep Learning, Stellar Parameters Input Vector (Teff, logg, metallicity, radius, mass) (+10 more)
 
 ### Community 14 - "Algorithm and Mission References"
+Cohesion: 0.15
+Nodes (13): Centroid motion as false-positive indicator, centroid_view, compute_centroid_offsets, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean., # TODO: compute mean centroid position using out-of-transit cadences, (+5 more)
+
+### Community 15 - "Lightcurves Tests"
 Cohesion: 0.17
 Nodes (10): test_assert_disjoint_raises_not_implemented, test_star_disjoint_split_raises_not_implemented, test_time_based_split_raises_not_implemented, _make_df(), Tests for src/data/splits.py., Build a small synthetic TCE DataFrame with star_id and time columns., test_star_disjoint_split_no_leakage(), test_star_disjoint_split_partitions() (+2 more)
 
-### Community 16 - "Dashboard Tests"
-Cohesion: 0.17
-Nodes (13): bin_phase_curve(), global_view(), local_view(), phase_fold(), Return the 61-bin local phase-folded view centred on the transit.      The local, Fold a light curve to phase coordinates in [-0.5, 0.5].      Args:         time:, Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b, Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b (+5 more)
-
 ### Community 17 - "Catalog Tests"
-Cohesion: 0.2
-Nodes (10): Centroid motion as false-positive indicator, compute_centroid_offsets, centroid_view(), compute_centroid_offsets(), Centroid offset time series preprocessing.  Centroid motion during transit indic, Return the time series of centroid displacement from its out-of-transit mean., # TODO: compute mean centroid position using out-of-transit cadences,, Return a phase-folded, binned centroid offset time series.      Follows the same (+2 more)
+Cohesion: 0.25
+Nodes (10): synthetic_light_curve, test_global_view_raises_not_implemented, test_local_view_raises_not_implemented, test_phase_fold_raises_not_implemented, Shared pytest fixtures. All fixtures are network-free., Return a tiny synthetic PDCSAP light curve suitable for unit tests.      Generat, synthetic_light_curve(), global_view (+2 more)
 
 ### Community 18 - "Splits Tests"
 Cohesion: 0.25
@@ -169,21 +168,21 @@ Cohesion: 0.25
 Nodes (4): test_ece_raises_not_implemented, test_reliability_diagram_raises_not_implemented, test_temperature_scaling_forward_raises_not_implemented, Tests for src/eval/calibration.py.
 
 ### Community 25 - "Init Modules"
-Cohesion: 0.29
-Nodes (7): synthetic_light_curve, test_global_view_raises_not_implemented, test_local_view_raises_not_implemented, test_phase_fold_raises_not_implemented, Shared pytest fixtures. All fixtures are network-free., Return a tiny synthetic PDCSAP light curve suitable for unit tests.      Generat, synthetic_light_curve()
+Cohesion: 0.25
+Nodes (8): bin_phase_curve(), global_view(), Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b, Median-bin a phase-sorted light curve into n_bins equal-width bins.      Empty b, Return the 201-bin global phase-folded view.      Reference: Shallue & Vanderbur, Return the 201-bin global phase-folded view.      Reference: Shallue & Vanderbur, Return the 201-bin global phase-folded view.      Reference: Shallue & Vanderbur, bin_phase_curve
 
 ### Community 26 - "Init Modules"
 Cohesion: 0.25
 Nodes (7): CLAUDE.md, Commit Authorship, Core Principles, Documentation Style, Environments, graphify, Python Environment
 
 ### Community 27 - "Init Modules"
-Cohesion: 0.8
-Nodes (5): centroid_view, bin_phase_curve, global_view, local_view, phase_fold
+Cohesion: 0.33
+Nodes (6): local_view(), phase_fold(), Return the 61-bin local phase-folded view centred on the transit.      The local, Fold a light curve to phase coordinates in [-0.5, 0.5].      Args:         time:, Return the 61-bin local phase-folded view centred on the transit.      The local, Return the 61-bin local phase-folded view centred on the transit.      The local
 
 ## Knowledge Gaps
 - **232 isolated node(s):** `Tests for src/preprocess/detrend.py.`, `Shared pytest fixtures. All fixtures are network-free.`, `Tests for src/data/catalog.py.`, `Tests for src/data/splits.py.`, `Build a small synthetic TCE DataFrame with star_id and time columns.` (+227 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
