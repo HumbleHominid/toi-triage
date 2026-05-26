@@ -10,9 +10,7 @@ build/
 venv/
 
 # Data and models (large binary/catalog files)
-data/raw/*
-data/processed/*
-data/external/*
+data/*
 models/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
